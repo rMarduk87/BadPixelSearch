@@ -293,6 +293,26 @@
     <string name="gray_lines">Gray lines</string>
     <string name="app_log_viewer_pro">Log Viewer Pro</string>
     <string name="app_log_viewer_pro_link">https://play.google.com/store/apps/details?id=rpt.tool.logviewer_aprifilelogetxt</string>
+    <string name="device_identity">Device identity</string>
+    <string name="hardware_architecture">Hardware &amp; Architecture</string>
+    <string name="operating_system">Operating System</string>
+    <string name="copy_all_specs">Copy all specs</string>
+    <string name="display_resolution_section">Resolution &amp; Geometry</string>
+    <string name="panel_refresh_section">Panel &amp; Frequency</string>
+    <string name="color_format_section">Color &amp; Format</string>
+    <string name="copied_to_clipboard">Specs copied to clipboard</string>
+    <string name="play_google"><![CDATA[https://play.google.com/store/apps/developer?id=RP+Technologies&utm_source=emea_Med]]></string>
+    <string name="touch_test_7">Edge Sensitivity</string>
+    <string name="close">Close</string>
+    <string name="perimeter_coverage">Perimeter Coverage</string>
+    <string name="reset">Reset</string>
+    <string name="finish">Finish</string>
+    <string name="edge_sensitivity_title">Edge Sensitivity</string>
+    <string name="edge_sensitivity_hint">Slide along all 4 outer borders to verify edge digitizer response</string>
+    <string name="top_edge">Top Edge</string>
+    <string name="bottom_edge">Bottom Edge</string>
+    <string name="left_edge">Left Edge</string>
+    <string name="right_edge">Right Edge</string>
     <string-array name="color_lines">
         <item>Gray lines</item>
         <item>Yellow lines</item>

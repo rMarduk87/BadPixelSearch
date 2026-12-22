@@ -1,6 +1,8 @@
 package rpt.tool.badpixelsearch.utils
 
 import android.app.Activity
+import android.content.ClipData
+import android.content.ClipboardManager
 import android.content.Context
 import android.hardware.camera2.CameraCharacteristics
 import android.hardware.camera2.CameraManager
@@ -111,6 +113,7 @@ class AppUtils {
         const val TOUCH_TWO_TEST_MULTI: String = "touch_two_test_multi"
         const val TOUCH_TEST_ZOOM: String = "touch_test_zoom"
         const val TOUCH_TEST_RESPONSE: String = "touch_test_response"
+        const val TOUCH_TEST_EDGE: String = "touch_test_edge"
         const val DRAWING_NORMAL_TEST: String = "drawing_normal_test"
         const val DRAWING_NORMAL_TWO_TEST: String = "drawing_normal_two_test"
         const val DRAWING_FADING_TEST: String = "drawing_fading_test"
@@ -143,6 +146,16 @@ class AppUtils {
                 Toast.makeText(activity,""+e.message,
                     Toast.LENGTH_LONG).show()
             }
+        }
+
+        fun copyToClipboard(label: String, text: String, context: Context) {
+            val clipboard = context.getSystemService(Context.CLIPBOARD_SERVICE) as ClipboardManager
+            clipboard.setPrimaryClip(ClipData.newPlainText(label, text))
+            Toast.makeText(
+                context,
+                context.getString(R.string.copied_to_clipboard),
+                Toast.LENGTH_SHORT
+            ).show()
         }
     }
 }

@@ -10,13 +10,17 @@ plugins {
 
 android {
     namespace 'rpt.tool.badpixelsearch'
-    compileSdk 37
+    compileSdk {
+        version = release(37) {
+            minorApiLevel = 1
+        }
+    }
 
     defaultConfig {
         applicationId "rpt.tool.badpixelsearch"
         minSdk 26
         targetSdk 37
-        versionCode 39
+        versionCode 40
         versionName "1.1"
 
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
@@ -59,13 +63,13 @@ android {
 dependencies {
 
     //AndroidX
-    implementation 'androidx.core:core-ktx:1.19.1'
+    implementation 'androidx.core:core-ktx:1.20.0'
     implementation 'androidx.appcompat:appcompat:1.8.0'
     implementation 'androidx.constraintlayout:constraintlayout:2.2.2'
     implementation 'androidx.navigation:navigation-fragment-ktx:2.10.2'
     implementation 'androidx.preference:preference-ktx:1.2.1'
     implementation 'androidx.recyclerview:recyclerview:1.4.0'
-    implementation 'androidx.activity:activity-ktx:1.13.0'
+    implementation 'androidx.activity:activity-ktx:1.13.1'
     //Misc
     implementation 'com.google.android.material:material:1.14.0'
     implementation 'com.google.code.findbugs:jsr305:3.0.2'
@@ -74,13 +78,11 @@ dependencies {
     //Firebase
     implementation("com.google.firebase:firebase-analytics-ktx:22.5.0") // Replace with the latest version
     //Crashlytics
-    implementation("com.google.firebase:firebase-crashlytics:21.1.0") // Example version
-    // Screen
-    implementation "io.github.torrydo:screen-easy:0.1.0"
+    implementation("com.google.firebase:firebase-crashlytics:21.1.1") // Example version
     // Glide
     implementation 'com.github.bumptech.glide:glide:5.0.10'
-    implementation 'androidx.core:core-ktx:1.19.1'
-    implementation 'androidx.compose.ui:ui-graphics:1.12.1'
+    implementation 'androidx.core:core-ktx:1.20.0'
+    implementation 'androidx.compose.ui:ui-graphics:1.13.1'
     annotationProcessor 'com.github.bumptech.glide:compiler:5.0.10'
     // CameraX
     implementation "androidx.camera:camera-core:$camerax_version"

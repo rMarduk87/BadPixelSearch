@@ -1,22 +1,22 @@
 package rpt.tool.badpixelsearch.ui.device
 
-import android.Manifest
 import android.annotation.SuppressLint
-import android.content.Context
 import android.content.Intent
 import android.os.Build
 import android.os.Bundle
 import android.provider.Settings
-import android.telephony.TelephonyManager
 import android.view.View
-import com.torrydo.screenez.ScreenEz
 import rpt.tool.badpixelsearch.BaseFragment
 import rpt.tool.badpixelsearch.MainActivity
+import rpt.tool.badpixelsearch.R
 import rpt.tool.badpixelsearch.databinding.FragmentDeviceInfoBinding
-
+import android.content.ClipData
+import android.content.ClipboardManager
+import android.widget.Toast
+import rpt.tool.badpixelsearch.utils.AppUtils
 
 class DeviceInfoFragment :
-    BaseFragment<FragmentDeviceInfoBinding>(FragmentDeviceInfoBinding::inflate,false) {
+    BaseFragment<FragmentDeviceInfoBinding>(FragmentDeviceInfoBinding::inflate, false) {
 
     private var model = ""
     private var manufacturer = ""
@@ -32,13 +32,20 @@ class DeviceInfoFragment :
     private var android = ""
     private var sdk = ""
 
-
     @SuppressLint("HardwareIds")
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
 
-        setupToolbar(binding.toolbar.btnBack, binding.toolbar.menuTitle, getString(rpt.tool.badpixelsearch.R.string.device_info_title))
+        setupToolbar(
+            binding.toolbar.btnBack,
+            binding.toolbar.menuTitle,
+            getString(R.string.device_info_title)
+        )
         binding.toolbar.btnShare.visibility = View.VISIBLE
+
+        val abis = Build.SUPPORTED_ABIS?.joinToString(", ").orEmpty()
+        @Suppress("DEPRECATION")
+        val legacyAbi2 = Build.CPU_ABI2.orEmpty()
 
         model = Build.MODEL
         manufacturer = Build.MANUFACTURER
@@ -47,13 +54,15 @@ class DeviceInfoFragment :
         brand = Build.BRAND
         board = Build.BOARD
         hardware = Build.HARDWARE
-        architecture = System.getProperty("os.arch")?.toString().toString() +","+Build.CPU_ABI2
-        cpuABI = Build.CPU_ABI2+","+Build.CPU_ABI2
-        deviceID = Settings.Secure.getString(requireContext().contentResolver,
-            Settings.Secure.ANDROID_ID)
+        architecture = System.getProperty("os.arch").orEmpty() + if (abis.isNotEmpty()) ", $abis" else ""
+        cpuABI = abis.ifEmpty { legacyAbi2 }
+        deviceID = Settings.Secure.getString(
+            requireContext().contentResolver,
+            Settings.Secure.ANDROID_ID
+        ).orEmpty()
         this.display = Build.DISPLAY
-        android = ""+Build.VERSION.RELEASE
-        sdk = ""+Build.VERSION.SDK_INT
+        android = Build.VERSION.RELEASE
+        sdk = Build.VERSION.SDK_INT.toString()
 
         binding.textView2.text = model
         binding.textView22.text = manufacturer
@@ -71,25 +80,46 @@ class DeviceInfoFragment :
 
         binding.toolbar.btnShare.setOnClickListener {
             val infoList = listOf(
-                getString(rpt.tool.badpixelsearch.R.string.model) to model,
-                getString(rpt.tool.badpixelsearch.R.string.manufacturer) to manufacturer,
-                getString(rpt.tool.badpixelsearch.R.string.productor) to product,
-                getString(rpt.tool.badpixelsearch.R.string.device) to device,
-                getString(rpt.tool.badpixelsearch.R.string.brand) to brand,
-                getString(rpt.tool.badpixelsearch.R.string.board) to board,
-                getString(rpt.tool.badpixelsearch.R.string.hardware) to hardware,
-                getString(rpt.tool.badpixelsearch.R.string.architecture) to architecture,
-                getString(rpt.tool.badpixelsearch.R.string.cpu) to cpuABI,
-                getString(rpt.tool.badpixelsearch.R.string.device_id) to deviceID,
-                getString(rpt.tool.badpixelsearch.R.string.display) to display,
-                getString(rpt.tool.badpixelsearch.R.string.android) to android,
-                getString(rpt.tool.badpixelsearch.R.string.sdk) to sdk
+                getString(R.string.model) to model,
+                getString(R.string.manufacturer) to manufacturer,
+                getString(R.string.productor) to product,
+                getString(R.string.device) to device,
+                getString(R.string.brand) to brand,
+                getString(R.string.board) to board,
+                getString(R.string.hardware) to hardware,
+                getString(R.string.architecture) to architecture,
+                getString(R.string.cpu) to cpuABI,
+                getString(R.string.device_id) to deviceID,
+                getString(R.string.display) to display,
+                getString(R.string.android) to android,
+                getString(R.string.sdk) to sdk
             )
             rpt.tool.badpixelsearch.utils.PdfUtils.shareInfoAsPdf(
                 requireContext(),
-                getString(rpt.tool.badpixelsearch.R.string.device_info_title),
+                getString(R.string.device_info_title),
                 infoList
             )
+        }
+
+        binding.btnCopySpecs.setOnClickListener {
+            val specsText = buildString {
+                appendLine(getString(R.string.device_info_title))
+                appendLine("${getString(R.string.model)}: $model")
+                appendLine("${getString(R.string.manufacturer)}: $manufacturer")
+                appendLine("${getString(R.string.productor)}: $product")
+                appendLine("${getString(R.string.device)}: $device")
+                appendLine("${getString(R.string.brand)}: $brand")
+                appendLine("${getString(R.string.device_id)}: $deviceID")
+                appendLine("${getString(R.string.board)}: $board")
+                appendLine("${getString(R.string.hardware)}: $hardware")
+                appendLine("${getString(R.string.architecture)}: $architecture")
+                appendLine("${getString(R.string.cpu)}: $cpuABI")
+                appendLine("${getString(R.string.display)}: ${this@DeviceInfoFragment.display}")
+                appendLine("${getString(R.string.android)}: $android")
+                append("${getString(R.string.sdk)}: $sdk")
+            }
+            AppUtils.copyToClipboard(getString(R.string.device_info_title), specsText,
+                requireContext())
         }
     }
 

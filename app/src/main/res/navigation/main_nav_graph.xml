@@ -402,6 +402,9 @@
         <action
             android:id="@+id/action_touchMenuFragment_to_responseTimeFragment"
             app:destination="@id/ResponseTimeFragment"/>
+        <action
+            android:id="@+id/action_touchMenuFragment_to_edgeSensitivityFragment"
+            app:destination="@id/EdgeSensitivityFragment"/>
     </fragment>
     <fragment
         android:id="@+id/SingleTouchFragment"
@@ -438,6 +441,12 @@
         android:name="rpt.tool.badpixelsearch.ui.touch.time.ResponseTimeTestFragment"
         android:label="ResponseTimeFragment"
         tools:layout="@layout/fragment_response_time_test">
+    </fragment>
+    <fragment
+        android:id="@+id/EdgeSensitivityFragment"
+        android:name="rpt.tool.badpixelsearch.ui.touch.edge.TouchEdgeSensitivityTestFragment"
+        android:label="TouchEdgeSensitivityTestFragment"
+        tools:layout="@layout/fragment_edge_sensitivity_test">
     </fragment>
 
     <fragment

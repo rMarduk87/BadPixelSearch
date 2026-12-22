@@ -282,6 +282,18 @@
                       </LayoutPositions>
                     </value>
                   </entry>
+                  <entry key="E">
+                    <value>
+                      <LayoutPositions>
+                        <option name="myPosition">
+                          <Point>
+                            <option name="x" value="12" />
+                            <option name="y" value="12" />
+                          </Point>
+                        </option>
+                      </LayoutPositions>
+                    </value>
+                  </entry>
                   <entry key="FaqFragment">
                     <value>
                       <LayoutPositions>
@@ -911,6 +923,11 @@
                         </option>
                         <option name="myPositions">
                           <map>
+                            <entry key="action_touchMenuFragment_to_edgeSensitivityFragment">
+                              <value>
+                                <LayoutPositions />
+                              </value>
+                            </entry>
                             <entry key="action_touchMenuFragment_to_multiTouchFragment">
                               <value>
                                 <LayoutPositions />

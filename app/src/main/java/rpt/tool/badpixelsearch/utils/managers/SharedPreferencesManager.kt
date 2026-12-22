@@ -217,6 +217,9 @@ object SharedPreferencesManager {
         get() = sharedPreferences.getBoolean(AppUtils.TOUCH_TEST_RESPONSE, false)
         set(value) = sharedPreferences.edit() { putBoolean(AppUtils.TOUCH_TEST_RESPONSE, value) }
 
+    var edgeSensitivity : Boolean
+        get() = sharedPreferences.getBoolean(AppUtils.TOUCH_TEST_EDGE, false)
+        set(value) = sharedPreferences.edit() { putBoolean(AppUtils.TOUCH_TEST_EDGE, value) }
     var normalLines: Boolean
         get() = sharedPreferences.getBoolean(AppUtils.DRAWING_NORMAL_TEST, false)
         set(value) = sharedPreferences.edit() { putBoolean(AppUtils.DRAWING_NORMAL_TEST, value) }
