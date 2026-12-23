@@ -293,4 +293,18 @@
     <string name="bottom_edge">Borda inferior</string>
     <string name="left_edge">Borda esquerda</string>
     <string name="right_edge">Borda direita</string>
+    <string name="contrast_tests">TESTES DE CONTRASTE</string>
+    <string name="extra_tests">TESTES ADICIONAIS</string>
+    <string name="big_colored_bars">BARRAS COLORIDAS GRANDES</string>
+    <string name="color_spectrum">ESPECTRO DE CORES</string>
+    <string name="animal_pictures">IMAGENS DE ANIMAIS</string>
+    <string name="flower_pictures">IMAGENS DE FLORES</string>
+    <string name="visual_patterns">PADRÕES VISUAIS</string>
+    <string name="optical_illusions">ILUSÕES DE ÓTICA</string>
+    <string name="rgb_layout">DISPOSIÇÃO RGB</string>
+    <string name="viewing_angle">ÂNGULO DE VISÃO</string>
+    <string name="fluid_motion">MOVIMENTO FLUIDO</string>
+    <string name="light_bleed">FUGA DE LUZ</string>
+    <string name="black_crush">PERDA DE DETALHE NOS PRETOS</string>
+    <string name="gosthing">EFEITO FANTASMA</string>
 </resources>

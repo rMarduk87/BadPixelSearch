@@ -126,6 +126,13 @@ class AppUtils {
         const val KEY_COMPLETED_TESTS: String = "completed_tests"
         const val KEY_LAST_PROMPT_MS: String = "last_prompt_ms"
 
+        const val BIG_COLORED_BARS: String = "big_colored_bars"
+        const val COLOR_SPECTRUM: String = "color_spectrum"
+        const val ANIMAL_PICTURES: String = "animal_pictures"
+        const val FLOWER_PICTURES: String = "flower_pictures"
+        const val VISUAL_PATTERNS: String = "visual_patterns"
+        const val OPTICAL_ILLUSION: String = "optical_illusion"
+
         fun hasNotchOrFrontCamera(context: Context, window: Window?): Boolean {
             // Check for display cutout (notch/punch hole) which is what matters for UI overlap
             val hasNotch = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.P) {

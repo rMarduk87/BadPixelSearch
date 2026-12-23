@@ -11,6 +11,7 @@ import rpt.tool.badpixelsearch.databinding.TestsMenuSixBinding
 import rpt.tool.badpixelsearch.utils.managers.SharedPreferencesManager
 import rpt.com.base.navigation.safeNavController
 import rpt.com.base.navigation.safeNavigate
+import java.util.Locale
 import java.util.Locale.getDefault
 
 class RgbColorsMenuFragment :
@@ -31,7 +32,8 @@ class RgbColorsMenuFragment :
         binding.text3.text = requireContext().getString(R.string.blue_level)
         binding.text4.text = requireContext().getString(R.string.gray_level)
         binding.text5.text = requireContext().getString(R.string.color_all)
-        binding.text6.text = requireContext().getString(R.string.color_mixer)
+        binding.text6.text =
+            requireContext().getString(R.string.color_mixer).uppercase(getDefault())
 
         setupNumbers()
 

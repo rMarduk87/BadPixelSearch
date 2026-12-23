@@ -313,6 +313,20 @@
     <string name="bottom_edge">Bottom Edge</string>
     <string name="left_edge">Left Edge</string>
     <string name="right_edge">Right Edge</string>
+    <string name="contrast_tests">CONTRAST TESTS</string>
+    <string name="extra_tests">EXTRA TESTS</string>
+    <string name="big_colored_bars">BIG COLORED BARS</string>
+    <string name="color_spectrum">COLOR SPECTRUM</string>
+    <string name="animal_pictures">ANIMAL PICTURES</string>
+    <string name="flower_pictures">FLOWER PICTURES</string>
+    <string name="visual_patterns">VISUAL PATTERNS</string>
+    <string name="optical_illusions">OPTICAL ILLUSIONS</string>
+    <string name="rgb_layout">RGB LAYOUT</string>
+    <string name="viewing_angle">VIEWING ANGLE</string>
+    <string name="fluid_motion">FLUID MOTION</string>
+    <string name="light_bleed">LIGHT BLEED</string>
+    <string name="black_crush">BLACK CRUSH</string>
+    <string name="gosthing">GOSTHING</string>
     <string-array name="color_lines">
         <item>Gray lines</item>
         <item>Yellow lines</item>

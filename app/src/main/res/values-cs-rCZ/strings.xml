@@ -292,4 +292,18 @@
     <string name="bottom_edge">Dolní okraj</string>
     <string name="left_edge">Levý okraj</string>
     <string name="right_edge">Pravý okraj</string>
+    <string name="contrast_tests">TESTY KONTRASTU</string>
+    <string name="extra_tests">DALŠÍ TESTY</string>
+    <string name="big_colored_bars">VELKÉ BAREVNÉ PRUHY</string>
+    <string name="color_spectrum">BAREVNÉ SPEKTRUM</string>
+    <string name="animal_pictures">OBRÁZKY ZVÍŘAT</string>
+    <string name="flower_pictures">OBRÁZKY KVĚTIN</string>
+    <string name="visual_patterns">VIZUÁLNÍ VZORY</string>
+    <string name="optical_illusions">OPTICKÉ KLAMY</string>
+    <string name="rgb_layout">ROZLOŽENÍ RGB</string>
+    <string name="viewing_angle">POZOROVACÍ ÚHEL</string>
+    <string name="fluid_motion">Plynulý pohyb</string>
+    <string name="light_bleed">Únik světla</string>
+    <string name="black_crush">Ztráta detailů v černé</string>
+    <string name="gosthing">Duchové (ghosting)</string>
 </resources>

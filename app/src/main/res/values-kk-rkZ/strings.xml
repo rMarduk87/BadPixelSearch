@@ -293,4 +293,18 @@
     <string name="bottom_edge">Төменгі жиек</string>
     <string name="left_edge">Сол жақ жиек</string>
     <string name="right_edge">Оң жақ жиек</string>
+    <string name="contrast_tests">КОНТРАСТ ТЕСТТЕРІ</string>
+    <string name="extra_tests">ҚОСЫМША ТЕСТТЕР</string>
+    <string name="big_colored_bars">ҮЛКЕН ТҮСТІ ЖОЛАҚТАР</string>
+    <string name="color_spectrum">ТҮС СПЕКТРІ</string>
+    <string name="animal_pictures">ЖАНУАРЛАР СУРЕТТЕРІ</string>
+    <string name="flower_pictures">ГҮЛДЕР СУРЕТТЕРІ</string>
+    <string name="visual_patterns">ВИЗУАЛДЫ ӨРНЕКТЕР</string>
+    <string name="optical_illusions">ОПТИКАЛЫҚ ИЛЛЮЗИЯЛАР</string>
+    <string name="rgb_layout">RGB ОРНАЛАСУЫ</string>
+    <string name="viewing_angle">КӨРУ БҰРЫШЫ</string>
+    <string name="fluid_motion">БІРҚАЛЫПТЫ ҚОЗҒАЛЫС</string>
+    <string name="light_bleed">ЖАРЫҚТЫҢ АҒЫП КЕТУІ</string>
+    <string name="black_crush">ҚАРА ТҮСТІҢ ЖОҒАЛУЫ</string>
+    <string name="gosthing">ЕКІНШІЛІК ІЗДЕР (GHOSTING)</string>
 </resources>

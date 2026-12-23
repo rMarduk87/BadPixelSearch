@@ -293,4 +293,18 @@
     <string name="bottom_edge">निचला किनारा</string>
     <string name="left_edge">बायां किनारा</string>
     <string name="right_edge">दायां किनारा</string>
+    <string name="contrast_tests">कॉन्ट्रास्ट टेस्ट</string>
+    <string name="extra_tests">अतिरिक्त टेस्ट</string>
+    <string name="big_colored_bars">बड़ी रंगीन पट्टियाँ</string>
+    <string name="color_spectrum">कलर स्पेक्ट्रम</string>
+    <string name="animal_pictures">जानवरों की तस्वीरें</string>
+    <string name="flower_pictures">फूलों की तस्वीरें</string>
+    <string name="visual_patterns">विज़ुअल पैटर्न</string>
+    <string name="optical_illusions">ऑप्टिकल इल्यूज़न</string>
+    <string name="rgb_layout">RGB लेआउट</string>
+    <string name="viewing_angle">व्यूइंग एंगल</string>
+    <string name="fluid_motion">फ्लुइड मोशन</string>
+    <string name="light_bleed">लाइट ब्लीड</string>
+    <string name="black_crush">ब्लैक क्रश</string>
+    <string name="gosthing">घोस्टिंग</string>
 </resources>

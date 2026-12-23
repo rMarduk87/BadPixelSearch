@@ -13,7 +13,7 @@ import rpt.tool.badpixelsearch.MainActivity
 import rpt.tool.badpixelsearch.R
 import rpt.tool.badpixelsearch.databinding.FragmentFaqBinding
 import rpt.tool.badpixelsearch.utils.data.model.faq.FAQModel
-import rpt.tool.badpixelsearch.utils.view.custom.animation.AnimationUtils
+import rpt.tool.badpixelsearch.utils.view.animation.AnimationUtils
 
 class FaqFragment : BaseFragment<FragmentFaqBinding>(FragmentFaqBinding::inflate,false) {
 

@@ -256,4 +256,27 @@ object SharedPreferencesManager {
         get() = sharedPreferences.getLong(AppUtils.KEY_LAST_PROMPT_MS, 0L)
         set(value) = sharedPreferences.edit() { putLong(AppUtils.KEY_LAST_PROMPT_MS, value) }
 
+    var bigColoredBars: Boolean
+        get() = sharedPreferences.getBoolean(AppUtils.BIG_COLORED_BARS, false)
+        set(value) = sharedPreferences.edit() { putBoolean(AppUtils.BIG_COLORED_BARS, value) }
+
+    var colorSpectrum: Boolean
+        get() = sharedPreferences.getBoolean(AppUtils.COLOR_SPECTRUM, false)
+        set(value) = sharedPreferences.edit() { putBoolean(AppUtils.COLOR_SPECTRUM, value) }
+
+    var animalPictures: Boolean
+        get() = sharedPreferences.getBoolean(AppUtils.ANIMAL_PICTURES, false)
+        set(value) = sharedPreferences.edit() { putBoolean(AppUtils.ANIMAL_PICTURES, value) }
+
+    var flowerPictures: Boolean
+        get() = sharedPreferences.getBoolean(AppUtils.FLOWER_PICTURES, false)
+        set(value) = sharedPreferences.edit() { putBoolean(AppUtils.FLOWER_PICTURES, value) }
+
+    var visualPatterns: Boolean
+        get() = sharedPreferences.getBoolean(AppUtils.VISUAL_PATTERNS, false)
+        set(value) = sharedPreferences.edit() { putBoolean(AppUtils.VISUAL_PATTERNS, value) }
+
+    var opticalIllusion: Boolean
+        get() = sharedPreferences.getBoolean(AppUtils.OPTICAL_ILLUSION, false)
+        set(value) = sharedPreferences.edit() { putBoolean(AppUtils.OPTICAL_ILLUSION, value) }
 }

@@ -293,4 +293,18 @@
     <string name="bottom_edge">하단 가장자리</string>
     <string name="left_edge">왼쪽 가장자리</string>
     <string name="right_edge">오른쪽 가장자리</string>
+    <string name="contrast_tests">대비 테스트</string>
+    <string name="extra_tests">추가 테스트</string>
+    <string name="big_colored_bars">대형 컬러 바</string>
+    <string name="color_spectrum">색 스펙트럼</string>
+    <string name="animal_pictures">동물 사진</string>
+    <string name="flower_pictures">꽃 사진</string>
+    <string name="visual_patterns">시각 패턴</string>
+    <string name="optical_illusions">착시 현상</string>
+    <string name="rgb_layout">RGB 배열</string>
+    <string name="viewing_angle">시야각</string>
+    <string name="fluid_motion">유연한 움직임</string>
+    <string name="light_bleed">빛샘 현상</string>
+    <string name="black_crush">블랙 크러시</string>
+    <string name="gosthing">고스팅(잔상)</string>
 </resources>

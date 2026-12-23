@@ -293,4 +293,18 @@
     <string name="bottom_edge">Нижний край</string>
     <string name="left_edge">Левый край</string>
     <string name="right_edge">Правый край</string>
+    <string name="contrast_tests">ТЕСТЫ КОНТРАСТНОСТИ</string>
+    <string name="extra_tests">ДОПОЛНИТЕЛЬНЫЕ ТЕСТЫ</string>
+    <string name="big_colored_bars">КРУПНЫЕ ЦВЕТНЫЕ ПОЛОСЫ</string>
+    <string name="color_spectrum">ЦВЕТОВОЙ СПЕКТР</string>
+    <string name="animal_pictures">ИЗОБРАЖЕНИЯ ЖИВОТНЫХ</string>
+    <string name="flower_pictures">ИЗОБРАЖЕНИЯ ЦВЕТОВ</string>
+    <string name="visual_patterns">ВИЗУАЛЬНЫЕ УЗОРЫ</string>
+    <string name="optical_illusions">ОПТИЧЕСКИЕ ИЛЛЮЗИИ</string>
+    <string name="rgb_layout">РАСПОЛОЖЕНИЕ RGB-СУБПИКСЕЛЕЙ</string>
+    <string name="viewing_angle">УГОЛ ОБЗОРА</string>
+    <string name="fluid_motion">ПЛАВНОСТЬ ДВИЖЕНИЯ</string>
+    <string name="light_bleed">УТЕЧКА ПОДСВЕТКИ</string>
+    <string name="black_crush">ПОТЕРЯ ДЕТАЛЕЙ В ТЕМНЫХ УЧАСТКАХ</string>
+    <string name="gosthing">ЭФФЕКТ ПРИЗРАКА (ГОСТИНГ)</string>
 </resources>

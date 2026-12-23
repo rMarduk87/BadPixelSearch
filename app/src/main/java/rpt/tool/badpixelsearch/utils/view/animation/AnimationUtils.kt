@@ -1,4 +1,4 @@
-package rpt.tool.badpixelsearch.utils.view.custom.animation
+package rpt.tool.badpixelsearch.utils.view.animation
 
 import android.view.View
 import android.view.animation.Animation

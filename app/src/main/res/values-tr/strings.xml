@@ -293,4 +293,18 @@
     <string name="bottom_edge">Alt Kenar</string>
     <string name="left_edge">Sol Kenar</string>
     <string name="right_edge">Sağ Kenar</string>
+    <string name="contrast_tests">KONTRAST TESTLERİ</string>
+    <string name="extra_tests">EK TESTLER</string>
+    <string name="big_colored_bars">BÜYÜK RENKLİ ÇUBUKLAR</string>
+    <string name="color_spectrum">RENK SPEKTRUMU</string>
+    <string name="animal_pictures">HAYVAN RESİMLERİ</string>
+    <string name="flower_pictures">ÇİÇEK RESİMLERİ</string>
+    <string name="visual_patterns">GÖRSEL DESENLER</string>
+    <string name="optical_illusions">GÖZ YANILTMALARI</string>
+    <string name="rgb_layout">RGB DÜZENİ</string>
+    <string name="viewing_angle">İZLEME AÇISI</string>
+    <string name="fluid_motion">AKICI HAREKET</string>
+    <string name="light_bleed">IŞIK SIZMASI</string>
+    <string name="black_crush">SİYAH DETAY KAYBI (BLACK CRUSH)</string>
+    <string name="gosthing">GÖLGE GÖRÜNTÜ (GHOSTING)</string>
 </resources>

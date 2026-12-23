@@ -293,4 +293,18 @@
     <string name="bottom_edge">الحافة السفلية</string>
     <string name="left_edge">الحافة اليسرى</string>
     <string name="right_edge">الحافة اليمنى</string>
+    <string name="contrast_tests">اختبارات التباين</string>
+    <string name="extra_tests">اختبارات إضافية</string>
+    <string name="big_colored_bars">أشرطة ملونة كبيرة</string>
+    <string name="color_spectrum">طيف الألوان</string>
+    <string name="animal_pictures">صور حيوانات</string>
+    <string name="flower_pictures">صور زهور</string>
+    <string name="visual_patterns">أنماط بصرية</string>
+    <string name="optical_illusions">خداع بصري</string>
+    <string name="rgb_layout">توزيع الألوان (RGB)</string>
+    <string name="viewing_angle">زاوية الرؤية</string>
+    <string name="fluid_motion">حركة انسيابية</string>
+    <string name="light_bleed">تسريب الضوء</string>
+    <string name="black_crush">فقدان تفاصيل الظلال (Black Crush)</string>
+    <string name="gosthing">ظاهرة التظليل (Ghosting)</string>
 </resources>

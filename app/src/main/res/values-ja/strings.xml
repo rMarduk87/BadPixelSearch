@@ -293,4 +293,18 @@
     <string name="bottom_edge">下端</string>
     <string name="left_edge">左端</string>
     <string name="right_edge">右端</string>
+    <string name="contrast_tests">コントラストテスト</string>
+    <string name="extra_tests">追加テスト</string>
+    <string name="big_colored_bars">大きなカラーバー</string>
+    <string name="color_spectrum">カラースペクトル</string>
+    <string name="animal_pictures">動物の画像</string>
+    <string name="flower_pictures">花の画像</string>
+    <string name="visual_patterns">視覚パターン</string>
+    <string name="optical_illusions">錯視</string>
+    <string name="rgb_layout">RGB配列</string>
+    <string name="viewing_angle">視野角</string>
+    <string name="fluid_motion">滑らかな動き</string>
+    <string name="light_bleed">光漏れ</string>
+    <string name="black_crush">黒つぶれ</string>
+    <string name="gosthing">ゴースト</string>
 </resources>
