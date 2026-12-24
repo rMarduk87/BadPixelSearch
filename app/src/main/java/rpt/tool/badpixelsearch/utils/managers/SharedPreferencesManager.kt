@@ -279,4 +279,28 @@ object SharedPreferencesManager {
     var opticalIllusion: Boolean
         get() = sharedPreferences.getBoolean(AppUtils.OPTICAL_ILLUSION, false)
         set(value) = sharedPreferences.edit() { putBoolean(AppUtils.OPTICAL_ILLUSION, value) }
+
+    var rgbLayout: Boolean
+        get() = sharedPreferences.getBoolean(AppUtils.RGB_LAYOUT, false)
+        set(value) = sharedPreferences.edit() { putBoolean(AppUtils.RGB_LAYOUT, value) }
+
+    var viewAngle: Boolean
+        get() = sharedPreferences.getBoolean(AppUtils.VIEW_ANGLE, false)
+        set(value) = sharedPreferences.edit() { putBoolean(AppUtils.VIEW_ANGLE, value) }
+
+    var fluidMotion: Boolean
+        get() = sharedPreferences.getBoolean(AppUtils.FLUID_MOTION, false)
+        set(value) = sharedPreferences.edit() { putBoolean(AppUtils.FLUID_MOTION, value) }
+
+    var lightBleed: Boolean
+        get() = sharedPreferences.getBoolean(AppUtils.LIGHT_BLEED, false)
+        set(value) = sharedPreferences.edit() { putBoolean(AppUtils.LIGHT_BLEED, value) }
+
+    var blackCrush: Boolean
+        get() = sharedPreferences.getBoolean(AppUtils.BLACK_CRUSH, false)
+        set(value) = sharedPreferences.edit() { putBoolean(AppUtils.BLACK_CRUSH, value) }
+
+    var ghosting: Boolean
+        get() = sharedPreferences.getBoolean(AppUtils.GHOSTING, false)
+        set(value) = sharedPreferences.edit() { putBoolean(AppUtils.GHOSTING, value) }
 }

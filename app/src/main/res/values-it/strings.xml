@@ -307,7 +307,26 @@
     <string name="fluid_motion">MOVIMENTO FLUIDO</string>
     <string name="light_bleed">FUGA DI LUCE</string>
     <string name="black_crush">PERDITA DI DETTAGLI NELLE OMBRE</string>
-    <string name="gosthing">EFFETTO SCIA (GHOSTING)</string>
+    <string name="ghosting">EFFETTO SCIA (GHOSTING)</string>
+    <string name="rgb_stripes_title">Strisce RGB x%1$d</string>
+    <string name="color_white">Bianco</string>
+    <string name="color_black">Nero</string>
+    <string name="color_red">Rosso</string>
+    <string name="color_green">Verde</string>
+    <string name="color_blue">Blu</string>
+    <string name="color_cyan">Ciano</string>
+    <string name="color_magenta">Magenta</string>
+    <string name="color_yellow">Giallo</string>
+    <string name="fps_format">%1$d FPS</string>
+    <string name="level_1">Livello 1</string>
+    <string name="level_2">Livello 2</string>
+    <string name="level_3">Livello 3</string>
+    <string name="shadow_vertical_low">Verticale bassa</string>
+    <string name="shadow_vertical_full">Verticale completa</string>
+    <string name="shadow_horizontal_low">Orizzontale bassa</string>
+    <string name="shadow_horizontal_full">Orizzontale completa</string>
+    <string name="retention_wait_then_gray">Attesa, poi grigio</string>
+    <string name="retention_any_retained_image">È rimasta un\'immagine nello sfondo?</string>
     <string-array name="color_lines">
         <item>Linee grigie</item>
         <item>Linee gialle</item>

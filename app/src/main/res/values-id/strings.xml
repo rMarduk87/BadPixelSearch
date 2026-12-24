@@ -307,5 +307,24 @@
     <string name="fluid_motion">GERAKAN MENGALIR</string>
     <string name="light_bleed">KEBOCORAN CAHAYA</string>
     <string name="black_crush">BLACK CRUSH</string>
-    <string name="gosthing">GHOSTING</string>
+    <string name="ghosting">GHOSTING</string>
+    <string name="rgb_stripes_title">Garis RGB x%1$d</string>
+    <string name="color_white">Putih</string>
+    <string name="color_black">Hitam</string>
+    <string name="color_red">Merah</string>
+    <string name="color_green">Hijau</string>
+    <string name="color_blue">Biru</string>
+    <string name="color_cyan">Sian</string>
+    <string name="color_magenta">Magenta</string>
+    <string name = "color_yellow">Kuning</string>
+    <string name="fps_format">%1$d FPS</string>
+    <string name="level_1">Level 1</string>
+    <string name="level_2">Level 2</string>
+    <string name="level_3">Level 3</string>
+    <string name="shadow_vertical_low">Vertikal rendah</string>
+    <string name="shadow_vertical_full">Vertikal penuh</string>
+    <string name="shadow_horizontal_low">Horizontal rendah</string>
+    <string name="shadow_horizontal_full">Horizontal penuh</string>
+    <string name="retention_wait_then_gray">Tunggu, lalu abu-abu</string>
+    <string name="retention_any_retained_image">Apakah ada bayangan gambar yang tertinggal?</string>
 </resources>

@@ -152,6 +152,7 @@
     <string name="normal_fonts">الخطوط العادية</string>
     <string name="italic_fonts">الخطوط المائلة</string>
     <string name="bold_fonts">الخطوط العريضة</string>
+    <string name="dead_pixel_test">اختبار البكسل التالف</string>
     <string name="bold_italic_fonts">الخطوط العريضة المائلة</string>
     <string name="font_families">عائلات الخطوط</string>
     <string name="reading_test">اختبار القراءة</string>
@@ -159,16 +160,16 @@
     <string name="camera1">الكاميرا 1</string>
     <string name="camera2">"الكاميرا 2 "</string>
     <string name="fix_tests">إصلاح البكسلات</string>
-    <string name="bw_test"><![CDATA[اختبار الأبيض والأسود]]</string>
-    <string name="noise_test">اختبار الضوضاء</string>
-    <string name="snow">رقاقات الثلج</string>
+    <string name="bw_test"><![CDATA[اختبار الأسود والأبيض]]></string>
+    <string name="noise_test">اختبار التشويش</string>
+    <string name="snow">نقاط عشوائية (ثلوج)</string>
     <string name="horizontal_line_test">خط أفقي</string>
     <string name="vertical_line_test">خط عمودي</string>
     <string name="hori_rect_test">مستطيل أفقي</string>
     <string name="vertical_rectangle_test">مستطيل عمودي</string>
     <string name="fix_test">إصلاح</string>
     <string name="gray_text">نص رمادي</string>
-    <string name="xsmall">صغير جدًا</string>
+    <string name="xsmall">صغير جداً</string>
     <string name="text_1">abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz</string>
     <string name="text_1_cap">ABCDEFGHIJKLMNOPQRSTUVWXYZABCDEFGHIJKLMNOPQRSTUVWXYZABCDEFGHIJKLMNOPQRSTUVWXYZ</string>
     <string name="text_numb_symbol"><![CDATA[0123456789012345678901234567890123456789012345678901234 @ # $ % ^ & | = . - _ ! ? , ( ) + - * < > / \\]]></string>
@@ -306,5 +307,24 @@
     <string name="fluid_motion">حركة انسيابية</string>
     <string name="light_bleed">تسريب الضوء</string>
     <string name="black_crush">فقدان تفاصيل الظلال (Black Crush)</string>
-    <string name="gosthing">ظاهرة التظليل (Ghosting)</string>
+    <string name="ghosting">ظاهرة التظليل (Ghosting)</string>
+    <string name="rgb_stripes_title">شرائط RGB عدد %1$d</string>
+    <string name="color_white">أبيض</string>
+    <string name="color_black">أسود</string>
+    <string name="color_red">أحمر</string>
+    <string name="color_green">أخضر</string>
+    <string name="color_blue">أزرق</string>
+    <string name="color_cyan">سماوي</string>
+    <string name="color_magenta">أرجواني</string>
+    <string name="color_yellow">أصفر</string>
+    <string name="fps_format">%1$d إطار في الثانية</string>
+    <string name="level_1">المستوى 1</string>
+    <string name="level_2">المستوى 2</string>
+    <string name="level_3">المستوى 3</string>
+    <string name="shadow_vertical_low">ظل عمودي منخفض</string>
+    <string name="shadow_vertical_full">ظل عمودي كامل</string>
+    <string name="shadow_horizontal_low">ظل أفقي منخفض</string>
+    <string name="shadow_horizontal_full">ظل أفقي كامل</string>
+    <string name="retention_wait_then_gray">انتظر، ثم عرض اللون الرمادي</string>
+    <string name="retention_any_retained_image">هل توجد أي صورة عالقة؟</string>
 </resources>

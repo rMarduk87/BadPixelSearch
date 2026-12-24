@@ -306,5 +306,24 @@
     <string name="fluid_motion">फ्लुइड मोशन</string>
     <string name="light_bleed">लाइट ब्लीड</string>
     <string name="black_crush">ब्लैक क्रश</string>
-    <string name="gosthing">घोस्टिंग</string>
+    <string name="ghosting">घोस्टिंग</string>
+    <string name="rgb_stripes_title">RGB स्ट्राइप्स x%1$d</string>
+    <string name="color_white">सफ़ेद</string>
+    <string name="color_black">काला</string>
+    <string name="color_red">लाल</string>
+    <string name="color_green">हरा</string>
+    <string name="color_blue">नीला</string>
+    <string name="color_cyan">सियान</string>
+    <string name="color_magenta">मैजेंटा</string>
+    <string name="color_yellow">पीला</string>
+    <string name="fps_format">%1$d FPS</string>
+    <string name="level_1">लेवल 1</string>
+    <string name="level_2">लेवल 2</string>
+    <string name="level_3">लेवल 3</string>
+    <string name="shadow_vertical_low">वर्टिकल लो</string>
+    <string name="shadow_vertical_full">वर्टिकल फुल</string>
+    <string name="shadow_horizontal_low">हॉरिजॉन्टल लो</string>
+    <string name="shadow_horizontal_full">हॉरिजॉन्टल फुल</string>
+    <string name="retention_wait_then_gray">इंतज़ार करें, फिर ग्रे</string>
+    <string name="retention_any_retained_image">क्या कोई इमेज रह गई है?</string>
 </resources>

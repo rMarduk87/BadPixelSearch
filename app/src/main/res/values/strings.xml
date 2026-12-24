@@ -326,7 +326,26 @@
     <string name="fluid_motion">FLUID MOTION</string>
     <string name="light_bleed">LIGHT BLEED</string>
     <string name="black_crush">BLACK CRUSH</string>
-    <string name="gosthing">GOSTHING</string>
+    <string name="ghosting">GHOSTING</string>
+    <string name="rgb_stripes_title">RGB stripes x%1$d</string>
+    <string name="color_white">White</string>
+    <string name="color_black">Black</string>
+    <string name="color_red">Red</string>
+    <string name="color_green">Green</string>
+    <string name="color_blue">Blue</string>
+    <string name="color_cyan">Cyan</string>
+    <string name="color_magenta">Magenta</string>
+    <string name="color_yellow">Yellow</string>
+    <string name="fps_format">%1$d FPS</string>
+    <string name="level_1">Level 1</string>
+    <string name="level_2">Level 2</string>
+    <string name="level_3">Level 3</string>
+    <string name="shadow_vertical_low">Vertical low</string>
+    <string name="shadow_vertical_full">Vertical full</string>
+    <string name="shadow_horizontal_low">Horizontal low</string>
+    <string name="shadow_horizontal_full">Horizontal full</string>
+    <string name="retention_wait_then_gray">Wait, then gray</string>
+    <string name="retention_any_retained_image">Any retained image?</string>
     <string-array name="color_lines">
         <item>Gray lines</item>
         <item>Yellow lines</item>

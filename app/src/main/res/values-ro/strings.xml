@@ -306,5 +306,24 @@
     <string name="fluid_motion">MIȘCARE FLUIDĂ</string>
     <string name="light_bleed">SCURGERI DE LUMINĂ</string>
     <string name="black_crush">PIERDEREA DETALIILOR ÎN NEGRU</string>
-    <string name="gosthing">EFECT DE URMĂ (GHOSTING)</string>
+    <string name="ghosting">EFECT DE URMĂ (GHOSTING)</string>
+    <string name="rgb_stripes_title">Benzi RGB x%1$d</string>
+    <string name="color_white">Alb</string>
+    <string name="color_black">Negru</string>
+    <string name="color_red">Roșu</string>
+    <string name="color_green">Verde</string>
+    <string name="color_blue">Albastru</string>
+    <string name="color_cyan">Cyan</string>
+    <string name="color_magenta">Magenta</string>
+    <string name="color_yellow">Galben</string>
+    <string name="fps_format">%1$d FPS</string>
+    <string name="level_1">Nivelul 1</string>
+    <string name="level_2">Nivelul 2</string>
+    <string name="level_3">Nivelul 3</string>
+    <string name="shadow_vertical_low">Verticală redusă</string>
+    <string name="shadow_vertical_full">Verticală completă</string>
+    <string name="shadow_horizontal_low">Orizontală redusă</string>
+    <string name="shadow_horizontal_full">Orizontală completă</string>
+    <string name="retention_wait_then_gray">Așteptare, apoi gri</string>
+    <string name="retention_any_retained_image">Există vreo imagine remanentă?</string>
 </resources>

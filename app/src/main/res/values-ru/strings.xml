@@ -306,5 +306,24 @@
     <string name="fluid_motion">ПЛАВНОСТЬ ДВИЖЕНИЯ</string>
     <string name="light_bleed">УТЕЧКА ПОДСВЕТКИ</string>
     <string name="black_crush">ПОТЕРЯ ДЕТАЛЕЙ В ТЕМНЫХ УЧАСТКАХ</string>
-    <string name="gosthing">ЭФФЕКТ ПРИЗРАКА (ГОСТИНГ)</string>
+    <string name="ghosting">ЭФФЕКТ ПРИЗРАКА (ГОСТИНГ)</string>
+    <string name="rgb_stripes_title">RGB-полосы x%1$d</string>
+    <string name="color_white">Белый</string>
+    <string name="color_black">Черный</string>
+    <string name="color_red">Красный</string>
+    <string name="color_green">Зеленый</string>
+    <string name="color_blue">Синий</string>
+    <string name="color_cyan">Голубой</string>
+    <string name="color_magenta">Пурпурный</string>
+    <string name="color_yellow">Желтый</string>
+    <string name="fps_format">%1$d FPS</string>
+    <string name="level_1">Уровень 1</string>
+    <string name="level_2">Уровень 2</string>
+    <string name="level_3">Уровень 3</string>
+    <string name="shadow_vertical_low">Вертикальная (слабая)</string>
+    <string name="shadow_vertical_full">Вертикальная (полная)</string>
+    <string name="shadow_horizontal_low">Горизонтальная (слабая)</string>
+    <string name="shadow_horizontal_full">Горизонтальная (полная)</string>
+    <string name="retention_wait_then_gray">Ожидание, затем серый фон</string>
+    <string name="retention_any_retained_image">Остаточное изображение?</string>
 </resources>

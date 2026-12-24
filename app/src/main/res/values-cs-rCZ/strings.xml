@@ -305,5 +305,24 @@
     <string name="fluid_motion">Plynulý pohyb</string>
     <string name="light_bleed">Únik světla</string>
     <string name="black_crush">Ztráta detailů v černé</string>
-    <string name="gosthing">Duchové (ghosting)</string>
+    <string name="ghosting">Duchové (ghosting)</string>
+    <string name="rgb_stripes_title">RGB pruhy x%1$d</string>
+    <string name="color_white">Bílá</string>
+    <string name="color_black">Černá</string>
+    <string name="color_red">Červená</string>
+    <string name="color_green">Zelená</string>
+    <string name="color_blue">Modrá</string>
+    <string name="color_cyan">Azurová</string>
+    <string name="color_magenta">Purpurová</string>
+    <string name="color_yellow">Žlutá</string>
+    <string name="fps_format">%1$d FPS</string>
+    <string name="level_1">Úroveň 1</string>
+    <string name="level_2">Úroveň 2</string>
+    <string name="level_3">Úroveň 3</string>
+    <string name="shadow_vertical_low">Svislý – nízký</string>
+    <string name="shadow_vertical_full">Svislý – plný</string>
+    <string name="shadow_horizontal_low">Vodorovný – nízký</string>
+    <string name="shadow_horizontal_full">Vodorovný – plný</string>
+    <string name="retention_wait_then_gray">Počkat, poté šedá</string>
+    <string name="retention_any_retained_image">Zůstal na obrazovce nějaký obraz?</string>
 </resources>

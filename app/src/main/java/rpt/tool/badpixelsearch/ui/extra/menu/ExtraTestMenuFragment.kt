@@ -33,7 +33,7 @@ class ExtraTestMenuFragment : BaseFragment<TestsMenuSixBinding>(TestsMenuSixBind
         binding.text3.text = requireContext().getString(R.string.fluid_motion)
         binding.text4.text = requireContext().getString(R.string.light_bleed)
         binding.text5.text = requireContext().getString(R.string.black_crush)
-        binding.text6.text = requireContext().getString(R.string.gosthing)
+        binding.text6.text = requireContext().getString(R.string.ghosting)
 
         setupNumbers()
 
@@ -48,11 +48,11 @@ class ExtraTestMenuFragment : BaseFragment<TestsMenuSixBinding>(TestsMenuSixBind
         binding.option1.setOnClickListener{
             executeWithSound {
                 binding.touch1.visibility = View.VISIBLE
-                SharedPreferencesManager.colorTestPurity = true
+                SharedPreferencesManager.rgbLayout = true
                 SharedPreferencesManager.typeMode = 0
                 safeNavController(R.id.main_activity_nav_host_fragment)?.safeNavigate(
-                    ColorTestMenuFragmentDirections
-                        .actionColorTestsMenuFragmentToBadPixelSearchFragment()
+                    ExtraTestMenuFragmentDirections
+                        .actionExtraMenuFragmentToRgbLayoutFragment()
                 )
             }
         }
@@ -60,10 +60,10 @@ class ExtraTestMenuFragment : BaseFragment<TestsMenuSixBinding>(TestsMenuSixBind
         binding.option2.setOnClickListener {
             executeWithSound {
                 binding.touch2.visibility = View.VISIBLE
-                SharedPreferencesManager.colorTestGradient = true
+                SharedPreferencesManager.viewAngle = true
                 safeNavController(R.id.main_activity_nav_host_fragment)?.safeNavigate(
-                    ColorTestMenuFragmentDirections
-                        .actionColorTestsMenuFragmentToGradientTestFragment()
+                    ExtraTestMenuFragmentDirections
+                        .actionExtraMenuFragmentToViewingAngleFragment()
                 )
             }
         }
@@ -71,19 +71,21 @@ class ExtraTestMenuFragment : BaseFragment<TestsMenuSixBinding>(TestsMenuSixBind
         binding.option3.setOnClickListener {
             executeWithSound {
                 binding.touch3.visibility = View.VISIBLE
-                SharedPreferencesManager.colorTestScales = true
-                safeNavController(R.id.main_activity_nav_host_fragment)?.safeNavigate(ColorTestMenuFragmentDirections
-                    .actionColorTestsMenuFragmentToColorScalesFragment())
+                SharedPreferencesManager.fluidMotion = true
+                safeNavController(R.id.main_activity_nav_host_fragment)?.safeNavigate(
+                    ExtraTestMenuFragmentDirections
+                        .actionExtraMenuFragmentToFluidMotionFragment()
+                    )
             }
         }
 
         binding.option4.setOnClickListener {
             executeWithSound {
                 binding.touch4.visibility = View.VISIBLE
-                SharedPreferencesManager.colorTestShades = true
+                SharedPreferencesManager.lightBleed = true
                 safeNavController(R.id.main_activity_nav_host_fragment)?.safeNavigate(
-                    ColorTestMenuFragmentDirections
-                        .actionColorTestsMenuFragmentToColorShadeFragment()
+                    ExtraTestMenuFragmentDirections.
+                    actionExtraMenuFragmentToLightBleedFragment()
                 )
             }
         }
@@ -91,41 +93,42 @@ class ExtraTestMenuFragment : BaseFragment<TestsMenuSixBinding>(TestsMenuSixBind
         binding.option5.setOnClickListener {
             executeWithSound {
                 binding.touch5.visibility = View.VISIBLE
-                SharedPreferencesManager.colorTestGamma = true
+                SharedPreferencesManager.blackCrush = true
                 safeNavController(R.id.main_activity_nav_host_fragment)?.safeNavigate(
-                    ColorTestMenuFragmentDirections
-                        .actionColorTestsMenuFragmentToGammaColorFragment())
+                    ExtraTestMenuFragmentDirections
+                        .actionExtraMenuFragmentToBlackCrushFragment()
+                )
             }
         }
 
         binding.option6.setOnClickListener {
             executeWithSound {
                 binding.touch6.visibility = View.VISIBLE
-                SharedPreferencesManager.colorTestLine = true
+                SharedPreferencesManager.ghosting = true
                 safeNavController(R.id.main_activity_nav_host_fragment)?.safeNavigate(
-                    ColorTestMenuFragmentDirections
-                        .actionColorTestsMenuFragmentToColorLineTestFragment())
+                    ExtraTestMenuFragmentDirections
+                        .actionExtraMenuFragmentToGhostingFragment())
             }
         }
     }
 
     private fun setupNumbers() {
-        if (SharedPreferencesManager.colorTestPurity) {
+        if (SharedPreferencesManager.rgbLayout) {
             binding.touch1.visibility = View.VISIBLE
         }
-        if (SharedPreferencesManager.colorTestGradient) {
+        if (SharedPreferencesManager.viewAngle) {
             binding.touch2.visibility = View.VISIBLE
         }
-        if (SharedPreferencesManager.colorTestScales) {
+        if (SharedPreferencesManager.fluidMotion) {
             binding.touch3.visibility = View.VISIBLE
         }
-        if (SharedPreferencesManager.colorTestShades) {
+        if (SharedPreferencesManager.lightBleed) {
             binding.touch4.visibility = View.VISIBLE
         }
-        if (SharedPreferencesManager.colorTestGamma) {
+        if (SharedPreferencesManager.blackCrush) {
             binding.touch5.visibility = View.VISIBLE
         }
-        if (SharedPreferencesManager.colorTestLine) {
+        if (SharedPreferencesManager.ghosting) {
             binding.touch6.visibility = View.VISIBLE
         }
     }

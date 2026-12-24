@@ -306,5 +306,24 @@
     <string name="fluid_motion">滑らかな動き</string>
     <string name="light_bleed">光漏れ</string>
     <string name="black_crush">黒つぶれ</string>
-    <string name="gosthing">ゴースト</string>
+    <string name="ghosting">ゴースト</string>
+    <string name="rgb_stripes_title">RGBストライプ x%1$d</string>
+    <string name="color_white">白</string>
+    <string name="color_black">黒</string>
+    <string name="color_red">赤</string>
+    <string name="color_green">緑</string>
+    <string name="color_blue">青</string>
+    <string name="color_cyan">シアン</string>
+    <string name="color_magenta">マゼンタ</string>
+    <string name="color_yellow">黄</string>
+    <string name="fps_format">%1$d FPS</string>
+    <string name="level_1">レベル 1</string>
+    <string name="level_2">レベル 2</string>
+    <string name="level_3">レベル 3</string>
+    <string name="shadow_vertical_low">垂直（低）</string>
+    <string name="shadow_vertical_full">垂直（全）</string>
+    <string name="shadow_horizontal_low">水平（低）</string>
+    <string name="shadow_horizontal_full">水平（全）</string>
+    <string name="retention_wait_then_gray">待機後、グレー表示</string>
+    <string name="retention_any_retained_image">残像はありますか？</string>
 </resources>

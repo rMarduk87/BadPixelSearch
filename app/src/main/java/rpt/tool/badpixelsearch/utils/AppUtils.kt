@@ -4,8 +4,6 @@ import android.app.Activity
 import android.content.ClipData
 import android.content.ClipboardManager
 import android.content.Context
-import android.hardware.camera2.CameraCharacteristics
-import android.hardware.camera2.CameraManager
 import android.os.Build
 import android.view.Window
 import android.widget.Toast
@@ -132,6 +130,12 @@ class AppUtils {
         const val FLOWER_PICTURES: String = "flower_pictures"
         const val VISUAL_PATTERNS: String = "visual_patterns"
         const val OPTICAL_ILLUSION: String = "optical_illusion"
+        const val RGB_LAYOUT: String = "rgb_layout"
+        const val VIEW_ANGLE: String = "view_angle"
+        const val FLUID_MOTION: String = "fluid_motion"
+        const val LIGHT_BLEED: String = "light_bleed"
+        const val BLACK_CRUSH: String = "black_crush"
+        const val GHOSTING: String = "ghosting"
 
         fun hasNotchOrFrontCamera(context: Context, window: Window?): Boolean {
             // Check for display cutout (notch/punch hole) which is what matters for UI overlap

@@ -306,5 +306,24 @@
     <string name="fluid_motion">유연한 움직임</string>
     <string name="light_bleed">빛샘 현상</string>
     <string name="black_crush">블랙 크러시</string>
-    <string name="gosthing">고스팅(잔상)</string>
+    <string name="ghosting">고스팅(잔상)</string>
+    <string name="rgb_stripes_title">RGB 스트라이프 x%1$d</string>
+    <string name="color_white">흰색</string>
+    <string name="color_black">검은색</string>
+    <string name="color_red">빨간색</string>
+    <string name="color_green">초록색</string>
+    <string name="color_blue">파란색</string>
+    <string name="color_cyan">청록색</string>
+    <string name="color_magenta">자홍색</string>
+    <string name="color_yellow">노란색</string>
+    <string name="fps_format">%1$d FPS</string>
+    <string name="level_1">레벨 1</string>
+    <string name="level_2">레벨 2</string>
+    <string name="level_3">레벨 3</string>
+    <string name="shadow_vertical_low">수직(낮음)</string>
+    <string name="shadow_vertical_full">수직(전체)</string>
+    <string name="shadow_horizontal_low">수평(낮음)</string>
+    <string name="shadow_horizontal_full">수평(전체)</string>
+    <string name="retention_wait_then_gray">대기 후 회색 표시</string>
+    <string name="retention_any_retained_image">잔상이 남아 있나요?</string>
 </resources>

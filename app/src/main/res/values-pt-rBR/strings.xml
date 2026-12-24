@@ -306,5 +306,24 @@
     <string name="fluid_motion">MOVIMENTO FLUIDO</string>
     <string name="light_bleed">FUGA DE LUZ</string>
     <string name="black_crush">PERDA DE DETALHE NOS PRETOS</string>
-    <string name="gosthing">EFEITO FANTASMA</string>
+    <string name="ghosting">EFEITO FANTASMA</string>
+    <string name="rgb_stripes_title">Faixas RGB x%1$d</string>
+    <string name="color_white">Branco</string>
+    <string name="color_black">Preto</string>
+    <string name="color_red">Vermelho</string>
+    <string name="color_green">Verde</string>
+    <string name="color_blue">Azul</string>
+    <string name="color_cyan">Ciano</string>
+    <string name="color_magenta">Magenta</string>
+    <string name="color_yellow">Amarelo</string>
+    <string name="fps_format">%1$d FPS</string>
+    <string name="level_1">Nível 1</string>
+    <string name="level_2">Nível 2</string>
+    <string name="level_3">Nível 3</string>
+    <string name="shadow_vertical_low">Vertical baixa</string>
+    <string name="shadow_vertical_full">Vertical total</string>
+    <string name="shadow_horizontal_low">Horizontal baixa</string>
+    <string name="shadow_horizontal_full">Horizontal total</string>
+    <string name="retention_wait_then_gray">Aguardar, depois cinzento</string>
+    <string name="retention_any_retained_image">Existe alguma imagem retida?</string>
 </resources>

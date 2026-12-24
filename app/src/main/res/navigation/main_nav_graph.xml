@@ -551,6 +551,60 @@
         android:name="rpt.tool.badpixelsearch.ui.extra.menu.ExtraTestMenuFragment"
         android:label="ExtraMenuTestFragment"
         tools:layout="@layout/tests_menu_six">
-    </fragment>
 
+        <action
+            android:id="@+id/action_extraMenuFragment_to_rgbLayoutFragment"
+            app:destination="@id/RGBLayoutFragment" />
+        <action
+            android:id="@+id/action_extraMenuFragment_to_viewingAngleFragment"
+            app:destination="@id/ViewingAngleFragment" />
+        <action
+            android:id="@+id/action_extraMenuFragment_to_fluidMotionFragment"
+            app:destination="@id/FluidMotionFragment" />
+        <action
+            android:id="@+id/action_extraMenuFragment_to_lightBleedFragment"
+            app:destination="@id/LightBleedFragment" />
+        <action
+            android:id="@+id/action_extraMenuFragment_to_blackCrushFragment"
+            app:destination="@id/BlackCrushFragment" />
+        <action
+            android:id="@+id/action_extraMenuFragment_to_ghostingFragment"
+            app:destination="@id/GhostingFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/RGBLayoutFragment"
+        android:name="rpt.tool.badpixelsearch.ui.extra.rgb.RgbLayoutTestFragment"
+        android:label="RGBLayoutFragment"
+        tools:layout="@layout/fragment_rgb_layout">
+    </fragment>
+    <fragment
+        android:id="@+id/ViewingAngleFragment"
+        android:name="rpt.tool.badpixelsearch.ui.extra.angle.ViewingAngleTestFragment"
+        android:label="ViewingAngleFragment"
+        tools:layout="@layout/fragment_viewing_angle">
+    </fragment>
+    <fragment
+        android:id="@+id/FluidMotionFragment"
+        android:name="rpt.tool.badpixelsearch.ui.extra.fluid.FluidMotionTestFragment"
+        android:label="FluidMotionFragment"
+        tools:layout="@layout/fragment_fluid_motion">
+    </fragment>
+    <fragment
+        android:id="@+id/LightBleedFragment"
+        android:name="rpt.tool.badpixelsearch.ui.extra.light.LightBleedTestFragment"
+        android:label="LightBleedFragment"
+        tools:layout="@layout/fragment_light_bleed">
+    </fragment>
+    <fragment
+        android:id="@+id/BlackCrushFragment"
+        android:name="rpt.tool.badpixelsearch.ui.extra.black.BlackCrushTestFragment"
+        android:label="BlackCrushFragment"
+        tools:layout="@layout/fragment_black_crush">
+    </fragment>
+    <fragment
+        android:id="@+id/GhostingFragment"
+        android:name="rpt.tool.badpixelsearch.ui.extra.ghosting.GhostingTestFragment"
+        android:label="GhostingFragment"
+        tools:layout="@layout/fragment_ghosting">
+    </fragment>
 </navigation>

@@ -306,5 +306,24 @@
     <string name="fluid_motion">AKICI HAREKET</string>
     <string name="light_bleed">IŞIK SIZMASI</string>
     <string name="black_crush">SİYAH DETAY KAYBI (BLACK CRUSH)</string>
-    <string name="gosthing">GÖLGE GÖRÜNTÜ (GHOSTING)</string>
+    <string name="ghosting">GÖLGE GÖRÜNTÜ (GHOSTING)</string>
+    <string name="rgb_stripes_title">RGB şeritleri x%1$d</string>
+    <string name="color_white">Beyaz</string>
+    <string name="color_black">Siyah</string>
+    <string name="color_red">Kırmızı</string>
+    <string name="color_green">Yeşil</string>
+    <string name="color_blue">Mavi</string>
+    <string name="color_cyan">Camgöbeği</string>
+    <string name="color_magenta">Macenta</string>
+    <string name="color_yellow">Sarı</string>
+    <string name="fps_format">%1$d FPS</string>
+    <string name="level_1">Seviye 1</string>
+    <string name="level_2">Seviye 2</string>
+    <string name="level_3">Seviye 3</string>
+    <string name="shadow_vertical_low">Dikey düşük</string>
+    <string name="shadow_vertical_full">Dikey tam</string>
+    <string name="shadow_horizontal_low">Yatay düşük</string>
+    <string name="shadow_horizontal_full">Yatay tam</string>
+    <string name="retention_wait_then_gray">Bekle, ardından gri</string>
+    <string name="retention_any_retained_image">Görüntü izi kaldı mı?</string>
 </resources>

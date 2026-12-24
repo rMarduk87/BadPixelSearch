@@ -306,5 +306,24 @@
     <string name="fluid_motion">БІРҚАЛЫПТЫ ҚОЗҒАЛЫС</string>
     <string name="light_bleed">ЖАРЫҚТЫҢ АҒЫП КЕТУІ</string>
     <string name="black_crush">ҚАРА ТҮСТІҢ ЖОҒАЛУЫ</string>
-    <string name="gosthing">ЕКІНШІЛІК ІЗДЕР (GHOSTING)</string>
+    <string name="ghosting">ЕКІНШІЛІК ІЗДЕР (GHOSTING)</string>
+    <string name="rgb_stripes_title">RGB жолақтары x%1$d</string>
+    <string name="color_white">Ақ</string>
+    <string name="color_black">Қара</string>
+    <string name="color_red">Қызыл</string>
+    <string name="color_green">Жасыл</string>
+    <string name="color_blue">Көк</string>
+    <string name="color_cyan">Көгілдір</string>
+    <string name="color_magenta">Қызғылт-күлгін</string>
+    <string name="color_yellow">Сары</string>
+    <string name="fps_format">%1$d FPS</string>
+    <string name="level_1">1-деңгей</string>
+    <string name="level_2">2-деңгей</string>
+    <string name="level_3">3-деңгей</string>
+    <string name="shadow_vertical_low">Тік, әлсіз</string>
+    <string name="shadow_vertical_full">Тік, толық</string>
+    <string name="shadow_horizontal_low">Көлденең, әлсіз</string>
+    <string name="shadow_horizontal_full">Көлденең, толық</string>
+    <string name="retention_wait_then_gray">Күту, содан кейін сұр түс</string>
+    <string name="retention_any_retained_image">Кескін ізі қалды ма?</string>
 </resources>
