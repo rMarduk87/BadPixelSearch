@@ -1,5 +1,6 @@
 package rpt.tool.badpixelsearch.utils.view.physics
 
+import rpt.tool.badpixelsearch.R
 import android.content.Context
 import android.graphics.*
 import android.hardware.Sensor
@@ -30,7 +31,7 @@ class GravityBallView @JvmOverloads constructor(
     /* ================= PAINT ================= */
 
     private val gridPaint = Paint(Paint.ANTI_ALIAS_FLAG).apply {
-        color = 0xFF8E24AA.toInt()
+        color = androidx.core.content.ContextCompat.getColor(context, R.color.color_ff8e24aa)
         strokeWidth = 2f
         style = Paint.Style.STROKE
     }
@@ -133,9 +134,9 @@ class GravityBallView @JvmOverloads constructor(
         val shader = RadialGradient(
             x, y, radius,
             intArrayOf(
-                0xFFD1A3FF.toInt(), // centro chiaro
-                0xFF9C27B0.toInt(),
-                0xFF4A0072.toInt()  // bordo scuro
+                androidx.core.content.ContextCompat.getColor(context, R.color.color_ffd1a3ff),
+                androidx.core.content.ContextCompat.getColor(context, R.color.color_ff9c27b0),
+                androidx.core.content.ContextCompat.getColor(context, R.color.color_ff4a0072)
             ),
             floatArrayOf(0f, 0.6f, 1f),
             Shader.TileMode.CLAMP

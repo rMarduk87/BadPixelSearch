@@ -1,3 +1,4 @@
+<?xml version='1.0' encoding='utf-8'?>
 <resources>
     <string name="app_name">Bad Pixel Search</string>
     <string name="info">Проведите по экрану, чтобы изменить цвет</string>
@@ -159,7 +160,7 @@
     <string name="camera1">КАМЕРА 1</string>
     <string name="camera2">КАМЕРА 2</string>
     <string name="fix_tests">ИСПРАВЛЕНИЕ ПИКСЕЛЕЙ</string>
-    <string name="bw_test"><![CDATA[ЧЕРНО-БЕЛЫЙ ТЕСТ]]></string>
+    <string name="bw_test">ЧЕРНО-БЕЛЫЙ ТЕСТ</string>
     <string name="noise_test">ТЕСТ ШУМА</string>
     <string name="snow">СНЕЖИНКИ</string>
     <string name="horizontal_line_test">ГОРИЗОНТАЛЬНАЯ ЛИНИЯ</string>
@@ -171,7 +172,7 @@
     <string name="xsmall">Xsmall</string>
     <string name="text_1">abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz</string>
     <string name="text_1_cap">ABCDEFGHIJKLMNOPQRSTUVWXYZABCDEFGHIJKLMNOPQRSTUVWXYZABCDEFGHIJKLMNOPQRSTUVWXYZ</string>
-    <string name="text_numb_symbol"><![CDATA[0123456789012345678901234567890123456789012345678901234 @ # $ % ^ & | = . - _ ! ? , ( ) + - * < > / \\]]></string>
+    <string name="text_numb_symbol">0123456789012345678901234567890123456789012345678901234 @ # $ % ^ &amp; | = . - _ ! ? , ( ) + - * &lt; &gt; / \\</string>
     <string name="small">Маленький</string>
     <string name="medium">Средний</string>
     <string name="large">Большой</string>
@@ -243,34 +244,120 @@
     <string name="sensor_info_title">Список датчиков устройства</string>
     <string name="_2d_gravity">2D гравитация</string>
     <string name="_3d_gravity">3D гравитация</string>
-    <string name="touch_tests">TOUCH TESTS </string>
-    <string name="drawing_tests">DRAWING TESTS </string>
+    <string name="touch_tests">ТЕСТЫ СЕНСОРНОГО ЭКРАНА</string>
+    <string name="drawing_tests">ТЕСТЫ РИСОВАНИЯ</string>
     <string name="_1">1</string>
     <string name="v">V</string>
-    <string name="drawing_test_full">DRAWING TESTS</string>
-    <string name="touch_test_1">Single touch</string>
-    <string name="touch_test_2">Single touch 2</string>
-    <string name="touch_test_3">Multi touch</string>
-    <string name="touch_test_4">Multi touch 2</string>
-    <string name="touch_test_5">Zoom and rotate</string>
-    <string name="touch_test_6">Response time</string>
-    <string name="touch_tests_full">TOUCH TESTS</string>
-    <string name="filled_0">Filled: 0%</string>
-    <string name="filled">Filled:</string>
-    <string name="drawing_test_1">Normal lines</string>
-    <string name="drawing_test_2">Normal lines 2</string>
-    <string name="drawing_test_3">Fading lines</string>
-    <string name="drawing_test_4">Fading lines 2</string>
-    <string name="drawing_test_5">Stylus lines</string>
-    <string name="drawing_test_6">Color lines</string>
-    <string name="touch_the_screen">Touch the screen</string>
-    <string name="fingers_0">Fingers: 0</string>
-    <string name="fingers">"Fingers: "</string>
-    <string name="quick_taps">Quick taps</string>
-    <string name="fill_all">Fill in all holes</string>
-    <string name="test_completed">Test Completed</string>
-    <string name="hole_filled">hole filled</string>
-    <string name="gray_lines">Gray lines</string>
+    <string name="drawing_test_full">ТЕСТЫ РИСОВАНИЯ</string>
+    <string name="touch_test_1">Одиночное касание</string>
+    <string name="touch_test_2">Одиночное касание 2</string>
+    <string name="touch_test_3">Мультитач</string>
+    <string name="touch_test_4">Мультитач 2</string>
+    <string name="touch_test_5">Масштабирование и поворот</string>
+    <string name="touch_test_6">Время отклика</string>
+    <string name="touch_tests_full">ТЕСТЫ СЕНСОРНОГО ЭКРАНА</string>
+    <string name="filled_0">Заполнено: 0%</string>
+    <string name="filled">Заполнено:</string>
+    <string name="drawing_test_1">Обычные линии</string>
+    <string name="drawing_test_2">Обычные линии 2</string>
+    <string name="drawing_test_3">Исчезающие линии</string>
+    <string name="drawing_test_4">Исчезающие линии 2</string>
+    <string name="drawing_test_5">Линии стилусом</string>
+    <string name="drawing_test_6">Цветные линии</string>
+    <string name="touch_the_screen">Коснитесь экрана</string>
+    <string name="fingers_0">Пальцы: 0</string>
+    <string name="fingers">"Пальцы: "</string>
+    <string name="quick_taps">Быстрые касания</string>
+    <string name="fill_all">Заполните все области</string>
+    <string name="test_completed">Тест завершен</string>
+    <string name="hole_filled">область заполнена</string>
+    <string name="gray_lines">Серые линии строк</string>
     <string name="app_log_viewer_pro">Log Viewer Pro</string>
     <string name="app_log_viewer_pro_link">https://play.google.com/store/apps/details?id=rpt.tool.logviewer_aprifilelogetxt</string>
-</resources>
+    <string name="device_identity">Идентификация устройства</string>
+    <string name="hardware_architecture">Аппаратное обеспечение и архитектура</string>
+    <string name="operating_system">Операционная система</string>
+    <string name="copy_all_specs">Скопировать все характеристики</string>
+    <string name="display_resolution_section">Разрешение и геометрия</string>
+    <string name="panel_refresh_section">Панель и частота обновления</string>
+    <string name="color_format_section">Цвет и формат</string>
+    <string name="copied_to_clipboard">Характеристики скопированы в буфер обмена</string>
+    <string name="play_google">https://play.google.com/store/apps/developer?id=RP+Technologies&amp;utm_source=emea_Med</string>
+    <string name="touch_test_7">Чувствительность по краям</string>
+    <string name="close">Закрыть</string>
+    <string name="perimeter_coverage">Охват по периметру</string>
+    <string name="reset">Сброс</string>
+    <string name="finish">Завершить</string>
+    <string name="edge_sensitivity_title">Чувствительность по краям</string>
+    <string name="edge_sensitivity_hint">Проведите пальцем вдоль всех 4 внешних границ, чтобы проверить отклик сенсора по краям экрана</string>
+    <string name="top_edge">Верхний край</string>
+    <string name="bottom_edge">Нижний край</string>
+    <string name="left_edge">Левый край</string>
+    <string name="right_edge">Правый край</string>
+    <string name="contrast_tests">ТЕСТЫ КОНТРАСТНОСТИ</string>
+    <string name="extra_tests">ДОПОЛНИТЕЛЬНЫЕ ТЕСТЫ</string>
+    <string name="big_colored_bars">КРУПНЫЕ ЦВЕТНЫЕ ПОЛОСЫ</string>
+    <string name="color_spectrum">ЦВЕТОВОЙ СПЕКТР</string>
+    <string name="animal_pictures">ИЗОБРАЖЕНИЯ ЖИВОТНЫХ</string>
+    <string name="flower_pictures">ИЗОБРАЖЕНИЯ ЦВЕТОВ</string>
+    <string name="visual_patterns">ВИЗУАЛЬНЫЕ УЗОРЫ</string>
+    <string name="optical_illusions">ОПТИЧЕСКИЕ ИЛЛЮЗИИ</string>
+    <string name="rgb_layout">РАСПОЛОЖЕНИЕ RGB-СУБПИКСЕЛЕЙ</string>
+    <string name="viewing_angle">УГОЛ ОБЗОРА</string>
+    <string name="fluid_motion">ПЛАВНОСТЬ ДВИЖЕНИЯ</string>
+    <string name="light_bleed">УТЕЧКА ПОДСВЕТКИ</string>
+    <string name="black_crush">ПОТЕРЯ ДЕТАЛЕЙ В ТЕМНЫХ УЧАСТКАХ</string>
+    <string name="ghosting">ЭФФЕКТ ПРИЗРАКА (ГОСТИНГ)</string>
+    <string name="rgb_stripes_title">RGB-полосы x%1$d</string>
+    <string name="color_white">Белый</string>
+    <string name="color_black">Черный</string>
+    <string name="color_red">Красный</string>
+    <string name="color_green">Зеленый</string>
+    <string name="color_blue">Синий</string>
+    <string name="color_cyan">Голубой</string>
+    <string name="color_magenta">Пурпурный</string>
+    <string name="color_yellow">Желтый</string>
+    <string name="fps_format">%1$d FPS</string>
+    <string name="level_1">Уровень 1</string>
+    <string name="level_2">Уровень 2</string>
+    <string name="level_3">Уровень 3</string>
+    <string name="shadow_vertical_low">Вертикальная (слабая)</string>
+    <string name="shadow_vertical_full">Вертикальная (полная)</string>
+    <string name="shadow_horizontal_low">Горизонтальная (слабая)</string>
+    <string name="shadow_horizontal_full">Горизонтальная (полная)</string>
+    <string name="retention_wait_then_gray">Ожидание, затем серый фон</string>
+    <string name="retention_any_retained_image">Остаточное изображение?</string>
+    <string name="w">W</string>
+    <string name="test_guidelines">Руководство по тестам</string>
+    <string name="camera_details">Сведения о камере</string>
+    <string name="no_camera_specs">Сведения о камере отсутствуют.</string>
+    <string name="camera_spec_type">Тип - %1$s</string>
+    <string name="camera_spec_focal_length">Фокусное расстояние - %1$s</string>
+    <string name="camera_spec_resolution">Разрешение - %1$s</string>
+    <string name="camera_spec_optical_zoom">Оптическое увеличение - %1$s</string>
+    <string name="camera_spec_aperture">Диафрагма - %1$s</string>
+    <string name="camera_spec_autofocus">Автофокус - %1$s</string>
+    <string name="camera_spec_iso">ISO - %1$s</string>
+    <string name="camera_spec_ois">Стабилизация - %1$s</string>
+    <string name="camera_spec_bw">Чёрно-белый режим - %1$s</string>
+    <string name="camera_spec_sensor">Датчик - %1$s</string>
+    <string name="camera_spec_fov">Поле зрения - %1$s</string>
+    <string name="camera_spec_flash">Вспышка - %1$s</string>
+    <string name="camera_index_title">Камера %1$d</string>
+    <string name="camera_type_front">Фронтальная</string>
+    <string name="camera_type_wide">Широкоугольная</string>
+    <string name="camera_type_ultrawide">Сверхширокоугольная</string>
+    <string name="camera_type_telephoto">Теле</string>
+    <string name="camera_type_external">Внешняя</string>
+    <string name="spec_unavailable">Не указано</string>
+    <string name="guidelines_color_tests" formatted="false">Эта группа проверяет равномерность, резкость и линейность яркости экрана. **Чистота** показывает насыщенные цвета. **Градиенты** проверяют плавные переходы. **Шкалы** имеют 16 уровней. **Оттенки** проверяют тонкие различия. **Гамма** оценивает яркость. **Линии** проверяют четкость.</string>
+    <string name="guidelines_animation_tests" formatted="false">Эта группа оценивает производительность, движение и стабильность обновления в 2D и 3D. Есть тесты 2D, 3D, гравитации, движущихся полос и вращения. Следите за FPS, плавностью, смазыванием и разрывами кадров.</string>
+    <string name="guidelines_rgb_colors" formatted="false">Эти тесты проверяют каналы RGB. **Красный**, **зелёный** и **синий** регулируются от 0 до 255. **Серый** проверяет нейтральный баланс. **Все цвета** управляет каналами отдельно, а **микшер** показывает сочетания каналов.</string>
+    <string name="guidelines_camera_tests" formatted="false">Этот раздел определяет фронтальную и основные задние камеры и проверяет режим съёмки. Сначала обнаруживается фронтальная камера, затем до шести задних. Для задних камер можно управлять вспышкой. На некоторых старых устройствах данные могут быть неполными.</string>
+    <string name="guidelines_system_fonts" formatted="false">Эти тесты проверяют доступные шрифты и читаемость: обычные и курсивные шрифты, семейства и текст разных размеров.</string>
+    <string name="guidelines_contrast_tests" formatted="false">Группа проверяет градиенты, различия цветов, контраст и резкость: цветные полосы, спектр, фотографии, геометрические узоры и оптические иллюзии помогают обнаружить полосы, ступенчатость и неравномерность.</string>
+    <string name="guidelines_extra_tests" formatted="false">Расширенные тесты анализируют субпиксели, частоту обновления и тёмные сцены: расположение RGB, углы обзора, плавность движения, подсветку, утраты деталей в чёрном и остаточное изображение.</string>
+    <string name="guidelines_touch_tests" formatted="false">Эти тесты проверяют сенсорный экран. Сетки находят мёртвые зоны, мультисенсор измеряет одновременные касания и координаты, масштабирование и поворот проверяют жесты, а время отклика измеряет задержку.</string>
+    <string name="guidelines_drawing_tests" formatted="false">Тесты оценивают точность, скорость и частоту дискретизации касаний с обычными и крупными линиями, затухающими линиями, стилусом и непрерывными цветными линиями.</string>
+    <string name="share_pdf">Поделиться PDF</string>
+<string name="_2" translatable="false">2</string><string name="_3" translatable="false">3</string><string name="_4" translatable="false">4</string><string name="_5" translatable="false">5</string><string name="_6" translatable="false">6</string><string name="_7" translatable="false">7</string><string name="_8" translatable="false">8</string><string name="app_marimo_care_link" translatable="false">https://play.google.com/store/apps/details?id=rpt.tool.marimocare</string><string name="app_marimo_care_name" translatable="false">Marimo Care</string><string name="app_pong_clock_link" translatable="false">https://play.google.com/store/apps/details?id=rpt.tool.pongclock</string><string name="app_pong_clock_name" translatable="false">Pong Clock</string><string name="b_format" translatable="false">B: %1$d</string><string name="dead_pixel_test">DEAD PIXEL TEST</string><string name="g_format" translatable="false">G: %1$d</string><string name="l_format" translatable="false">L: %1$d</string><string name="more_than_100ms" translatable="false">&gt;100ms</string><string name="ms_format" translatable="false">%1$d ms</string><string name="r_format" translatable="false">R: %1$d</string><string name="touch_coordinates" translatable="false">%1$d, %2$d</string><string name="zero_ms" translatable="false">0 ms</string></resources>

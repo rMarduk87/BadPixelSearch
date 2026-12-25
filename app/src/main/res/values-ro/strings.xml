@@ -1,3 +1,4 @@
+<?xml version='1.0' encoding='utf-8'?>
 <resources>
     <string name="app_name">Bad Pixel Search</string>
     <string name="info">Glisați pe ecran pentru a schimba culoarea</string>
@@ -159,7 +160,7 @@
     <string name="camera1">CAMERĂ 1</string>
     <string name="camera2">"CAMERĂ 2"</string>
     <string name="fix_tests">FIXARE PIXELI</string>
-    <string name="bw_test"><![CDATA[TEST ALB-NEGRU]]></string>
+    <string name="bw_test">TEST ALB-NEGRU</string>
     <string name="noise_test">TEST DE ZGOMOT</string>
     <string name="snow">FULGI DE ZĂPADĂ</string>
     <string name="horizontal_line_test">LINIE ORIZONTALĂ</string>
@@ -171,7 +172,7 @@
     <string name="xsmall">Xsmall</string>
     <string name="text_1">abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz</string>
     <string name="text_1_cap">ABCDEFGHIJKLMNOPQRSTUVWXYZABCDEFGHIJKLMNOPQRSTUVWXYZABCDEFGHIJKLMNOPQRSTUVWXYZ</string>
-    <string name="text_numb_symbol"><![CDATA[01234567890123456789012345678901234567890123456789012345678901234 @ # $ % ^ & | = . - _ ! ? , ( ) + - * < > / \\]]></string>
+    <string name="text_numb_symbol">01234567890123456789012345678901234567890123456789012345678901234 @ # $ % ^ &amp; | = . - _ ! ? , ( ) + - * &lt; &gt; / \\</string>
     <string name="small">Mic</string>
     <string name="medium">Mediu</string>
     <string name="large">Mare</string>
@@ -243,34 +244,120 @@
     <string name="sensor_info_title">Lista senzorilor dispozitivului</string>
     <string name="_2d_gravity">Gravitație 2D</string>
     <string name="_3d_gravity">Gravitație 3D</string>
-    <string name="touch_tests">TOUCH TESTS </string>
-    <string name="drawing_tests">DRAWING TESTS </string>
+    <string name="touch_tests">TESTE TACTILE </string>
+    <string name="drawing_tests">TESTE DE DESEN </string>
     <string name="_1">1</string>
     <string name="v">V</string>
-    <string name="drawing_test_full">DRAWING TESTS</string>
-    <string name="touch_test_1">Single touch</string>
-    <string name="touch_test_2">Single touch 2</string>
-    <string name="touch_test_3">Multi touch</string>
-    <string name="touch_test_4">Multi touch 2</string>
-    <string name="touch_test_5">Zoom and rotate</string>
-    <string name="touch_test_6">Response time</string>
-    <string name="touch_tests_full">TOUCH TESTS</string>
-    <string name="filled_0">Filled: 0%</string>
-    <string name="filled">Filled:</string>
-    <string name="drawing_test_1">Normal lines</string>
-    <string name="drawing_test_2">Normal lines 2</string>
-    <string name="drawing_test_3">Fading lines</string>
-    <string name="drawing_test_4">Fading lines 2</string>
-    <string name="drawing_test_5">Stylus lines</string>
-    <string name="drawing_test_6">Color lines</string>
-    <string name="touch_the_screen">Touch the screen</string>
-    <string name="fingers_0">Fingers: 0</string>
-    <string name="fingers">"Fingers: "</string>
-    <string name="quick_taps">Quick taps</string>
-    <string name="fill_all">Fill in all holes</string>
-    <string name="test_completed">Test Completed</string>
-    <string name="hole_filled">hole filled</string>
-    <string name="gray_lines">Gray lines</string>
+    <string name="drawing_test_full">TESTE DE DESEN</string>
+    <string name="touch_test_1">Atingere simplă</string>
+    <string name="touch_test_2">Atingere simplă 2</string>
+    <string name="touch_test_3">Atingeri multiple</string>
+    <string name="touch_test_4">Atingeri multiple 2</string>
+    <string name="touch_test_5">Zoom și rotire</string>
+    <string name="touch_test_6">Timp de răspuns</string>
+    <string name="touch_tests_full">TESTE TACTILE</string>
+    <string name="filled_0">Completat: 0%</string>
+    <string name="filled">Completat:</string>
+    <string name="drawing_test_1">Linii normale</string>
+    <string name="drawing_test_2">Linii normale 2</string>
+    <string name="drawing_test_3">Linii care dispar</string>
+    <string name="drawing_test_4">Linii care dispar 2</string>
+    <string name="drawing_test_5">Linii cu stylus</string>
+    <string name="drawing_test_6">Linii colorate</string>
+    <string name="touch_the_screen">Atinge ecranul</string>
+    <string name="fingers_0">Degete: 0</string>
+    <string name="fingers">"Degete: "</string>
+    <string name="quick_taps">Atingeri rapide</string>
+    <string name="fill_all">Umple toate spațiile</string>
+    <string name="test_completed">Test finalizat</string>
+    <string name="hole_filled">spațiu completat</string>
+    <string name="gray_lines">Gri linii</string>
     <string name="app_log_viewer_pro">Log Viewer Pro</string>
     <string name="app_log_viewer_pro_link">https://play.google.com/store/apps/details?id=rpt.tool.logviewer_aprifilelogetxt</string>
-</resources>
+    <string name="device_identity">Identitatea dispozitivului</string>
+    <string name="hardware_architecture">Hardware și arhitectură</string>
+    <string name="operating_system">Sistem de operare</string>
+    <string name="copy_all_specs">Copiază toate specificațiile</string>
+    <string name="display_resolution_section">Rezoluție și geometrie</string>
+    <string name="panel_refresh_section">Panou și frecvență</string>
+    <string name="color_format_section">Culoare și format</string>
+    <string name="copied_to_clipboard">Specificațiile au fost copiate în clipboard</string>
+    <string name="play_google">https://play.google.com/store/apps/developer?id=RP+Technologies&amp;utm_source=emea_Med</string>
+    <string name="touch_test_7">Sensibilitatea marginilor</string>
+    <string name="close">Închidere</string>
+    <string name="perimeter_coverage">Acoperirea perimetrului</string>
+    <string name="reset">Resetare</string>
+    <string name="finish">Finalizare</string>
+    <string name="edge_sensitivity_title">Sensibilitatea marginilor</string>
+    <string name="edge_sensitivity_hint">Glisați de-a lungul tuturor celor 4 margini exterioare pentru a verifica răspunsul digitizorului la margini</string>
+    <string name="top_edge">Marginea de sus</string>
+    <string name="bottom_edge">Marginea de jos</string>
+    <string name="left_edge">Marginea din stânga</string>
+    <string name="right_edge">Marginea din dreapta</string>
+    <string name="contrast_tests">TESTE DE CONTRAST</string>
+    <string name="extra_tests">TESTE SUPLIMENTARE</string>
+    <string name="big_colored_bars">BARE COLORATE MARI</string>
+    <string name="color_spectrum">SPECTRU DE CULORI</string>
+    <string name="animal_pictures">IMAGINI CU ANIMALE</string>
+    <string name="flower_pictures">IMAGINI CU FLORI</string>
+    <string name="visual_patterns">MODELE VIZUALE</string>
+    <string name="optical_illusions">ILUZII OPTICE</string>
+    <string name="rgb_layout">DISPUNERE RGB</string>
+    <string name="viewing_angle">UNGHI DE VIZUALIZARE</string>
+    <string name="fluid_motion">MIȘCARE FLUIDĂ</string>
+    <string name="light_bleed">SCURGERI DE LUMINĂ</string>
+    <string name="black_crush">PIERDEREA DETALIILOR ÎN NEGRU</string>
+    <string name="ghosting">EFECT DE URMĂ (GHOSTING)</string>
+    <string name="rgb_stripes_title">Benzi RGB x%1$d</string>
+    <string name="color_white">Alb</string>
+    <string name="color_black">Negru</string>
+    <string name="color_red">Roșu</string>
+    <string name="color_green">Verde</string>
+    <string name="color_blue">Albastru</string>
+    <string name="color_cyan">Cyan</string>
+    <string name="color_magenta">Magenta</string>
+    <string name="color_yellow">Galben</string>
+    <string name="fps_format">%1$d FPS</string>
+    <string name="level_1">Nivelul 1</string>
+    <string name="level_2">Nivelul 2</string>
+    <string name="level_3">Nivelul 3</string>
+    <string name="shadow_vertical_low">Verticală redusă</string>
+    <string name="shadow_vertical_full">Verticală completă</string>
+    <string name="shadow_horizontal_low">Orizontală redusă</string>
+    <string name="shadow_horizontal_full">Orizontală completă</string>
+    <string name="retention_wait_then_gray">Așteptare, apoi gri</string>
+    <string name="retention_any_retained_image">Există vreo imagine remanentă?</string>
+    <string name="w">W</string>
+    <string name="test_guidelines">Ghiduri de test</string>
+    <string name="camera_details">Detalii cameră</string>
+    <string name="no_camera_specs">Nu există specificații pentru cameră.</string>
+    <string name="camera_spec_type">Tip - %1$s</string>
+    <string name="camera_spec_focal_length">Distanță focală - %1$s</string>
+    <string name="camera_spec_resolution">Rezoluție - %1$s</string>
+    <string name="camera_spec_optical_zoom">Zoom optic - %1$s</string>
+    <string name="camera_spec_aperture">Diafragmă - %1$s</string>
+    <string name="camera_spec_autofocus">Autofocus - %1$s</string>
+    <string name="camera_spec_iso">ISO - %1$s</string>
+    <string name="camera_spec_ois">OIS - %1$s</string>
+    <string name="camera_spec_bw">Alb-negru - %1$s</string>
+    <string name="camera_spec_sensor">Senzor - %1$s</string>
+    <string name="camera_spec_fov">Câmp vizual - %1$s</string>
+    <string name="camera_spec_flash">Bliț - %1$s</string>
+    <string name="camera_index_title">Camera %1$d</string>
+    <string name="camera_type_front">Față</string>
+    <string name="camera_type_wide">Unghi larg</string>
+    <string name="camera_type_ultrawide">Ultra-wide</string>
+    <string name="camera_type_telephoto">Teleobiectiv</string>
+    <string name="camera_type_external">Externă</string>
+    <string name="spec_unavailable">Neraportat</string>
+    <string name="guidelines_color_tests" formatted="false">Acest grup verifică uniformitatea, claritatea și liniaritatea luminozității. **Puritate** afișează culori saturate. **Gradienți** verifică tranzițiile uniforme. **Scale** afișează 16 niveluri. **Nuanțe** verifică subtilitățile. **Gamma** măsoară luminozitatea. **Linii** verifică claritatea.</string>
+    <string name="guidelines_animation_tests" formatted="false">Acest grup evaluează performanța, mișcarea și stabilitatea cadrelor în 2D și 3D. Include teste 2D, 3D, gravitație, bare în mișcare și rotație. Observați FPS, fluiditatea, ghosting și tearing.</string>
+    <string name="guidelines_rgb_colors" formatted="false">Aceste teste verifică canalele RGB. **Nivel roșu**, **verde** și **albastru** ajustează fiecare canal de la 0 la 255. **Nivel gri** verifică balansul neutru. **Toate culorile** controlează componentele, iar **Mixer** afișează combinațiile.</string>
+    <string name="guidelines_camera_tests" formatted="false">Această secțiune detectează camerele frontală și spate și verifică captură. Camera frontală este detectată prima, apoi până la șase camere spate. Blițul poate fi controlat pentru camerele spate. Modelele vechi pot avea date incomplete.</string>
+    <string name="guidelines_system_fonts" formatted="false">Aceste teste verifică fonturile și lizibilitatea: fonturi normale, cursive, familii instalate și lectură pe mai multe dimensiuni de text.</string>
+    <string name="guidelines_contrast_tests" formatted="false">Acest grup verifică gradienții, variațiile de culoare, contrastul și claritatea folosind bare, spectru, fotografii, modele geometrice și iluzii optice pentru a identifica benzi, aliasing și neuniformitate.</string>
+    <string name="guidelines_extra_tests" formatted="false">Aceste teste avansate analizează subpixeli, rata de reîmprospătare și scene întunecate: layout RGB, unghi de vizualizare, mișcare fluidă, luminozitate laterală, pierderea detaliilor negre și persistența imaginii.</string>
+    <string name="guidelines_touch_tests" formatted="false">Aceste teste verifică ecranul tactil. Grilele detectează zonele moarte, multitouch măsoară punctele simultane și coordonatele, zoomul și rotația verifică gesturile, iar timpul de răspuns măsoară latența.</string>
+    <string name="guidelines_drawing_tests" formatted="false">Aceste teste verifică precizia, viteza și rata de eșantionare prin linii normale, mărite, care se estompează, stilou și linii continue pentru detectarea întreruperilor semnalului.</string>
+    <string name="share_pdf">Distribuie PDF</string>
+<string name="_2" translatable="false">2</string><string name="_3" translatable="false">3</string><string name="_4" translatable="false">4</string><string name="_5" translatable="false">5</string><string name="_6" translatable="false">6</string><string name="_7" translatable="false">7</string><string name="_8" translatable="false">8</string><string name="app_marimo_care_link" translatable="false">https://play.google.com/store/apps/details?id=rpt.tool.marimocare</string><string name="app_marimo_care_name" translatable="false">Marimo Care</string><string name="app_pong_clock_link" translatable="false">https://play.google.com/store/apps/details?id=rpt.tool.pongclock</string><string name="app_pong_clock_name" translatable="false">Pong Clock</string><string name="b_format" translatable="false">B: %1$d</string><string name="dead_pixel_test">DEAD PIXEL TEST</string><string name="g_format" translatable="false">G: %1$d</string><string name="l_format" translatable="false">L: %1$d</string><string name="more_than_100ms" translatable="false">&gt;100ms</string><string name="ms_format" translatable="false">%1$d ms</string><string name="r_format" translatable="false">R: %1$d</string><string name="touch_coordinates" translatable="false">%1$d, %2$d</string><string name="zero_ms" translatable="false">0 ms</string></resources>

@@ -82,7 +82,7 @@ class ColorShadeFragment :
 
             val shaded: Int
 
-            if (name == "Gray") {
+            if (name == getString(R.string.gray)) {
 
                 val baseGray = 0x8E
 

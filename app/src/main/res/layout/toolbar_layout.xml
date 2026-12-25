@@ -55,4 +55,16 @@
         android:visibility="invisible"
         app:tint="@color/white"
         android:contentDescription="@string/img" />
+
+    <TextView
+        android:id="@+id/wikiTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:text="@string/w"
+        android:textColor="@color/white"
+        android:textSize="20sp"
+        android:gravity="end|center_vertical"
+        android:textStyle="italic" />
+
 </LinearLayout>

@@ -11,9 +11,6 @@
         android:label="BadPixelSearchFragment"
         tools:layout="@layout/fragment_menu">
         <action
-            android:id="@+id/action_menuFragment_to_faqFragment"
-            app:destination="@id/FaqFragment" />
-        <action
             android:id="@+id/action_menuFragment_to_screenInfoFragment"
             app:destination="@id/ScreenInfoFragment" />
         <action
@@ -50,17 +47,11 @@
             android:id="@+id/action_menuFragment_to_drawingMenuFragment"
             app:destination="@id/DrawingMenuFragment" />
         <action
-            android:id="@+id/action_menuFragment_to_multiTestFragment"
-            app:destination="@id/MultiTestFragment" />
-    </fragment>
-    <fragment
-        android:id="@+id/FaqFragment"
-        android:name="rpt.tool.badpixelsearch.ui.faq.FaqFragment"
-        android:label="FaqFragment"
-        tools:layout="@layout/fragment_faq">
+            android:id="@+id/action_menuFragment_to_contrastMenuTestFragment"
+            app:destination="@id/ContrastMenuTestFragment" />
         <action
-            android:id="@+id/action_faqFragment_to_menuFragment"
-            app:destination="@id/MenuFragment" />
+            android:id="@+id/action_menuFragment_to_extraMenuTestFragment"
+            app:destination="@id/ExtraMenuTestFragment" />
     </fragment>
     <fragment
         android:id="@+id/ScreenInfoFragment"
@@ -402,6 +393,9 @@
         <action
             android:id="@+id/action_touchMenuFragment_to_responseTimeFragment"
             app:destination="@id/ResponseTimeFragment"/>
+        <action
+            android:id="@+id/action_touchMenuFragment_to_edgeSensitivityFragment"
+            app:destination="@id/EdgeSensitivityFragment"/>
     </fragment>
     <fragment
         android:id="@+id/SingleTouchFragment"
@@ -439,6 +433,12 @@
         android:label="ResponseTimeFragment"
         tools:layout="@layout/fragment_response_time_test">
     </fragment>
+    <fragment
+        android:id="@+id/EdgeSensitivityFragment"
+        android:name="rpt.tool.badpixelsearch.ui.touch.edge.TouchEdgeSensitivityTestFragment"
+        android:label="TouchEdgeSensitivityTestFragment"
+        tools:layout="@layout/fragment_edge_sensitivity_test">
+    </fragment>
 
     <fragment
         android:id="@+id/DrawingMenuFragment"
@@ -475,10 +475,124 @@
         tools:layout="@layout/fragment_stylus_test">
     </fragment>
     <fragment
-        android:id="@+id/MultiTestFragment"
-        android:name="rpt.tool.badpixelsearch.ui.multi.MultiTestFragment"
-        android:label="MultiTestFragment"
-        tools:layout="@layout/fragment_multi_test">
+        android:id="@+id/ContrastMenuTestFragment"
+        android:name="rpt.tool.badpixelsearch.ui.contrast.menu.ContrastTestMenuFragment"
+        android:label="ContrastMenuTestFragment"
+        tools:layout="@layout/tests_menu_six">
+        <action
+            android:id="@+id/action_contrastMenuFragment_to_bigColoredBarsFragment"
+            app:destination="@id/BigColoredBarsFragment"/>
+        <action
+            android:id="@+id/action_contrastMenuFragment_to_colorSpectrumFragment"
+            app:destination="@id/ColorSpectrumFragment"/>
+        <action
+            android:id="@+id/action_contrastMenuFragment_to_animalPicturesFragment"
+            app:destination="@id/AnimalPicturesFragment"/>
+        <action
+            android:id="@+id/action_contrastMenuFragment_to_flowerPicturesFragment"
+            app:destination="@id/FlowerPicturesFragment"/>
+        <action
+            android:id="@+id/action_contrastMenuFragment_to_visualPatternsFragment"
+            app:destination="@id/VisualPatternsFragment"/>
+        <action
+            android:id="@+id/action_contrastMenuFragment_to_opticalIllusionFragment"
+            app:destination="@id/OpticalIllusionFragment"/>
     </fragment>
+    <fragment
+        android:id="@+id/BigColoredBarsFragment"
+        android:name="rpt.tool.badpixelsearch.ui.contrast.bars.BigColoredBarsTestFragment"
+        android:label="BigColoredBarsFragment"
+        tools:layout="@layout/fragment_big_colored_bars">
+    </fragment>
+    <fragment
+        android:id="@+id/ColorSpectrumFragment"
+        android:name="rpt.tool.badpixelsearch.ui.contrast.color.ColorSpectrumTestFragment"
+        android:label="ColorSpectrumFragment"
+        tools:layout="@layout/fragment_color_spectrum">
+    </fragment>
+    <fragment
+        android:id="@+id/AnimalPicturesFragment"
+        android:name="rpt.tool.badpixelsearch.ui.contrast.animal.AnimalPicturesTestFragment"
+        android:label="AnimalPicturesFragment"
+        tools:layout="@layout/fragment_animal_pictures">
+    </fragment>
+    <fragment
+        android:id="@+id/FlowerPicturesFragment"
+        android:name="rpt.tool.badpixelsearch.ui.contrast.flower.FlowerPicturesTestFragment"
+        android:label="FlowerPicturesFragment"
+        tools:layout="@layout/fragment_flower_pictures">
+    </fragment>
+    <fragment
+        android:id="@+id/VisualPatternsFragment"
+        android:name="rpt.tool.badpixelsearch.ui.contrast.patterns.VisualPatternsTestFragment"
+        android:label="VisualPatternsFragment"
+        tools:layout="@layout/fragment_visual_patterns">
+    </fragment>
+    <fragment
+        android:id="@+id/OpticalIllusionFragment"
+        android:name="rpt.tool.badpixelsearch.ui.contrast.illusion.OpticalIllusionTestFragment"
+        android:label="OpticalIllusionFragment"
+        tools:layout="@layout/fragment_optical_illusion">
+    </fragment>
+    <fragment
+        android:id="@+id/ExtraMenuTestFragment"
+        android:name="rpt.tool.badpixelsearch.ui.extra.menu.ExtraTestMenuFragment"
+        android:label="ExtraMenuTestFragment"
+        tools:layout="@layout/tests_menu_six">
 
+        <action
+            android:id="@+id/action_extraMenuFragment_to_rgbLayoutFragment"
+            app:destination="@id/RGBLayoutFragment" />
+        <action
+            android:id="@+id/action_extraMenuFragment_to_viewingAngleFragment"
+            app:destination="@id/ViewingAngleFragment" />
+        <action
+            android:id="@+id/action_extraMenuFragment_to_fluidMotionFragment"
+            app:destination="@id/FluidMotionFragment" />
+        <action
+            android:id="@+id/action_extraMenuFragment_to_lightBleedFragment"
+            app:destination="@id/LightBleedFragment" />
+        <action
+            android:id="@+id/action_extraMenuFragment_to_blackCrushFragment"
+            app:destination="@id/BlackCrushFragment" />
+        <action
+            android:id="@+id/action_extraMenuFragment_to_ghostingFragment"
+            app:destination="@id/GhostingFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/RGBLayoutFragment"
+        android:name="rpt.tool.badpixelsearch.ui.extra.rgb.RgbLayoutTestFragment"
+        android:label="RGBLayoutFragment"
+        tools:layout="@layout/fragment_rgb_layout">
+    </fragment>
+    <fragment
+        android:id="@+id/ViewingAngleFragment"
+        android:name="rpt.tool.badpixelsearch.ui.extra.angle.ViewingAngleTestFragment"
+        android:label="ViewingAngleFragment"
+        tools:layout="@layout/fragment_viewing_angle">
+    </fragment>
+    <fragment
+        android:id="@+id/FluidMotionFragment"
+        android:name="rpt.tool.badpixelsearch.ui.extra.fluid.FluidMotionTestFragment"
+        android:label="FluidMotionFragment"
+        tools:layout="@layout/fragment_fluid_motion">
+    </fragment>
+    <fragment
+        android:id="@+id/LightBleedFragment"
+        android:name="rpt.tool.badpixelsearch.ui.extra.light.LightBleedTestFragment"
+        android:label="LightBleedFragment"
+        tools:layout="@layout/fragment_light_bleed">
+    </fragment>
+    <fragment
+        android:id="@+id/BlackCrushFragment"
+        android:name="rpt.tool.badpixelsearch.ui.extra.black.BlackCrushTestFragment"
+        android:label="BlackCrushFragment"
+        tools:layout="@layout/fragment_black_crush">
+    </fragment>
+    <fragment
+        android:id="@+id/GhostingFragment"
+        android:name="rpt.tool.badpixelsearch.ui.extra.ghosting.GhostingTestFragment"
+        android:label="GhostingFragment"
+        tools:layout="@layout/fragment_ghosting">
+    </fragment>
 </navigation>

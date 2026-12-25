@@ -12,7 +12,7 @@ A comprehensive Android utility to check your device's screen for **dead**, **st
 ## ✨ Features
 
 * **Dead Pixel Detection:** Reveal stuck (always on) or dead (always off) pixels.
-* **Color Spectrum Test:** Cycles through 8 primary and secondary colors (Black, Red, Green, Blue, Cyan, Magenta, Yellow, White).
+* **COLOR SPECTRUM Test:** Cycles through 8 primary and secondary colors (Black, Red, Green, Blue, Cyan, Magenta, Yellow, White).
 * **Touch Screen Test:** Verify touch accuracy and digitizer health.
 * **Drawing Test:** Check for dead touch zones by drawing across the screen.
 * **System Font Check:** Preview how various system fonts render on your display.
