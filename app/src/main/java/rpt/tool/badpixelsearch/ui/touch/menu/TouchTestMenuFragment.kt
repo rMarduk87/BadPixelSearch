@@ -11,6 +11,7 @@ import rpt.tool.badpixelsearch.utils.managers.SharedPreferencesManager
 import rpt.com.base.navigation.safeNavController
 import rpt.com.base.navigation.safeNavigate
 import rpt.tool.badpixelsearch.databinding.TestsMenuSevenBinding
+import rpt.tool.badpixelsearch.ui.wiki.TestGuidelinesDialogFragment
 
 class TouchTestMenuFragment :
     BaseFragment<TestsMenuSevenBinding>(TestsMenuSevenBinding::inflate,false) {
@@ -24,7 +25,7 @@ class TouchTestMenuFragment :
 
 
         setupToolbar(binding.toolbar.btnBack, binding.toolbar.menuTitle,
-            getString(R.string.drawing_test_full))
+            getString(R.string.touch_tests))
 
         binding.iconAnimated.setImageResource(R.drawable.ic_touch_tests)
 
@@ -116,6 +117,14 @@ class TouchTestMenuFragment :
                     TouchTestMenuFragmentDirections
                         .actionTouchMenuFragmentToEdgeSensitivityFragment())
             }
+        }
+
+        binding.toolbar.wikiTitle.setOnClickListener {
+            TestGuidelinesDialogFragment.show(
+                fragmentManager = childFragmentManager,
+                sectionTitle = getString(R.string.touch_tests),
+                bodyText = getString(R.string.guidelines_touch_tests)
+            )
         }
 
     }

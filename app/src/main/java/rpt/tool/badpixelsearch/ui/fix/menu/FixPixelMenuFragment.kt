@@ -26,6 +26,7 @@ class FixPixelMenuFragment: BaseFragment<TestsMenuEightBinding>
         binding.iconAnimated.setImageResource(R.drawable.splash)
 
         binding.toolbar.btnInfo.visibility = View.VISIBLE
+        binding.toolbar.wikiTitle.visibility = View.GONE
 
         binding.text1.text = requireContext().getString(R.string.bw_test)
         binding.text2.text = requireContext().getString(R.string.noise_test)

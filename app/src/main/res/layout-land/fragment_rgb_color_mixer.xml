@@ -161,8 +161,8 @@
             app:cardElevation="10dp"
             app:cardCornerRadius="25dp"
             app:cardUseCompatPadding="true"
-            app:cardBackgroundColor="#AA1A1A1A"
-            app:strokeColor="#0AA0FF"
+            app:cardBackgroundColor="@color/color_aa1a1a1a"
+            app:strokeColor="@color/color_0aa0ff"
             app:strokeWidth="4dp">
 
             <LinearLayout
@@ -177,7 +177,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="@string/r_128"
-                    android:textColor="#72757d"/>
+                    android:textColor="@color/color_72757d"/>
 
                 <SeekBar
                     android:id="@+id/seekR"
@@ -195,7 +195,7 @@
                     android:layout_height="wrap_content"
                     android:layout_marginTop="8dp"
                     android:text="@string/g_128"
-                    android:textColor="#72757d"/>
+                    android:textColor="@color/color_72757d"/>
 
                 <SeekBar
                     android:id="@+id/seekG"
@@ -213,7 +213,7 @@
                     android:layout_height="wrap_content"
                     android:layout_marginTop="8dp"
                     android:text="@string/b_128"
-                    android:textColor="#72757d"/>
+                    android:textColor="@color/color_72757d"/>
 
                 <SeekBar
                     android:id="@+id/seekB"
@@ -231,7 +231,7 @@
                     android:layout_height="wrap_content"
                     android:layout_marginTop="8dp"
                     android:text="@string/l_102"
-                    android:textColor="#72757d"/>
+                    android:textColor="@color/color_72757d"/>
 
                 <SeekBar
                     android:id="@+id/seekL"

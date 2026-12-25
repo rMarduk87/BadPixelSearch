@@ -11,6 +11,7 @@ import rpt.tool.badpixelsearch.databinding.TestsMenuSixBinding
 import rpt.tool.badpixelsearch.utils.managers.SharedPreferencesManager
 import rpt.com.base.navigation.safeNavController
 import rpt.com.base.navigation.safeNavigate
+import rpt.tool.badpixelsearch.ui.wiki.TestGuidelinesDialogFragment
 import java.util.Locale
 import java.util.Locale.getDefault
 
@@ -111,6 +112,14 @@ class RgbColorsMenuFragment :
                 safeNavController(R.id.main_activity_nav_host_fragment)?.safeNavigate(RgbColorsMenuFragmentDirections
                     .actionRgbColorsMenuFragmentToRgbColorMixerFragment())
             }
+        }
+
+        binding.toolbar.wikiTitle.setOnClickListener {
+            TestGuidelinesDialogFragment.show(
+                fragmentManager = childFragmentManager,
+                sectionTitle = getString(R.string.rgb_colors),
+                bodyText = getString(R.string.guidelines_rgb_colors)
+            )
         }
     }
 

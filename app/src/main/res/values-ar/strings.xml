@@ -1,3 +1,4 @@
+<?xml version='1.0' encoding='utf-8'?>
 <resources>
     <string name="app_name">Bad Pixel Search</string>
     <string name="info">اسحب عبر الشاشة لتغيير اللون</string>
@@ -160,7 +161,7 @@
     <string name="camera1">الكاميرا 1</string>
     <string name="camera2">"الكاميرا 2 "</string>
     <string name="fix_tests">إصلاح البكسلات</string>
-    <string name="bw_test"><![CDATA[اختبار الأسود والأبيض]]></string>
+    <string name="bw_test">اختبار الأسود والأبيض</string>
     <string name="noise_test">اختبار التشويش</string>
     <string name="snow">نقاط عشوائية (ثلوج)</string>
     <string name="horizontal_line_test">خط أفقي</string>
@@ -172,7 +173,7 @@
     <string name="xsmall">صغير جداً</string>
     <string name="text_1">abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz</string>
     <string name="text_1_cap">ABCDEFGHIJKLMNOPQRSTUVWXYZABCDEFGHIJKLMNOPQRSTUVWXYZABCDEFGHIJKLMNOPQRSTUVWXYZ</string>
-    <string name="text_numb_symbol"><![CDATA[0123456789012345678901234567890123456789012345678901234 @ # $ % ^ & | = . - _ ! ? , ( ) + - * < > / \\]]></string>
+    <string name="text_numb_symbol">0123456789012345678901234567890123456789012345678901234 @ # $ % ^ &amp; | = . - _ ! ? , ( ) + - * &lt; &gt; / \\</string>
     <string name="small">صغير</string>
     <string name="medium">متوسط</string>
     <string name="large">كبير</string>
@@ -282,7 +283,7 @@
     <string name="panel_refresh_section">اللوحة &amp; التردد</string>
     <string name="color_format_section">اللون &amp; التنسيق</string>
     <string name="copied_to_clipboard">تم نسخ المواصفات إلى الحافظة</string>
-    <string name="play_google"><![CDATA[https://play.google.com/store/apps/developer?id=RP+Technologies&utm_source=emea_Med]]></string>
+    <string name="play_google">https://play.google.com/store/apps/developer?id=RP+Technologies&amp;utm_source=emea_Med</string>
     <string name="touch_test_7">حساسية الحواف</string>
     <string name="close">إغلاق</string>
     <string name="perimeter_coverage">تغطية المحيط</string>
@@ -327,4 +328,37 @@
     <string name="shadow_horizontal_full">ظل أفقي كامل</string>
     <string name="retention_wait_then_gray">انتظر، ثم عرض اللون الرمادي</string>
     <string name="retention_any_retained_image">هل توجد أي صورة عالقة؟</string>
-</resources>
+    <string name="w">W</string>
+    <string name="test_guidelines">إرشادات الاختبار</string>
+    <string name="camera_details">تفاصيل الكاميرا</string>
+    <string name="no_camera_specs">لا تتوفر مواصفات الكاميرا.</string>
+    <string name="camera_spec_type">النوع - %1$s</string>
+    <string name="camera_spec_focal_length">البعد البؤري - %1$s</string>
+    <string name="camera_spec_resolution">الدقة - %1$s</string>
+    <string name="camera_spec_optical_zoom">تكبير بصري - %1$s</string>
+    <string name="camera_spec_aperture">فتحة العدسة - %1$s</string>
+    <string name="camera_spec_autofocus">التركيز التلقائي - %1$s</string>
+    <string name="camera_spec_iso">ISO - %1$s</string>
+    <string name="camera_spec_ois">مثبت بصري - %1$s</string>
+    <string name="camera_spec_bw">أسود/أبيض - %1$s</string>
+    <string name="camera_spec_sensor">المستشعر - %1$s</string>
+    <string name="camera_spec_fov">مجال الرؤية - %1$s</string>
+    <string name="camera_spec_flash">الفلاش - %1$s</string>
+    <string name="camera_index_title">الكاميرا %1$d</string>
+    <string name="camera_type_front">أمامية</string>
+    <string name="camera_type_wide">عريضة</string>
+    <string name="camera_type_ultrawide">عريضة فائقة</string>
+    <string name="camera_type_telephoto">تيليفوتو</string>
+    <string name="camera_type_external">خارجية</string>
+    <string name="spec_unavailable">غير متوفر</string>
+    <string name="guidelines_color_tests" formatted="false">تختبر هذه المجموعة اتساق الشاشة وحِدّتها وخطية السطوع. يعرض اختبار **النقاء** ألوانًا مشبعة، ويظهر **التدرج** انتقالات سلسة، ويعرض **المقياس** 16 مستوى، ويفحص **الدرجات** الاختلافات الدقيقة، ويقيس **جاما** الاستجابة ويختبر **الخطوط** الوضوح.</string>
+    <string name="guidelines_animation_tests" formatted="false">تختبر هذه المجموعة الأداء والحركة واستقرار معدّل الإطارات في رسومات 2D و3D، وتشمل اختبار 2D و3D والجاذبية والأشرطة المتحركة والدوران. راقب عدد FPS وسلاسة الحركة والتمزق والاحتفاظ بالصورة.</string>
+    <string name="guidelines_rgb_colors" formatted="false">تختبر هذه الاختبارات قنوات الأحمر والأخضر والأزرق. تضبط اختبارات المستوى كل قناة من 0 إلى 255، ويختبر المستوى الرمادي توازن الأبيض، وتتيح جميع الألوان التحكم المستقل، ويعرض المزج القنوات وتوليفاتها.</string>
+    <string name="guidelines_camera_tests" formatted="false">يكتشف هذا القسم الكاميرا الأمامية وكاميرات الخلف ويتيح فحص وضع الالتقاط. تُكتشف الأمامية أولًا ثم ما يصل إلى ست كاميرات خلفية. يمكن تشغيل الفلاش في الكاميرات الخلفية؛ وقد تكون بيانات الموديلات القديمة غير مكتملة.</string>
+    <string name="guidelines_system_fonts" formatted="false">تفحص هذه الاختبارات الخطوط المتوفرة وسهولة القراءة، وتشمل الخطوط العادية والمائلة والعائلات المثبتة ونصوص قراءة بمقاسات مختلفة.</string>
+    <string name="guidelines_contrast_tests" formatted="false">تختبر هذه المجموعة التدرجات وفروق الألوان والتباين والوضوح عبر أشرطة وأطياف وصور وأنماط هندسية وأوهام بصرية للكشف عن الحزم والتعرجات والتسرب وعدم اتساق الإضاءة.</string>
+    <string name="guidelines_extra_tests" formatted="false">تفحص الاختبارات المتقدمة البكسلات الفرعية ومعدل التحديث والمشاهد الداكنة، وتشمل تخطيط RGB وزاوية النظر والحركة السلسة وتسرب الإضاءة وفقد تفاصيل الأسود واحتفاظ الصورة.</string>
+    <string name="guidelines_touch_tests" formatted="false">تفحص هذه الاختبارات شاشة اللمس: الشبكات تكشف المناطق الخاملة، واللمس المتعدد يحصي النقاط والإحداثيات، والتكبير والدوران يفحصان الإيماءات، بينما يقيس زمن الاستجابة التأخير.</string>
+    <string name="guidelines_drawing_tests" formatted="false">تختبر هذه المجموعة دقة وسرعة وتردد استجابة اللمس عبر الخطوط العادية والمكبرة والخطوط المتلاشية واختبار القلم والخطوط الملونة المستمرة للكشف عن الانقطاعات والتأخر.</string>
+    <string name="share_pdf">مشاركة PDF</string>
+<string name="_2" translatable="false">2</string><string name="_3" translatable="false">3</string><string name="_4" translatable="false">4</string><string name="_5" translatable="false">5</string><string name="_6" translatable="false">6</string><string name="_7" translatable="false">7</string><string name="_8" translatable="false">8</string><string name="app_marimo_care_link" translatable="false">https://play.google.com/store/apps/details?id=rpt.tool.marimocare</string><string name="app_marimo_care_name" translatable="false">Marimo Care</string><string name="app_pong_clock_link" translatable="false">https://play.google.com/store/apps/details?id=rpt.tool.pongclock</string><string name="app_pong_clock_name" translatable="false">Pong Clock</string><string name="b_format" translatable="false">B: %1$d</string><string name="g_format" translatable="false">G: %1$d</string><string name="l_format" translatable="false">L: %1$d</string><string name="more_than_100ms" translatable="false">&gt;100ms</string><string name="ms_format" translatable="false">%1$d ms</string><string name="r_format" translatable="false">R: %1$d</string><string name="touch_coordinates" translatable="false">%1$d, %2$d</string><string name="zero_ms" translatable="false">0 ms</string></resources>

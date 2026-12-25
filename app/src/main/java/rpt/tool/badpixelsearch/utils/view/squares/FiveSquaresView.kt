@@ -1,19 +1,20 @@
 package rpt.tool.badpixelsearch.utils.view.squares
 
+import rpt.tool.badpixelsearch.R
 import android.content.Context
 import android.graphics.Canvas
 import android.graphics.Paint
 import android.util.AttributeSet
 import android.view.View
 import kotlin.math.min
-import androidx.core.graphics.toColorInt
+import androidx.core.content.ContextCompat
 
 class FiveSquaresView @JvmOverloads constructor(
     context: Context,
     attrs: AttributeSet? = null
 ) : View(context, attrs) {
 
-    var squareColor: Int = "#121212".toColorInt()
+    var squareColor: Int = ContextCompat.getColor(context, R.color.color_121212)
         set(value) {
             if (field != value) {
                 field = value

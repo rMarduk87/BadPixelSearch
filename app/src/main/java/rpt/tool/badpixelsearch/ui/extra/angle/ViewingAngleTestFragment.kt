@@ -15,7 +15,7 @@ import androidx.core.view.WindowInsetsControllerCompat
 import androidx.navigation.fragment.findNavController
 import rpt.tool.badpixelsearch.R
 import kotlin.math.abs
-import androidx.core.graphics.toColorInt
+import androidx.core.content.ContextCompat
 
 class ViewingAngleTestFragment : BaseFragment<FragmentViewingAngleBinding>(
     FragmentViewingAngleBinding::inflate
@@ -27,7 +27,7 @@ class ViewingAngleTestFragment : BaseFragment<FragmentViewingAngleBinding>(
     )
 
     private val steps = listOf(
-        ColorStep(R.string.color_white, "#E5E7EB".toColorInt()),
+        ColorStep(R.string.color_white, ContextCompat.getColor(requireContext(), R.color.color_e2e8f0_2)),
         ColorStep(R.string.color_black, Color.BLACK),
         ColorStep(R.string.color_red, Color.RED),
         ColorStep(R.string.color_green, Color.GREEN),

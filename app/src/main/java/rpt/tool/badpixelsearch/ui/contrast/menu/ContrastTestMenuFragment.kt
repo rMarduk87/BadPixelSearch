@@ -11,6 +11,7 @@ import rpt.tool.badpixelsearch.BaseFragment
 import rpt.tool.badpixelsearch.R
 import rpt.tool.badpixelsearch.databinding.TestsMenuSixBinding
 import rpt.tool.badpixelsearch.ui.color.menu.ColorTestMenuFragmentDirections
+import rpt.tool.badpixelsearch.ui.wiki.TestGuidelinesDialogFragment
 import rpt.tool.badpixelsearch.utils.managers.SharedPreferencesManager
 
 class ContrastTestMenuFragment : BaseFragment<TestsMenuSixBinding>(TestsMenuSixBinding::inflate,
@@ -107,6 +108,14 @@ class ContrastTestMenuFragment : BaseFragment<TestsMenuSixBinding>(TestsMenuSixB
                     ContrastTestMenuFragmentDirections
                         .actionContrastMenuFragmentToOpticalIllusionFragment())
             }
+        }
+
+        binding.toolbar.wikiTitle.setOnClickListener {
+            TestGuidelinesDialogFragment.show(
+                fragmentManager = childFragmentManager,
+                sectionTitle = getString(R.string.contrast_tests),
+                bodyText = getString(R.string.guidelines_contrast_tests)
+            )
         }
     }
 

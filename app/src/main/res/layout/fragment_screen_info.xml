@@ -228,7 +228,7 @@
                 android:textAllCaps="false"
                 android:textColor="@android:color/white"
                 app:cornerRadius="12dp"
-                app:strokeColor="#33FFFFFF"
+                app:strokeColor="@color/color_33ffffff"
                 app:strokeWidth="1dp" />
 
         </LinearLayout>

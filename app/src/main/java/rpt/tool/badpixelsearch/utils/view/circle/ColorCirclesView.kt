@@ -1,19 +1,20 @@
 package rpt.tool.badpixelsearch.utils.view.circle
 
+import rpt.tool.badpixelsearch.R
 import android.content.Context
 import android.graphics.Canvas
 import android.graphics.Paint
 import android.util.AttributeSet
 import android.view.View
 import kotlin.math.min
-import androidx.core.graphics.toColorInt
+import androidx.core.content.ContextCompat
 
 class ColorCirclesView @JvmOverloads constructor(
     context: Context,
     attrs: AttributeSet? = null
 ) : View(context, attrs) {
 
-    var circleColor: Int = "#E5E7EB".toColorInt()
+    var circleColor: Int = ContextCompat.getColor(context, R.color.color_e2e8f0_2)
         set(value) {
             if (field != value) {
                 field = value

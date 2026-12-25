@@ -1,5 +1,6 @@
 package rpt.tool.badpixelsearch.utils.view.illusions
 
+import rpt.tool.badpixelsearch.R
 import android.content.Context
 import android.graphics.Canvas
 import android.graphics.Color
@@ -45,7 +46,7 @@ class OpticalIllusionView @JvmOverloads constructor(
     }
     private val mortarPaint = Paint(Paint.ANTI_ALIAS_FLAG).apply {
         style = Paint.Style.FILL
-        color = Color.parseColor("#808080")
+        color = androidx.core.content.ContextCompat.getColor(context, R.color.gray_80)
     }
 
     override fun onDraw(canvas: Canvas) {
@@ -73,7 +74,7 @@ class OpticalIllusionView @JvmOverloads constructor(
         val rows = (h / tile).toInt() + 1
         val gap = tile * 0.17f
 
-        fgPaint.color = Color.parseColor("#E5E7EB")
+        fgPaint.color = androidx.core.content.ContextCompat.getColor(context, R.color.color_e2e8f0_2)
         for (r in 0..rows) {
             val y = r * tile
             canvas.drawRect(0f, y - gap * 0.5f, w, y + gap * 0.5f, fgPaint)
@@ -85,7 +86,7 @@ class OpticalIllusionView @JvmOverloads constructor(
     }
 
     private fun drawFraserSpiral(canvas: Canvas, w: Float, h: Float) {
-        bgPaint.color = Color.parseColor("#E5E7EB")
+        bgPaint.color = androidx.core.content.ContextCompat.getColor(context, R.color.color_e2e8f0_2)
         canvas.drawRect(0f, 0f, w, h, bgPaint)
 
         val cx = w * 0.5f
@@ -120,7 +121,7 @@ class OpticalIllusionView @JvmOverloads constructor(
     }
 
     private fun drawEbbinghausCircles(canvas: Canvas, w: Float, h: Float) {
-        bgPaint.color = Color.parseColor("#020617")
+        bgPaint.color = androidx.core.content.ContextCompat.getColor(context, R.color.navy_midnight)
         canvas.drawRect(0f, 0f, w, h, bgPaint)
 
         val centerRadius = min(w, h) * 0.065f
@@ -128,12 +129,12 @@ class OpticalIllusionView @JvmOverloads constructor(
         val bottomCenterY = h * 0.72f
         val cx = w * 0.5f
 
-        fgPaint.color = Color.parseColor("#38BDF8")
+        fgPaint.color = androidx.core.content.ContextCompat.getColor(context, R.color.color_38bdf8)
         canvas.drawCircle(cx, topCenterY, centerRadius, fgPaint)
 
         val smallOrbit = centerRadius * 2.2f
         val smallRadius = centerRadius * 0.34f
-        fgPaint.color = Color.parseColor("#E2E8F0")
+        fgPaint.color = androidx.core.content.ContextCompat.getColor(context, R.color.color_e2e8f0)
         for (i in 0 until 8) {
             val angle = i * (2.0 * PI / 8.0)
             val x = cx + (cos(angle) * smallOrbit).toFloat()
@@ -141,12 +142,12 @@ class OpticalIllusionView @JvmOverloads constructor(
             canvas.drawCircle(x, y, smallRadius, fgPaint)
         }
 
-        fgPaint.color = Color.parseColor("#38BDF8")
+        fgPaint.color = androidx.core.content.ContextCompat.getColor(context, R.color.color_38bdf8)
         canvas.drawCircle(cx, bottomCenterY, centerRadius, fgPaint)
 
         val largeOrbit = centerRadius * 3.1f
         val largeRadius = centerRadius * 0.95f
-        fgPaint.color = Color.parseColor("#94A3B8")
+        fgPaint.color = androidx.core.content.ContextCompat.getColor(context, R.color.color_94a3b8)
         for (i in 0 until 6) {
             val angle = i * (2.0 * PI / 6.0)
             val x = cx + (cos(angle) * largeOrbit).toFloat()
@@ -182,7 +183,7 @@ class OpticalIllusionView @JvmOverloads constructor(
     }
 
     private fun drawMullerLyerLines(canvas: Canvas, w: Float, h: Float) {
-        bgPaint.color = Color.parseColor("#020617")
+        bgPaint.color = androidx.core.content.ContextCompat.getColor(context, R.color.navy_midnight)
         canvas.drawRect(0f, 0f, w, h, bgPaint)
 
         val pairs = 4

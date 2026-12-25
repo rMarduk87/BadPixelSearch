@@ -17,6 +17,10 @@ import rpt.tool.badpixelsearch.R
 import rpt.tool.badpixelsearch.databinding.TestsMenuTwoBinding
 import rpt.tool.badpixelsearch.utils.managers.SharedPreferencesManager
 import android.media.MediaPlayer
+import android.os.Build
+import androidx.annotation.RequiresApi
+import rpt.tool.badpixelsearch.ui.wiki.TestGuidelinesDialogFragment
+import rpt.tool.badpixelsearch.utils.AppUtils
 
 class CameraMenuFragment :
     BaseFragment<TestsMenuTwoBinding>(TestsMenuTwoBinding::inflate,false) {
@@ -32,6 +36,7 @@ class CameraMenuFragment :
             }
         }
 
+    @RequiresApi(Build.VERSION_CODES.Q)
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
 
@@ -80,6 +85,15 @@ class CameraMenuFragment :
                     startCamera(CameraSelector.DEFAULT_BACK_CAMERA)
                 }
             }
+        }
+
+        binding.toolbar.wikiTitle.setOnClickListener {
+            TestGuidelinesDialogFragment.showCamera(
+                fragmentManager = childFragmentManager,
+                sectionTitle = getString(R.string.camera_test),
+                bodyText = getString(R.string.guidelines_camera_tests),
+                cameraSpecs = AppUtils.buildCameraSpecs(requireContext())
+            )
         }
     }
 

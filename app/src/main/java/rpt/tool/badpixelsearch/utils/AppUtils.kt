@@ -4,13 +4,25 @@ import android.app.Activity
 import android.content.ClipData
 import android.content.ClipboardManager
 import android.content.Context
+import android.graphics.ImageFormat
+import android.hardware.camera2.CameraCharacteristics
 import android.os.Build
 import android.view.Window
 import android.widget.Toast
 import com.google.android.play.core.review.ReviewManagerFactory
 import kotlinx.coroutines.tasks.await
 import rpt.tool.badpixelsearch.R
+import rpt.tool.badpixelsearch.ui.wiki.TestGuidelinesDialogFragment
 import rpt.tool.badpixelsearch.utils.extensions.roundToString
+import java.util.Locale
+import kotlin.math.roundToInt
+import android.hardware.camera2.CameraManager
+import android.hardware.camera2.params.StreamConfigurationMap
+import android.util.Size
+import androidx.annotation.RequiresApi
+import kotlin.math.atan
+import kotlin.math.hypot
+import kotlin.math.max
 
 
 class AppUtils {
@@ -167,6 +179,175 @@ class AppUtils {
                 context.getString(R.string.copied_to_clipboard),
                 Toast.LENGTH_SHORT
             ).show()
+        }
+
+        @RequiresApi(Build.VERSION_CODES.Q)
+        fun buildCameraSpecs(context: Context): List<TestGuidelinesDialogFragment.CameraSpec> {
+            val cameraManager = context.getSystemService(Context.CAMERA_SERVICE) as CameraManager
+            val specs = mutableListOf<TestGuidelinesDialogFragment.CameraSpec>()
+
+            val allIds = cameraManager.cameraIdList.toList()
+            val frontIds = allIds.filter { id ->
+                cameraManager.getCameraCharacteristics(id).get(CameraCharacteristics.LENS_FACING) ==
+                        CameraCharacteristics.LENS_FACING_FRONT
+            }
+            val backIds = allIds.filter { id ->
+                cameraManager.getCameraCharacteristics(id).get(CameraCharacteristics.LENS_FACING) ==
+                        CameraCharacteristics.LENS_FACING_BACK
+            }.take(6)
+
+            val orderedIds = (frontIds + backIds).distinct()
+
+            orderedIds.forEachIndexed { index, cameraId ->
+                val chars = cameraManager.getCameraCharacteristics(cameraId)
+                val facing = chars.get(CameraCharacteristics.LENS_FACING)
+
+                val focalMm = chars.get(CameraCharacteristics.LENS_INFO_AVAILABLE_FOCAL_LENGTHS)
+                    ?.firstOrNull()
+                val aperture = chars.get(CameraCharacteristics.LENS_INFO_AVAILABLE_APERTURES)
+                    ?.firstOrNull()
+                val sensorSize = chars.get(CameraCharacteristics.SENSOR_INFO_PHYSICAL_SIZE)
+                val isoRange = chars.get(CameraCharacteristics.SENSOR_INFO_SENSITIVITY_RANGE)
+                val pixelArray = chars.get(CameraCharacteristics.SENSOR_INFO_PIXEL_ARRAY_SIZE)
+                val map = chars.get(CameraCharacteristics.SCALER_STREAM_CONFIGURATION_MAP)
+
+                val resolutionText = formatResolution(map, pixelArray)
+                val sensorText = if (sensorSize != null) {
+                    String.format(Locale.getDefault(), "%.2fx%.2fmm", sensorSize.width, sensorSize.height)
+                } else {
+                    context.getString(R.string.spec_unavailable)
+                }
+
+                val fovDeg = calculateHorizontalFovDeg(focalMm, sensorSize?.width)
+                val fovText = if (fovDeg != null) {
+                    String.format(Locale.getDefault(), "%d deg", fovDeg.roundToInt())
+                } else {
+                    context.getString(R.string.spec_unavailable)
+                }
+
+                val focalText = if (focalMm != null) {
+                    val eq35 = calculate35mmEquivalent(focalMm, sensorSize)
+                    if (eq35 != null) {
+                        String.format(Locale.getDefault(), "%.2fmm (35mm: %dmm)", focalMm, eq35.roundToInt())
+                    } else {
+                        String.format(Locale.getDefault(), "%.2fmm", focalMm)
+                    }
+                } else {
+                    context.getString(R.string.spec_unavailable)
+                }
+
+                val typeText = resolveCameraType(context, facing, focalMm, fovDeg)
+                val zoomText = resolveOpticalZoom(chars, focalMm, backIds, cameraManager)
+
+                val afModes = chars.get(CameraCharacteristics.CONTROL_AF_AVAILABLE_MODES)
+                val hasAf = afModes?.any { it != CameraCharacteristics.CONTROL_AF_MODE_OFF } == true
+
+                val oisModes = chars.get(CameraCharacteristics.LENS_INFO_AVAILABLE_OPTICAL_STABILIZATION)
+                val hasOis = oisModes?.any { it != CameraCharacteristics.LENS_OPTICAL_STABILIZATION_MODE_OFF } == true
+
+                val colorFilterArrangement = chars.get(CameraCharacteristics.SENSOR_INFO_COLOR_FILTER_ARRANGEMENT)
+                val isMono = colorFilterArrangement == CameraCharacteristics.SENSOR_INFO_COLOR_FILTER_ARRANGEMENT_MONO
+
+                val hasFlash = chars.get(CameraCharacteristics.FLASH_INFO_AVAILABLE) == true
+
+                val isoText = isoRange?.let { "${it.lower}-${it.upper}" }
+                    ?: context.getString(R.string.spec_unavailable)
+
+                val apertureText = aperture?.let { String.format(Locale.getDefault(), "f/%.1f", it) }
+                    ?: context.getString(R.string.spec_unavailable)
+
+                specs += TestGuidelinesDialogFragment.CameraSpec(
+                    name = context.getString(R.string.camera_index_title, index + 1),
+                    type = typeText,
+                    focalLength = focalText,
+                    resolution = resolutionText,
+                    opticalZoom = zoomText,
+                    aperture = apertureText,
+                    autofocus = context.getString(if (hasAf) R.string.yes else R.string.no),
+                    isoRange = isoText,
+                    ois = context.getString(if (hasOis) R.string.yes else R.string.no),
+                    blackAndWhite = context.getString(if (isMono) R.string.yes else R.string.no),
+                    sensorSize = sensorText,
+                    fov = fovText,
+                    flash = context.getString(if (hasFlash) R.string.yes else R.string.no)
+                )
+            }
+
+            return specs
+        }
+
+        private fun formatResolution(map: StreamConfigurationMap?, pixelArray: android.util.Size?): String {
+            val largestJpeg: Size? = map?.getOutputSizes(ImageFormat.JPEG)?.maxByOrNull { it.width.toLong() * it.height }
+            val w = largestJpeg?.width ?: pixelArray?.width ?: return "0MP"
+            val h = largestJpeg?.height ?: pixelArray?.height ?: return "0MP"
+            val mp = (w.toLong() * h.toLong()) / 1_000_000.0
+            return if (mp >= 1.0) {
+                "${mp.roundToInt()}MP"
+            } else {
+                String.format(Locale.getDefault(), "%.1fMP", mp)
+            }
+        }
+
+        private fun calculateHorizontalFovDeg(focalMm: Float?, sensorWidthMm: Float?): Double? {
+            if (focalMm == null || focalMm <= 0f || sensorWidthMm == null || sensorWidthMm <= 0f) return null
+            val rad = 2.0 * atan(sensorWidthMm / (2.0 * focalMm))
+            return Math.toDegrees(rad)
+        }
+
+        private fun calculate35mmEquivalent(
+            focalMm: Float,
+            sensorSize: android.util.SizeF?
+        ): Double? {
+            if (sensorSize == null || sensorSize.width <= 0f || sensorSize.height <= 0f) return null
+            val fullFrameDiag = hypot(36.0, 24.0)
+            val sensorDiag = hypot(sensorSize.width.toDouble(), sensorSize.height.toDouble())
+            if (sensorDiag <= 0.0) return null
+            return focalMm * (fullFrameDiag / sensorDiag)
+        }
+
+        private fun resolveCameraType(
+            context: Context,
+            facing: Int?,
+            focalMm: Float?,
+            fovDeg: Double?
+        ): String {
+            if (facing == CameraCharacteristics.LENS_FACING_FRONT) {
+                return context.getString(R.string.camera_type_front)
+            }
+            if (facing == CameraCharacteristics.LENS_FACING_EXTERNAL) {
+                return context.getString(R.string.camera_type_external)
+            }
+            return when {
+                fovDeg != null && fovDeg >= 95.0 -> context.getString(R.string.camera_type_ultrawide)
+                focalMm != null && focalMm >= 8.0f -> context.getString(R.string.camera_type_telephoto)
+                else -> context.getString(R.string.camera_type_wide)
+            }
+        }
+
+        private fun resolveOpticalZoom(
+            chars: CameraCharacteristics,
+            focalMm: Float?,
+            backIds: List<String>,
+            cameraManager: CameraManager
+        ): String {
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) {
+                val minZoom = chars.get(CameraCharacteristics.CONTROL_ZOOM_RATIO_RANGE)?.lower
+                if (minZoom != null && minZoom > 0f) {
+                    return String.format(Locale.getDefault(), "%.1fx", minZoom)
+                }
+            }
+
+            val baseFocal = backIds.firstNotNullOfOrNull { id ->
+                cameraManager.getCameraCharacteristics(id)
+                    .get(CameraCharacteristics.LENS_INFO_AVAILABLE_FOCAL_LENGTHS)
+                    ?.firstOrNull()
+            }
+
+            if (focalMm != null && baseFocal != null && baseFocal > 0f) {
+                val ratio = max(0.5f, focalMm / baseFocal)
+                return String.format(Locale.getDefault(), "%.1fx", ratio)
+            }
+            return "1.0x"
         }
     }
 }

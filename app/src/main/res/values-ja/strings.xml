@@ -1,3 +1,4 @@
+<?xml version='1.0' encoding='utf-8'?>
 <resources>
     <string name="app_name">Bad Pixel Search</string>
     <string name="info">画面をスワイプして色を変更します</string>
@@ -159,7 +160,7 @@
     <string name="camera1">カメラ1</string>
     <string name="camera2">カメラ2 </string>
     <string name="fix_tests">修正ピクセル</string>
-    <string name="bw_test"><![CDATA[白黒テスト]]></string>
+    <string name="bw_test">白黒テスト</string>
     <string name="noise_test">ノイズテスト</string>
     <string name="snow">スノーフレーク</string>
     <string name="horizontal_line_test">水平線</string>
@@ -171,7 +172,7 @@
     <string name="xsmall">極小</string>
     <string name="text_1">abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz</string>
     <string name="text_1_cap">ABCDEFGHIJKLMNOPQRSTUVWXYZABCDEFGHIJKLMNOPQRSTUVWXYZABCDEFGHIJKLMNOPQRSTUVWXYZ</string>
-    <string name="text_numb_symbol"><![CDATA[012345678901234567890123456789012345678901234 @ # $ % ^ & | = . - _ !? , ( ) + - * < > / \\]]></string>
+    <string name="text_numb_symbol">012345678901234567890123456789012345678901234 @ # $ % ^ &amp; | = . - _ !? , ( ) + - * &lt; &gt; / \\</string>
     <string name="small">小</string>
     <string name="medium">中</string>
     <string name="large">大</string>
@@ -281,7 +282,7 @@
     <string name="panel_refresh_section">パネルと周波数</string>
     <string name="color_format_section">色とフォーマット</string>
     <string name="copied_to_clipboard">仕様がクリップボードにコピーされました</string>
-    <string name="play_google"><![CDATA[https://play.google.com/store/apps/developer?id=RP+Technologies&utm_source=emea_Med]]></string>
+    <string name="play_google">https://play.google.com/store/apps/developer?id=RP+Technologies&amp;utm_source=emea_Med</string>
     <string name="touch_test_7">エッジ感度</string>
     <string name="close">閉じる</string>
     <string name="perimeter_coverage">外周範囲</string>
@@ -326,4 +327,37 @@
     <string name="shadow_horizontal_full">水平（全）</string>
     <string name="retention_wait_then_gray">待機後、グレー表示</string>
     <string name="retention_any_retained_image">残像はありますか？</string>
-</resources>
+    <string name="w">W</string>
+    <string name="test_guidelines">テストガイド</string>
+    <string name="camera_details">カメラ詳細</string>
+    <string name="no_camera_specs">カメラ仕様は利用できません。</string>
+    <string name="camera_spec_type">タイプ - %1$s</string>
+    <string name="camera_spec_focal_length">焦点距離 - %1$s</string>
+    <string name="camera_spec_resolution">解像度 - %1$s</string>
+    <string name="camera_spec_optical_zoom">光学ズーム - %1$s</string>
+    <string name="camera_spec_aperture">絞り - %1$s</string>
+    <string name="camera_spec_autofocus">オートフォーカス - %1$s</string>
+    <string name="camera_spec_iso">ISO - %1$s</string>
+    <string name="camera_spec_ois">OIS - %1$s</string>
+    <string name="camera_spec_bw">モノクロ - %1$s</string>
+    <string name="camera_spec_sensor">センサー - %1$s</string>
+    <string name="camera_spec_fov">画角 - %1$s</string>
+    <string name="camera_spec_flash">フラッシュ - %1$s</string>
+    <string name="camera_index_title">カメラ %1$d</string>
+    <string name="camera_type_front">フロント</string>
+    <string name="camera_type_wide">広角</string>
+    <string name="camera_type_ultrawide">超広角</string>
+    <string name="camera_type_telephoto">望遠</string>
+    <string name="camera_type_external">外部</string>
+    <string name="spec_unavailable">未報告</string>
+    <string name="guidelines_color_tests" formatted="false">このグループでは、画面の均一性、シャープネス、輝度の線形性を確認します。**ピュア**は飽和色、**グラデーション**は滑らかな変化、**スケール**は16段階、**シェード**は微細な濃淡、**ガンマ**は輝度応答、**ライン**は鮮明さをテストします。</string>
+    <string name="guidelines_animation_tests" formatted="false">このグループでは、2Dと3Dで描画性能、動き、フレーム安定性を確認します。2D、3D、重力、移動バー、回転テストを含み、FPS、滑らかさ、ゴースト、ティアリングを確認します。</string>
+    <string name="guidelines_rgb_colors" formatted="false">赤・緑・青の各チャンネルをテストします。各レベルは0～255で調整し、グレーレベルは白バランスを、全色は独立制御を、カラーミキサーは各チャンネルの組み合わせを表示します。</string>
+    <string name="guidelines_camera_tests" formatted="false">このセクションは前面カメラと背面カメラを検出し、撮影モードを確認します。前面カメラを検出後、最大6台の背面カメラを追加します。背面カメラではフラッシュを切り替えられます。古い機種では詳細が限られる場合があります。</string>
+    <string name="guidelines_system_fonts" formatted="false">利用可能なフォントと読みやすさを確認します。標準フォント、イタリック、フォントファミリー、各サイズの文章をテストできます。</string>
+    <string name="guidelines_contrast_tests" formatted="false">グラデーション、微細な色差、コントラスト、シャープネスを帯、スペクトル、写真、幾何学模様、錯視で確認し、帯状ノイズ、エッジのぼけ、明度ムラを検出します。</string>
+    <string name="guidelines_extra_tests" formatted="false">サブピクセル配置、リフレッシュレート、暗部表示を確認します。RGB配置、視野角、スムーズな動き、光漏れ、黒潰れ、残像をテストします。</string>
+    <string name="guidelines_touch_tests" formatted="false">タッチスクリーンをテストします。グリッドで無反応領域、多点タッチで接触点と座標、ズームと回転でジェスチャー、応答時間で遅延を確認します。</string>
+    <string name="guidelines_drawing_tests" formatted="false">通常線、拡大線、フェードアウト線、スタイラス、連続した色線で描画精度、速度、サンプリング頻度を確認します。</string>
+    <string name="share_pdf">PDFを共有</string>
+<string name="_2" translatable="false">2</string><string name="_3" translatable="false">3</string><string name="_4" translatable="false">4</string><string name="_5" translatable="false">5</string><string name="_6" translatable="false">6</string><string name="_7" translatable="false">7</string><string name="_8" translatable="false">8</string><string name="app_marimo_care_link" translatable="false">https://play.google.com/store/apps/details?id=rpt.tool.marimocare</string><string name="app_marimo_care_name" translatable="false">Marimo Care</string><string name="app_pong_clock_link" translatable="false">https://play.google.com/store/apps/details?id=rpt.tool.pongclock</string><string name="app_pong_clock_name" translatable="false">Pong Clock</string><string name="b_format" translatable="false">B: %1$d</string><string name="dead_pixel_test">DEAD PIXEL TEST</string><string name="g_format" translatable="false">G: %1$d</string><string name="l_format" translatable="false">L: %1$d</string><string name="more_than_100ms" translatable="false">&gt;100ms</string><string name="ms_format" translatable="false">%1$d ms</string><string name="r_format" translatable="false">R: %1$d</string><string name="touch_coordinates" translatable="false">%1$d, %2$d</string><string name="zero_ms" translatable="false">0 ms</string></resources>

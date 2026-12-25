@@ -11,7 +11,6 @@ import android.view.MotionEvent
 import android.view.View
 import android.widget.ImageView
 import androidx.annotation.StringRes
-import androidx.core.content.ContextCompat
 import androidx.core.view.WindowCompat
 import androidx.core.view.WindowInsetsCompat
 import androidx.core.view.WindowInsetsControllerCompat
@@ -19,7 +18,7 @@ import androidx.core.widget.ImageViewCompat
 import androidx.navigation.fragment.findNavController
 import rpt.tool.badpixelsearch.R
 import kotlin.math.abs
-import androidx.core.graphics.toColorInt
+import androidx.core.content.ContextCompat
 
 class LightBleedTestFragment :
     BaseFragment<FragmentLightBleedBinding>(FragmentLightBleedBinding::inflate) {
@@ -31,9 +30,9 @@ class LightBleedTestFragment :
     )
 
     private val steps = listOf(
-        Step(R.string.level_1, "#080808".toColorInt()),
-        Step(R.string.level_2, "#0E0E0E".toColorInt()),
-        Step(R.string.level_3, "#151515".toColorInt()),
+        Step(R.string.level_1, ContextCompat.getColor(requireContext(), R.color.color_080808)),
+        Step(R.string.level_2, ContextCompat.getColor(requireContext(), R.color.color_0e0e0e)),
+        Step(R.string.level_3, ContextCompat.getColor(requireContext(), R.color.color_151515)),
         Step(R.string.color_red, Color.RED),
         Step(R.string.color_green, Color.GREEN),
         Step(R.string.color_blue, Color.BLUE),

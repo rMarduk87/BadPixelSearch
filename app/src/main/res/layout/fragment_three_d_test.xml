@@ -15,7 +15,7 @@
         android:layout_height="wrap_content"
         android:text="@string/fps_0"
         android:textSize="14sp"
-        android:textColor="#FFFFFF"
+        android:textColor="@color/button_text_color"
         android:layout_below="@id/toolbar"
         android:layout_marginTop="16dp"
         android:layout_centerHorizontal="true"

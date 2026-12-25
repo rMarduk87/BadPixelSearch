@@ -1,3 +1,4 @@
+<?xml version='1.0' encoding='utf-8'?>
 <resources>
     <string name="app_name">Bad Pixel Search</string>
     <string name="info">रंग बदलने के लिए स्क्रीन पर स्वाइप करें</string>
@@ -25,7 +26,7 @@
     <string name="normal">सामान्य</string>
     <string name="fast">तेज</string>
     <string name="help">स्वचालित मोड को सक्रिय करने से ऐप परीक्षण रंगों के माध्यम से स्क्रॉल करेगा, इसे सक्रिय करने के लिए नीचे दिए गए बटन पर क्लिक करें, स्क्रॉलिंग गति चुनें, इस स्क्रीन पर वापस आएं और शुरू करने के लिए दाईं ओर स्वाइप करें। </string>
-    <string name='interval'>स्वचालित मोड अवधि</string>
+    <string name="interval">स्वचालित मोड अवधि</string>
     <string name="min">m</string>
     <string name="hour">h</string>
     <string name="fix">फिक्स मोड</string>
@@ -33,12 +34,12 @@
     <string name="text_delay">देरी</string>
     <string name="faq">Faq</string>
     <string name="faq_menu">FAQ</string>
-    <string name='faq_a'>A:</string>
-    <string name='faq_q'>प्र:</string>
-    <string name='faq_question_1'>इस ऐप का उपयोग कैसे करें?</string>
+    <string name="faq_a">A:</string>
+    <string name="faq_q">प्र:</string>
+    <string name="faq_question_1">इस ऐप का उपयोग कैसे करें?</string>
     <string name="faq_answer_1">फोन की स्क्रीन या पैड को मुलायम कपड़े या रुमाल से गंदगी, धूल, चर्बी के धब्बे और अन्य प्रदूषण से सावधानीपूर्वक पोंछें।</string>
-    <string name='faq_question_2'>मृत या टूटे हुए पिक्सेल को कैसे खोजें?</string>
-    <string name='faq_answer_2'>अगले रंग या पिछले रंग पर जाने के लिए बस बाएं या दाएं स्वाइप करें।</string>
+    <string name="faq_question_2">मृत या टूटे हुए पिक्सेल को कैसे खोजें?</string>
+    <string name="faq_answer_2">अगले रंग या पिछले रंग पर जाने के लिए बस बाएं या दाएं स्वाइप करें।</string>
     <string name="faq_question_3">क्या इस्तेमाल के दूसरे तरीके भी हैं?</string>
     <string name="faq_answer_3">मेन मेन्यू में आप टेस्ट का टाइप चुन सकते हैं, हर टाइप के लिए एक सेकेंडरी मेन्यू खुलेगा जहाँ आप खास टेस्ट चुन सकते हैं</string>
     <string name="faq_question_4">मुझे अपने डिवाइस के बारे में जानकारी कहाँ मिल सकती है?</string>
@@ -159,7 +160,7 @@
     <string name="camera1">कैमरा 1</string>
     <string name="camera2">"कैमरा 2 "</string>
     <string name="fix_tests">फिक्स पिक्सल</string>
-    <string name="bw_test"><![CDATA[ब्लैक एंड व्हाइट टेस्ट]]></string>
+    <string name="bw_test">ब्लैक एंड व्हाइट टेस्ट</string>
     <string name="noise_test">नॉइज़ टेस्ट</string>
     <string name="snow">स्नोफ्लेक्स</string>
     <string name="horizontal_line_test">हॉरिजॉन्टल लाइन</string>
@@ -171,7 +172,7 @@
     <string name="xsmall">Xsmall</string>
     <string name="text_1">abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz</string>
     <string name="text_1_cap">ABCDEFGHIJKLMNOPQRSTUVWXYZABCDEFGHIJKLMNOPQRSTUVWXYZABCDEFGHIJKLMNOPQRSTUVWXYZ</string>
-    <string name="text_numb_symbol"><![CDATA[0123456789012345678901234567890123456789012345678901234 @ # $ % ^ & | = . - _ ! ? , ( ) + - * < > / \\]]></string>
+    <string name="text_numb_symbol">0123456789012345678901234567890123456789012345678901234 @ # $ % ^ &amp; | = . - _ ! ? , ( ) + - * &lt; &gt; / \\</string>
     <string name="small">छोटा</string>
     <string name="medium">मीडियम</string>
     <string name="large">बड़ा</string>
@@ -281,7 +282,7 @@
     <string name="panel_refresh_section">पैनल और फ़्रीक्वेंसी</string>
     <string name="color_format_section">कलर और फ़ॉर्मेट</string>
     <string name="copied_to_clipboard">स्पेक्स क्लिपबोर्ड पर कॉपी किए गए</string>
-    <string name="play_google"><![CDATA[https://play.google.com/store/apps/developer?id=RP+Technologies&utm_source=emea_Med]]></string>
+    <string name="play_google">https://play.google.com/store/apps/developer?id=RP+Technologies&amp;utm_source=emea_Med</string>
     <string name="touch_test_7">किनारों की संवेदनशीलता (Edge Sensitivity)</string>
     <string name="close">बंद करें</string>
     <string name="perimeter_coverage">परिधि कवरेज (Perimeter Coverage)</string>
@@ -326,4 +327,37 @@
     <string name="shadow_horizontal_full">हॉरिजॉन्टल फुल</string>
     <string name="retention_wait_then_gray">इंतज़ार करें, फिर ग्रे</string>
     <string name="retention_any_retained_image">क्या कोई इमेज रह गई है?</string>
-</resources>
+    <string name="w">W</string>
+    <string name="test_guidelines">परीक्षण दिशानिर्देश</string>
+    <string name="camera_details">कैमरा विवरण</string>
+    <string name="no_camera_specs">कैमरा विवरण उपलब्ध नहीं हैं।</string>
+    <string name="camera_spec_type">प्रकार - %1$s</string>
+    <string name="camera_spec_focal_length">फोकल लंबाई - %1$s</string>
+    <string name="camera_spec_resolution">रिज़ॉल्यूशन - %1$s</string>
+    <string name="camera_spec_optical_zoom">ऑप्टिकल ज़ूम - %1$s</string>
+    <string name="camera_spec_aperture">एपर्चर - %1$s</string>
+    <string name="camera_spec_autofocus">ऑटोफोकस - %1$s</string>
+    <string name="camera_spec_iso">ISO - %1$s</string>
+    <string name="camera_spec_ois">OIS - %1$s</string>
+    <string name="camera_spec_bw">काला/सफ़ेद - %1$s</string>
+    <string name="camera_spec_sensor">सेंसर - %1$s</string>
+    <string name="camera_spec_fov">FOV - %1$s</string>
+    <string name="camera_spec_flash">फ्लैश - %1$s</string>
+    <string name="camera_index_title">कैमरा %1$d</string>
+    <string name="camera_type_front">फ्रंट</string>
+    <string name="camera_type_wide">वाइड</string>
+    <string name="camera_type_ultrawide">अल्ट्रा-वाइड</string>
+    <string name="camera_type_telephoto">टेलीफोटो</string>
+    <string name="camera_type_external">बाहरी</string>
+    <string name="spec_unavailable">सूचना नहीं दी गई</string>
+    <string name="guidelines_color_tests" formatted="false">यह समूह स्क्रीन की एकरूपता, स्पष्टता और चमक की रैखिकता जाँचता है। **प्योरिटी** संतृप्त रंग, **ग्रेडिएंट** सुचारु संक्रमण, **स्केल** 16 स्तर, **शेड** सूक्ष्म अंतर, **गामा** चमक प्रतिक्रिया और **लाइन** स्पष्टता जाँचते हैं।</string>
+    <string name="guidelines_animation_tests" formatted="false">यह समूह 2D और 3D प्रदर्शन, गति और फ्रेम स्थिरता जाँचता है। इसमें 2D, 3D, गुरुत्वाकर्षण, चलती पट्टियाँ और घूर्णन शामिल हैं। FPS, स्मूथनेस, ghosting और tearing देखें।</string>
+    <string name="guidelines_rgb_colors" formatted="false">ये परीक्षण प्राथमिक RGB चैनल जाँचते हैं। लाल, हरा और नीला स्तर प्रत्येक चैनल को 0 से 255 तक समायोजित करता है। ग्रे स्तर संतुलन जाँचता है, सभी रंग स्वतंत्र नियंत्रण देते हैं और मिक्सर संयुक्त रंग दिखाता है।</string>
+    <string name="guidelines_camera_tests" formatted="false">यह अनुभाग फ्रंट और बैक कैमरे खोजकर वीडियो मोड जाँचता है। पहले फ्रंट कैमरा और फिर अधिकतम छह बैक कैमरे दिखाए जाते हैं। बैक कैमरों के लिए फ्लैश चालू किया जा सकता है। पुराने मॉडल में डेटा अधूरा हो सकता है।</string>
+    <string name="guidelines_system_fonts" formatted="false">ये परीक्षण उपलब्ध फ़ॉन्ट और पठनीयता जाँचते हैं: सामान्य, इटैलिक, परिवार और कई आकारों में पढ़ने का पाठ।</string>
+    <string name="guidelines_contrast_tests" formatted="false">यह समूह ग्रेडिएंट, सूक्ष्म रंग अंतर, कंट्रास्ट और स्पष्टता की जाँच पट्टियों, स्पेक्ट्रम, तस्वीरों, पैटर्न और ऑप्टिकल इल्यूज़न से करता है, जिससे बैंडिंग, एलियासिंग और असमान प्रकाश दिख सकता है।</string>
+    <string name="guidelines_extra_tests" formatted="false">ये उन्नत परीक्षण सबपिक्सेल, रिफ्रेश दर और डार्क दृश्य जाँचते हैं: RGB लेआउट, व्यूिंग एंगल, फ्लुइड मोशन, लाइट ब्लीड, ब्लैक क्रश और इमेज रिटेंशन।</string>
+    <string name="guidelines_touch_tests" formatted="false">ये परीक्षण टचस्क्रीन जाँचते हैं। ग्रिड मृत क्षेत्र, मल्टीटच संपर्क बिंदु और निर्देशांक, ज़ूम व रोटेशन जेस्चर, और प्रतिक्रिया समय विलंब को दिखाते हैं।</string>
+    <string name="guidelines_drawing_tests" formatted="false">ये परीक्षण सामान्य और बड़ी लाइनों, फीकी होती लाइनों, स्टाइलस और निरंतर रंगीन लाइनों से ड्राइंग की सटीकता, गति और सैंपलिंग आवृत्ति जाँचते हैं।</string>
+    <string name="share_pdf">PDF साझा करें</string>
+<string name="_2" translatable="false">2</string><string name="_3" translatable="false">3</string><string name="_4" translatable="false">4</string><string name="_5" translatable="false">5</string><string name="_6" translatable="false">6</string><string name="_7" translatable="false">7</string><string name="_8" translatable="false">8</string><string name="app_marimo_care_link" translatable="false">https://play.google.com/store/apps/details?id=rpt.tool.marimocare</string><string name="app_marimo_care_name" translatable="false">Marimo Care</string><string name="app_pong_clock_link" translatable="false">https://play.google.com/store/apps/details?id=rpt.tool.pongclock</string><string name="app_pong_clock_name" translatable="false">Pong Clock</string><string name="b_format" translatable="false">B: %1$d</string><string name="dead_pixel_test">DEAD PIXEL TEST</string><string name="g_format" translatable="false">G: %1$d</string><string name="l_format" translatable="false">L: %1$d</string><string name="more_than_100ms" translatable="false">&gt;100ms</string><string name="ms_format" translatable="false">%1$d ms</string><string name="r_format" translatable="false">R: %1$d</string><string name="touch_coordinates" translatable="false">%1$d, %2$d</string><string name="zero_ms" translatable="false">0 ms</string></resources>

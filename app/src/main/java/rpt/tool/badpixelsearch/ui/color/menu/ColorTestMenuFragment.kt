@@ -11,6 +11,7 @@ import rpt.tool.badpixelsearch.databinding.TestsMenuEightBinding
 import rpt.tool.badpixelsearch.utils.managers.SharedPreferencesManager
 import rpt.com.base.navigation.safeNavController
 import rpt.com.base.navigation.safeNavigate
+import rpt.tool.badpixelsearch.ui.wiki.TestGuidelinesDialogFragment
 
 class ColorTestMenuFragment: BaseFragment<TestsMenuEightBinding>
     (TestsMenuEightBinding::inflate,false) {
@@ -118,6 +119,14 @@ class ColorTestMenuFragment: BaseFragment<TestsMenuEightBinding>
                         .actionColorTestsMenuFragmentToBadPixelSearchFragment()
                 )
             }
+        }
+
+        binding.toolbar.wikiTitle.setOnClickListener {
+            TestGuidelinesDialogFragment.show(
+                fragmentManager = childFragmentManager,
+                sectionTitle = getString(R.string.color_tests),
+                bodyText = getString(R.string.guidelines_color_tests)
+            )
         }
 
     }

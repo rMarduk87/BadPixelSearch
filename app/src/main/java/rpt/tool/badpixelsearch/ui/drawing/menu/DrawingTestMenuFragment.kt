@@ -12,6 +12,7 @@ import rpt.tool.badpixelsearch.ui.animation.menu.AnimationMenuFragmentDirections
 import rpt.tool.badpixelsearch.utils.managers.SharedPreferencesManager
 import rpt.com.base.navigation.safeNavController
 import rpt.com.base.navigation.safeNavigate
+import rpt.tool.badpixelsearch.ui.wiki.TestGuidelinesDialogFragment
 
 class DrawingTestMenuFragment : BaseFragment<TestsMenuSixBinding>(TestsMenuSixBinding::inflate,false) {
 
@@ -110,6 +111,14 @@ class DrawingTestMenuFragment : BaseFragment<TestsMenuSixBinding>(TestsMenuSixBi
                     DrawingTestMenuFragmentDirections
                         .actionDrawingMenuFragmentToColorLinesFragment())
             }
+        }
+
+        binding.toolbar.wikiTitle.setOnClickListener {
+            TestGuidelinesDialogFragment.show(
+                fragmentManager = childFragmentManager,
+                sectionTitle = getString(R.string.drawing_tests),
+                bodyText = getString(R.string.guidelines_drawing_tests)
+            )
         }
 
     }

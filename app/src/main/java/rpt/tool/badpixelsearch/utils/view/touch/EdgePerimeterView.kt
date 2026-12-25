@@ -1,5 +1,6 @@
 package rpt.tool.badpixelsearch.utils.view.touch
 
+import rpt.tool.badpixelsearch.R
 import android.annotation.SuppressLint
 import android.content.Context
 import android.graphics.Canvas
@@ -9,7 +10,7 @@ import android.util.AttributeSet
 import android.view.MotionEvent
 import android.view.View
 import kotlin.math.roundToInt
-import androidx.core.graphics.toColorInt
+import androidx.core.content.ContextCompat
 
 class EdgePerimeterView @JvmOverloads constructor(
     context: Context,
@@ -30,11 +31,11 @@ class EdgePerimeterView @JvmOverloads constructor(
     private val borderPaint = Paint(Paint.ANTI_ALIAS_FLAG).apply {
         style = Paint.Style.STROKE
         strokeWidth = 2f
-        color = "#26FFFFFF".toColorInt()
+        color = ContextCompat.getColor(context, R.color.color_26ffffff)
     }
     private val touchedPaint = Paint(Paint.ANTI_ALIAS_FLAG).apply {
         style = Paint.Style.FILL
-        color = "#CC06B6D4".toColorInt()
+        color = ContextCompat.getColor(context, R.color.color_cc06b6d4)
     }
 
     private var horizontalCount = 12

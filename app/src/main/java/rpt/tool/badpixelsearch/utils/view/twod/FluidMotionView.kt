@@ -1,5 +1,6 @@
 package rpt.tool.badpixelsearch.utils.view.twod
 
+import rpt.tool.badpixelsearch.R
 import android.content.Context
 import android.graphics.Canvas
 import android.graphics.Color
@@ -8,7 +9,7 @@ import android.util.AttributeSet
 import android.view.Choreographer
 import android.view.View
 import kotlin.math.min
-import androidx.core.graphics.toColorInt
+import androidx.core.content.ContextCompat
 
 class FluidMotionView @JvmOverloads constructor(
     context: Context,
@@ -47,11 +48,11 @@ class FluidMotionView @JvmOverloads constructor(
         if (!initialized) {
             squares.clear()
             squares += MotionSquare(w * 0.44f, 0.28f, speed, size,
-                "#a2b6cc".toColorInt())
+                ContextCompat.getColor(context, R.color.blue_pale_1))
             squares += MotionSquare(w * 0.68f, 0.46f, speed, size,
-                "#7595b9".toColorInt())
+                ContextCompat.getColor(context, R.color.blue_pale_2))
             squares += MotionSquare(w * 0.18f, 0.66f, speed, size,
-                "#466d98".toColorInt())
+                ContextCompat.getColor(context, R.color.blue_pale_3))
             initialized = true
         }
     }

@@ -1,12 +1,13 @@
 package rpt.tool.badpixelsearch.utils.view.retention
 
+import rpt.tool.badpixelsearch.R
 import android.content.Context
 import android.graphics.Canvas
 import android.graphics.Color
 import android.graphics.Paint
 import android.util.AttributeSet
 import android.view.View
-import androidx.core.graphics.toColorInt
+import androidx.core.content.ContextCompat
 
 class ImageRetentionView @JvmOverloads constructor(
     context: Context,
@@ -62,7 +63,7 @@ class ImageRetentionView @JvmOverloads constructor(
                 for (r in 0 until rows) {
                     for (c in 0 until columns) {
                         paint.color = if ((r + c) % 2 == 0) {
-                            "#E5E7EB".toColorInt()
+                            ContextCompat.getColor(context, R.color.color_e2e8f0_2)
                         } else {
                             Color.BLACK
                         }
@@ -75,7 +76,7 @@ class ImageRetentionView @JvmOverloads constructor(
             }
 
             Phase.GRAY_CHECK -> {
-                paint.color = "#737373".toColorInt()
+                paint.color = ContextCompat.getColor(context, R.color.color_737373)
                 canvas.drawRect(0f, 0f, w, h, paint)
             }
         }

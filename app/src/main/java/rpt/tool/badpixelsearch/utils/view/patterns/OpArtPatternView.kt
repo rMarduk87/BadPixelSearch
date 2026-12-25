@@ -1,5 +1,6 @@
 package rpt.tool.badpixelsearch.utils.view.patterns
 
+import rpt.tool.badpixelsearch.R
 import android.content.Context
 import android.graphics.Canvas
 import android.graphics.Color
@@ -38,7 +39,7 @@ class OpArtPatternView @JvmOverloads constructor(
 
     private val bgPaint = Paint(Paint.ANTI_ALIAS_FLAG).apply {
         style = Paint.Style.FILL
-        color = Color.parseColor("#E5E7EB")
+        color = androidx.core.content.ContextCompat.getColor(context, R.color.color_e2e8f0_2)
     }
 
     private val fgFillPaint = Paint(Paint.ANTI_ALIAS_FLAG).apply {

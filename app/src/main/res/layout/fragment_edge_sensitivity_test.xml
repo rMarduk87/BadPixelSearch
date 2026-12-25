@@ -5,7 +5,7 @@
     android:id="@+id/main_layout"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#020617">
+    android:background="@color/navy_midnight">
 
     <rpt.tool.badpixelsearch.utils.view.touch.EdgePerimeterView
         android:id="@+id/edge_perimeter_view"
@@ -22,10 +22,10 @@
         android:layout_height="wrap_content"
         android:layout_gravity="top|center_horizontal"
         android:layout_marginTop="52dp"
-        app:cardBackgroundColor="#E60B1522"
+        app:cardBackgroundColor="@color/color_e60b1522"
         app:cardCornerRadius="28dp"
         app:cardElevation="8dp"
-        app:strokeColor="#26FFFFFF"
+        app:strokeColor="@color/color_26ffffff"
         app:strokeWidth="1dp">
 
         <LinearLayout
@@ -55,7 +55,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="@string/perimeter_coverage"
-                    android:textColor="#99FFFFFF"
+                    android:textColor="@color/color_99ffffff"
                     android:textSize="11sp" />
 
                 <LinearLayout
@@ -82,7 +82,7 @@
                         android:background="@drawable/bg_coverage_badge"
                         android:paddingHorizontal="6dp"
                         android:paddingVertical="1dp"
-                        android:textColor="#2DD4BF"
+                        android:textColor="@color/color_2dd4bf"
                         android:textSize="11sp"
                         android:textStyle="bold"
                         tools:text="0.0%" />
@@ -96,8 +96,8 @@
                     android:layout_marginTop="4dp"
                     android:max="100"
                     android:progress="0"
-                    android:progressTint="#06B6D4"
-                    android:progressBackgroundTint="#26FFFFFF" />
+                    android:progressTint="@color/color_06b6d4"
+                    android:progressBackgroundTint="@color/color_26ffffff" />
             </LinearLayout>
 
             <ImageButton
@@ -114,12 +114,12 @@
                 android:layout_width="wrap_content"
                 android:layout_height="38dp"
                 android:layout_marginStart="8dp"
-                android:backgroundTint="#06B6D4"
+                android:backgroundTint="@color/color_06b6d4"
                 android:insetTop="0dp"
                 android:insetBottom="0dp"
                 android:text="@string/finish"
                 android:textAllCaps="false"
-                android:textColor="#020617"
+                android:textColor="@color/navy_midnight"
                 android:textSize="13sp"
                 android:textStyle="bold"
                 app:cornerRadius="19dp" />
@@ -132,10 +132,10 @@
         android:layout_height="wrap_content"
         android:layout_gravity="center"
         android:layout_marginHorizontal="40dp"
-        app:cardBackgroundColor="#0F172A"
+        app:cardBackgroundColor="@color/color_0f172a"
         app:cardCornerRadius="20dp"
         app:cardElevation="6dp"
-        app:strokeColor="#26FFFFFF"
+        app:strokeColor="@color/color_26ffffff"
         app:strokeWidth="1dp">
 
         <LinearLayout
@@ -150,7 +150,7 @@
                 android:layout_height="36dp"
                 android:contentDescription="@null"
                 android:src="@android:drawable/ic_menu_crop"
-                app:tint="#06B6D4" />
+                app:tint="@color/color_06b6d4" />
 
             <TextView
                 android:layout_width="wrap_content"
@@ -167,7 +167,7 @@
                 android:layout_marginTop="6dp"
                 android:gravity="center"
                 android:text="@string/edge_sensitivity_hint"
-                android:textColor="#94A3B8"
+                android:textColor="@color/color_94a3b8"
                 android:textSize="13sp" />
 
             <LinearLayout
@@ -188,7 +188,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:text="@string/top_edge"
-                        android:textColor="#94A3B8"
+                        android:textColor="@color/color_94a3b8"
                         android:textSize="11sp" />
 
                     <TextView
@@ -199,7 +199,7 @@
                         android:background="@drawable/bg_edge_pill"
                         android:paddingHorizontal="10dp"
                         android:paddingVertical="4dp"
-                        android:textColor="#E2E8F0"
+                        android:textColor="@color/color_e2e8f0"
                         android:textSize="12sp"
                         android:textStyle="bold"
                         tools:text="0%" />
@@ -216,7 +216,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:text="@string/bottom_edge"
-                        android:textColor="#94A3B8"
+                        android:textColor="@color/color_94a3b8"
                         android:textSize="11sp" />
 
                     <TextView
@@ -227,7 +227,7 @@
                         android:background="@drawable/bg_edge_pill"
                         android:paddingHorizontal="10dp"
                         android:paddingVertical="4dp"
-                        android:textColor="#E2E8F0"
+                        android:textColor="@color/color_e2e8f0"
                         android:textSize="12sp"
                         android:textStyle="bold"
                         tools:text="0%" />
@@ -244,7 +244,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:text="@string/left_edge"
-                        android:textColor="#94A3B8"
+                        android:textColor="@color/color_94a3b8"
                         android:textSize="11sp" />
 
                     <TextView
@@ -255,7 +255,7 @@
                         android:background="@drawable/bg_edge_pill"
                         android:paddingHorizontal="10dp"
                         android:paddingVertical="4dp"
-                        android:textColor="#E2E8F0"
+                        android:textColor="@color/color_e2e8f0"
                         android:textSize="12sp"
                         android:textStyle="bold"
                         tools:text="0%" />
@@ -272,7 +272,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:text="@string/right_edge"
-                        android:textColor="#94A3B8"
+                        android:textColor="@color/color_94a3b8"
                         android:textSize="11sp" />
 
                     <TextView
@@ -283,7 +283,7 @@
                         android:background="@drawable/bg_edge_pill"
                         android:paddingHorizontal="10dp"
                         android:paddingVertical="4dp"
-                        android:textColor="#E2E8F0"
+                        android:textColor="@color/color_e2e8f0"
                         android:textSize="12sp"
                         android:textStyle="bold"
                         tools:text="0%" />

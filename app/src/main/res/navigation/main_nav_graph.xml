@@ -11,9 +11,6 @@
         android:label="BadPixelSearchFragment"
         tools:layout="@layout/fragment_menu">
         <action
-            android:id="@+id/action_menuFragment_to_faqFragment"
-            app:destination="@id/FaqFragment" />
-        <action
             android:id="@+id/action_menuFragment_to_screenInfoFragment"
             app:destination="@id/ScreenInfoFragment" />
         <action
@@ -55,15 +52,6 @@
         <action
             android:id="@+id/action_menuFragment_to_extraMenuTestFragment"
             app:destination="@id/ExtraMenuTestFragment" />
-    </fragment>
-    <fragment
-        android:id="@+id/FaqFragment"
-        android:name="rpt.tool.badpixelsearch.ui.faq.FaqFragment"
-        android:label="FaqFragment"
-        tools:layout="@layout/fragment_faq">
-        <action
-            android:id="@+id/action_faqFragment_to_menuFragment"
-            app:destination="@id/MenuFragment" />
     </fragment>
     <fragment
         android:id="@+id/ScreenInfoFragment"

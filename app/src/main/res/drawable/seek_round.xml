@@ -6,7 +6,7 @@
         <shape android:shape="rectangle">
             <size android:height="14dp"/>
             <corners android:radius="20dp"/>
-            <solid android:color="#72757d"/>
+            <solid android:color="@color/color_72757d"/>
         </shape>
     </item>
 
@@ -15,7 +15,7 @@
         <shape android:shape="rectangle">
             <size android:height="14dp"/>
             <corners android:radius="20dp"/>
-            <solid android:color="#72757d"/>
+            <solid android:color="@color/color_72757d"/>
         </shape>
     </item>
 

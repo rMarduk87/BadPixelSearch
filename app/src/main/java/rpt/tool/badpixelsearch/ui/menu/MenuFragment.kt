@@ -37,6 +37,8 @@ class MenuFragment :
         SharedPreferencesManager.firstRun = false
         checkAndAdjustToolbar(binding.topBar)
 
+        binding
+
         binding.openColorTest.setOnClickListener{
             executeWithSound {
                 safeNavController(R.id.main_activity_nav_host_fragment)?.safeNavigate(
@@ -204,11 +206,6 @@ class MenuFragment :
         binding.navigationView.setNavigationItemSelectedListener { menuItem ->
 
             when (menuItem.itemId) {
-                R.id.nav_faq -> {
-                    safeNavController(R.id.main_activity_nav_host_fragment)?.safeNavigate(
-                        MenuFragmentDirections.actionMenuFragmentToFaqFragment()
-                    )
-                }
                 R.id.nav_other_app -> {
                     safeNavController(R.id.main_activity_nav_host_fragment)?.safeNavigate(
                         MenuFragmentDirections.actionMenuFragmentToOtherAppsFragment()

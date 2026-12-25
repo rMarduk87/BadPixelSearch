@@ -1,3 +1,4 @@
+<?xml version='1.0' encoding='utf-8'?>
 <resources>
     <string name="app_name">Bad Pixel Search</string>
     <string name="info">Přejetím prstu po obrazovce změníte barvu</string>
@@ -158,7 +159,7 @@
     <string name="camera1">KAMERA 1</string>
     <string name="camera2">"KAMERA 2 "</string>
     <string name="fix_tests">OPRAVIT PIXELY</string>
-    <string name="bw_test"><![CDATA[ČERNOBÍLÁ TEST]]></string>
+    <string name="bw_test">ČERNOBÍLÁ TEST</string>
     <string name="noise_test">TEST HLUKU</string>
     <string name="snow">SNĚHOVÉ VLOČKY</string>
     <string name="horizontal_line_test">VODOROVNÁ ČÁRA</string>
@@ -170,7 +171,7 @@
     <string name="xsmall">Xsmall</string>
     <string name="text_1">abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz</string>
     <string name="text_1_cap">ABCDEFGHIJKLMNOPQRSTUVWXYZABCDEFGHIJKLMNOPQRSTUVWXYZABCDEFGHIJKLMNOPQRSTUVWXYZ</string>
-    <string name="text_numb_symbol"><![CDATA[0123456789012345678901234567890123456789012345678901234 @ # $ % ^ & | = . - _ ! ? , ( ) + - * < > / \\]]></string>
+    <string name="text_numb_symbol">0123456789012345678901234567890123456789012345678901234 @ # $ % ^ &amp; | = . - _ ! ? , ( ) + - * &lt; &gt; / \\</string>
     <string name="small">Malé</string>
     <string name="medium">Střední</string>
     <string name="large">Velké</string>
@@ -280,7 +281,7 @@
     <string name="panel_refresh_section">Panel a frekvence</string>
     <string name="color_format_section">Barva a formát</string>
     <string name="copied_to_clipboard">Specifikace zkopírovány do schránky</string>
-    <string name="play_google"><![CDATA[https://play.google.com/store/apps/developer?id=RP+Technologies&utm_source=emea_Med]]></string>
+    <string name="play_google">https://play.google.com/store/apps/developer?id=RP+Technologies&amp;utm_source=emea_Med</string>
     <string name="touch_test_7">Citlivost okrajů</string>
     <string name="close">Zavřít</string>
     <string name="perimeter_coverage">Pokrytí obvodu</string>
@@ -325,4 +326,37 @@
     <string name="shadow_horizontal_full">Vodorovný – plný</string>
     <string name="retention_wait_then_gray">Počkat, poté šedá</string>
     <string name="retention_any_retained_image">Zůstal na obrazovce nějaký obraz?</string>
-</resources>
+    <string name="w">W</string>
+    <string name="test_guidelines">Pokyny k testům</string>
+    <string name="camera_details">Podrobnosti fotoaparátu</string>
+    <string name="no_camera_specs">Specifikace fotoaparátu nejsou k dispozici.</string>
+    <string name="camera_spec_type">Typ - %1$s</string>
+    <string name="camera_spec_focal_length">Ohnisková vzdálenost - %1$s</string>
+    <string name="camera_spec_resolution">Rozlišení - %1$s</string>
+    <string name="camera_spec_optical_zoom">Optický zoom - %1$s</string>
+    <string name="camera_spec_aperture">Clona - %1$s</string>
+    <string name="camera_spec_autofocus">Automatické ostření - %1$s</string>
+    <string name="camera_spec_iso">ISO - %1$s</string>
+    <string name="camera_spec_ois">OIS - %1$s</string>
+    <string name="camera_spec_bw">Černobílý režim - %1$s</string>
+    <string name="camera_spec_sensor">Senzor - %1$s</string>
+    <string name="camera_spec_fov">Zorné pole - %1$s</string>
+    <string name="camera_spec_flash">Blesk - %1$s</string>
+    <string name="camera_index_title">Fotoaparát %1$d</string>
+    <string name="camera_type_front">Přední</string>
+    <string name="camera_type_wide">Širokoúhlý</string>
+    <string name="camera_type_ultrawide">Ultraširokoúhlý</string>
+    <string name="camera_type_telephoto">Teleobjektiv</string>
+    <string name="camera_type_external">Externí</string>
+    <string name="spec_unavailable">Neuvedeno</string>
+    <string name="guidelines_color_tests" formatted="false">Tato skupina testuje rovnoměrnost, ostrost a linearitu jasu. **Čistota** zobrazí syté barvy. **Přechody** ukážou plynulé přechody. **Škály** mají 16 úrovní. **Odstíny** testují jemné rozdíly. **Gama** měří odezvu jasu a **Linie** ostrost a jasnost obrazového prvku.</string>
+    <string name="guidelines_animation_tests" formatted="false">Tato skupina testuje výkon, pohyb a stabilitu obnovování ve 2D i 3D. Zahrnuje testy 2D, 3D, gravitace, pohybujících se pruhů a rotace. Sledujte FPS, plynulost, ghosting a tearing.</string>
+    <string name="guidelines_rgb_colors" formatted="false">Testy ověřují červený, zelený a modrý kanál. Úrovně nastavují každý kanál 0–255. Šedá testuje neutrální vyvážení, všechny barvy poskytují samostatné ovládání a směšovač zobrazuje jejich kombinace.</string>
+    <string name="guidelines_camera_tests" formatted="false">Tato sekce detekuje přední a zadní kamery a ověřuje režim snímání. Nejprve je přední kamera, poté až šest zadních. U zadních kamer lze ovládat blesk. Starší modely mohou poskytovat neúplné údaje.</string>
+    <string name="guidelines_system_fonts" formatted="false">Testy ověřují dostupná písma a čitelnost: běžná písma, kurzíva, rodiny písem a delší text ve více velikostech.</string>
+    <string name="guidelines_contrast_tests" formatted="false">Skupina testuje přechody, jemné barevné rozdíly, kontrast a ostrost pomocí pruhů, spektra, fotografií, vzorů a optických iluzí.</string>
+    <string name="guidelines_extra_tests" formatted="false">Pokročilé testy ověřují subpixely, obnovovací frekvenci a tmavé scény: RGB rozložení, pozorovací úhel, plynulý pohyb, světelný únik, černé detaily a přetrvávající obraz.</string>
+    <string name="guidelines_touch_tests" formatted="false">Testy ověřují dotykovou obrazovku: mřížky hledají mrtvé oblasti, multitouch měří současné dotyky a souřadnice, zoom a rotace testují gesta a čas reakce měří odezvu.</string>
+    <string name="guidelines_drawing_tests" formatted="false">Testy ověřují přesnost, rychlost a vzorkovací frekvenci pomocí běžných a větších linek, mizících linek, stylusu a souvislých barevných linek.</string>
+    <string name="share_pdf">Sdílet PDF</string>
+<string name="_2" translatable="false">2</string><string name="_3" translatable="false">3</string><string name="_4" translatable="false">4</string><string name="_5" translatable="false">5</string><string name="_6" translatable="false">6</string><string name="_7" translatable="false">7</string><string name="_8" translatable="false">8</string><string name="app_marimo_care_link" translatable="false">https://play.google.com/store/apps/details?id=rpt.tool.marimocare</string><string name="app_marimo_care_name" translatable="false">Marimo Care</string><string name="app_pong_clock_link" translatable="false">https://play.google.com/store/apps/details?id=rpt.tool.pongclock</string><string name="app_pong_clock_name" translatable="false">Pong Clock</string><string name="b_format" translatable="false">B: %1$d</string><string name="dead_pixel_test">DEAD PIXEL TEST</string><string name="g_format" translatable="false">G: %1$d</string><string name="l_format" translatable="false">L: %1$d</string><string name="more_than_100ms" translatable="false">&gt;100ms</string><string name="ms_format" translatable="false">%1$d ms</string><string name="r_format" translatable="false">R: %1$d</string><string name="touch_coordinates" translatable="false">%1$d, %2$d</string><string name="zero_ms" translatable="false">0 ms</string></resources>

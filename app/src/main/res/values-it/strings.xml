@@ -1,3 +1,4 @@
+<?xml version='1.0' encoding='utf-8'?>
 <resources>
     <string name="app_name">Bad Pixel Search</string>
     <string name="info">Scorri sullo schermo per cambiare colore</string>
@@ -160,7 +161,7 @@
     <string name="camera1">FOTOCAMERA 1</string>
     <string name="camera2">FOTOCAMERA 2</string>
     <string name="fix_tests">CORREZIONE PIXEL</string>
-    <string name="bw_test"><![CDATA[TESTO BIANCO E NERO]]></string>
+    <string name="bw_test">TESTO BIANCO E NERO</string>
     <string name="noise_test">TESTO DEL RUMORE</string>
     <string name="snow">FIOCCHI DI NEVE</string>
     <string name="horizontal_line_test">LINEA ORIZZONTALE</string>
@@ -172,7 +173,7 @@
     <string name="xsmall">Xsmall</string>
     <string name="text_1">abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz</string>
     <string name="text_1_cap">ABCDEFGHIJKLMNOPQRSTUVWXYZABCDEFGHIJKLMNOPQRSTUVWXYZABCDEFGHIJKLMNOPQRSTUVWXYZABCDEFGHIJKLMNOPQRSTUVWXYZ</string>
-    <string name="text_numb_symbol"><![CDATA[01234567890123456789012345678901234567890123456789012345678901234 @ # $ % ^ & | = . - _ ! ? , ( ) + - * < > / \\]]></string>
+    <string name="text_numb_symbol">01234567890123456789012345678901234567890123456789012345678901234 @ # $ % ^ &amp; | = . - _ ! ? , ( ) + - * &lt; &gt; / \\</string>
     <string name="small">Piccolo</string>
     <string name="medium">Medio</string>
     <string name="large">Grande</string>
@@ -282,7 +283,7 @@
     <string name="panel_refresh_section">Pannello &amp; Frequenza</string>
     <string name="color_format_section">Colore &amp; Formato</string>
     <string name="copied_to_clipboard">Specifiche copiate negli appunti</string>
-    <string name="play_google"><![CDATA[https://play.google.com/store/apps/developer?id=RP+Technologies&utm_source=emea_Med]]></string>
+    <string name="play_google">https://play.google.com/store/apps/developer?id=RP+Technologies&amp;utm_source=emea_Med</string>
     <string name="touch_test_7">Sensibilità dei bordi</string>
     <string name="close">Chiudi</string>
     <string name="perimeter_coverage">Copertura perimetrale</string>
@@ -327,6 +328,29 @@
     <string name="shadow_horizontal_full">Orizzontale completa</string>
     <string name="retention_wait_then_gray">Attesa, poi grigio</string>
     <string name="retention_any_retained_image">È rimasta un\'immagine nello sfondo?</string>
+    <string name="w">W</string>
+    <string name="test_guidelines">Linee guida dei test</string>
+    <string name="camera_details">Dettagli fotocamera</string>
+    <string name="no_camera_specs">Nessuna specifica della fotocamera disponibile.</string>
+    <string name="camera_spec_type">Tipo - %1$s</string>
+    <string name="camera_spec_focal_length">Lunghezza focale - %1$s</string>
+    <string name="camera_spec_resolution">Risoluzione - %1$s</string>
+    <string name="camera_spec_optical_zoom">Zoom ottico - %1$s</string>
+    <string name="camera_spec_aperture">Apertura - %1$s</string>
+    <string name="camera_spec_autofocus">Autofocus - %1$s</string>
+    <string name="camera_spec_iso">ISO - %1$s</string>
+    <string name="camera_spec_ois">OIS - %1$s</string>
+    <string name="camera_spec_bw">Bianco e nero - %1$s</string>
+    <string name="camera_spec_sensor">Sensore - %1$s</string>
+    <string name="camera_spec_fov">Campo visivo - %1$s</string>
+    <string name="camera_spec_flash">Flash - %1$s</string>
+    <string name="camera_index_title">Fotocamera %1$d</string>
+    <string name="camera_type_front">Frontale</string>
+    <string name="camera_type_wide">Grandangolare</string>
+    <string name="camera_type_ultrawide">Ultra grandangolare</string>
+    <string name="camera_type_telephoto">Teleobiettivo</string>
+    <string name="camera_type_external">Esterna</string>
+    <string name="spec_unavailable">Non disponibile</string>
     <string-array name="color_lines">
         <item>Linee grigie</item>
         <item>Linee gialle</item>
@@ -337,4 +361,14 @@
         <item>Linee verdi</item>
         <item>Linee bianche</item>
     </string-array>
-</resources>
+    <string name="guidelines_color_tests" formatted="false">Questo gruppo verifica uniformità, nitidezza e linearità della luminanza del display. **Purezza** mostra colori saturi. **Gradienti** controlla transizioni senza bande. **Scale** mostra 16 livelli discreti. **Toni** verifica sfumature sottili. **Gamma** misura la risposta della luminosità. **Linea** controlla nitidezza e definizione.</string>
+    <string name="guidelines_animation_tests" formatted="false">Questo gruppo valuta prestazioni, movimento e stabilità del refresh in 2D e 3D. Include test 2D e 3D, gravità, barre mobili e rotazione. Controlla FPS, fluidità, ghosting, tearing e stabilità dell’immagine.</string>
+    <string name="guidelines_rgb_colors" formatted="false">Queste prove verificano i canali di colore primari. **Livello rosso**, **verde** e **blu** regolano ogni canale da 0 a 255. **Livello grigio** verifica il bilanciamento neutro. **Tutti i colori** controlla i componenti separatamente e **Mixer** mostra le combinazioni.</string>
+    <string name="guidelines_camera_tests" formatted="false">Questa sezione rileva le fotocamere frontale e posteriori e verifica la modalità di acquisizione. Prima viene rilevata quella frontale, quindi fino a sei posteriori. Il flash può essere attivato sulle posteriori. Alcuni modelli più vecchi potrebbero fornire dati incompleti.</string>
+    <string name="guidelines_system_fonts" formatted="false">Queste prove controllano disponibilità e leggibilità dei caratteri. **Font normali** mostra stili e dimensioni. **Font corsivi** verifica le varianti. **Famiglie di font** permette di scorrere i tipi installati. **Test di lettura** presenta testi più lunghi.</string>
+    <string name="guidelines_contrast_tests" formatted="false">Questo gruppo valuta gradienti, variazioni cromatiche, contrasto e nitidezza tramite barre colorate, spettro, fotografie, motivi geometrici e illusioni ottiche per individuare bande, aliasing, bleeding e disuniformità.</string>
+    <string name="guidelines_extra_tests" formatted="false">Queste prove avanzate analizzano subpixel, frequenza di aggiornamento e scene scure: disposizione RGB, angolo di visualizzazione, movimento fluido, light bleed, black crush e persistenza dell’immagine.</string>
+    <string name="guidelines_touch_tests" formatted="false">Queste prove verificano il touch screen. **Tocco singolo** e griglie ad alta densità individuano zone morte. **Multitocco** misura punti e coordinate. **Zoom e rotazione** controlla i gesti. **Tempo di risposta** misura la latenza.</string>
+    <string name="guidelines_drawing_tests" formatted="false">Queste prove valutano precisione, velocità e frequenza di campionamento del tocco tramite linee normali, linee ingrandite, linee che svaniscono, stilo e linee continue per rilevare ritardi o interruzioni del segnale.</string>
+    <string name="share_pdf">Condividi PDF</string>
+<string name="_2" translatable="false">2</string><string name="_3" translatable="false">3</string><string name="_4" translatable="false">4</string><string name="_5" translatable="false">5</string><string name="_6" translatable="false">6</string><string name="_7" translatable="false">7</string><string name="_8" translatable="false">8</string><string name="app_marimo_care_link" translatable="false">https://play.google.com/store/apps/details?id=rpt.tool.marimocare</string><string name="app_marimo_care_name" translatable="false">Marimo Care</string><string name="app_pong_clock_link" translatable="false">https://play.google.com/store/apps/details?id=rpt.tool.pongclock</string><string name="app_pong_clock_name" translatable="false">Pong Clock</string><string name="b_format" translatable="false">B: %1$d</string><string name="g_format" translatable="false">G: %1$d</string><string name="l_format" translatable="false">L: %1$d</string><string name="more_than_100ms" translatable="false">&gt;100ms</string><string name="ms_format" translatable="false">%1$d ms</string><string name="r_format" translatable="false">R: %1$d</string><string name="touch_coordinates" translatable="false">%1$d, %2$d</string><string name="zero_ms" translatable="false">0 ms</string></resources>

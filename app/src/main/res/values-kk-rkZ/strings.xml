@@ -1,3 +1,4 @@
+<?xml version='1.0' encoding='utf-8'?>
 <resources>
     <string name="app_name">Bad Pixel Search</string>
     <string name="info">Түсті өзгерту үшін экранды сырғытыңыз</string>
@@ -6,7 +7,7 @@
     <string name="dot">…</string>
     <string name="get_started">БАСТАУ</string>
     <string name="walkthrough_text_one">Телефон экранын немесе тампонды, жұмсақ шүберекті немесе майлықты кірден, шаңнан, май дақтарынан және басқа ластанулардан мұқият тазалаңыз.</string>
-    <string name="walkthrough_text_two">Қолданбаны іске қосыңыз.</string >
+    <string name="walkthrough_text_two">Қолданбаны іске қосыңыз.</string>
     <string name="walkthrough_text_three">Келесі немесе алдыңғы түске өту үшін жай ғана солға немесе оңға сырғытыңыз.</string>
     <string name="walkthrough_text_four">Әр түсте экранның монохроматизмі барлық нүктелерде мұқият байқалады. Қалыпты жұмыс кезінде экрандағы барлық пикселдер бір түсті болады. Егер пиксельдің түсі кез келген түстен ерекшеленсе, бұл пиксельдің күйіп кеткенін немесе ақаулы екенін білдіреді.</string>
     <string name="double_tap_info">Пайдалану ақпараты үшін осы жерді басыңыз</string>
@@ -24,7 +25,7 @@
     <string name="speed">Айналдыру жылдамдығы</string>
     <string name="normal">Қалыпты</string>
     <string name="fast">Жылдам</string>
-    <string name="help">Автоматты режимді қосу арқылы қолданба сынақ түстері бойынша жылжиды, оны белсендіру үшін төменгі жағындағы түймені басыңыз, айналдыру жылдамдығын таңдаңыз, осы экранға оралыңыз және бастау үшін оңға сырғытыңыз.</string>>
+    <string name="help">Автоматты режимді қосу арқылы қолданба сынақ түстері бойынша жылжиды, оны белсендіру үшін төменгі жағындағы түймені басыңыз, айналдыру жылдамдығын таңдаңыз, осы экранға оралыңыз және бастау үшін оңға сырғытыңыз.</string>&gt;
     <string name="interval">Авто режим ұзақтығы</string>
     <string name="min">m</string>
     <string name="hour">h</string>
@@ -49,7 +50,7 @@
     <string name="touch">Тестілеуді тоқтату үшін Артқа түймесін басыңыз</string>
     <string name="choose">Бұл мәзірден қажетті іздеу опциясын таңдаңыз</string>
     <string name="full_resolution">Толық\nажыратымдылық (px)</string>
-    <string name="current_resolution" >Ағымдағы\nажыратымдылық (px)</string>
+    <string name="current_resolution">Ағымдағы\nажыратымдылық (px)</string>
     <string name="visual_resolution">Көрнекі\nажыратымдылық (px)</string>
     <string name="screen_scale">Экран өлшемі шкаласы</string>
     <string name="pixel_density">Пиксель тығыздығы</string>
@@ -72,7 +73,7 @@
     <string name="slide">Іздеуді бастау үшін солға немесе оңға сырғытыңыз\nТаңдалған опция $1</string>
     <string name="background">фон</string>
     <string name="arrow">көрсеткі</string>
-    <string name="question" >сұрақ</string>
+    <string name="question">сұрақ</string>
     <string name="screen_info_title">Экран ақпараты</string>
     <string name="add_language_to_app">Қолданбаға тіл қосу</string>
     <string name="message">Хабар</string>
@@ -159,7 +160,7 @@
     <string name="camera1">1-КАМЕРА</string>
     <string name="camera2">"2-КАМЕРА "</string>
     <string name="fix_tests">ПИКСЕЛЬДЕРДІ ТҮЗЕТУ</string>
-    <string name="bw_test"><![CDATA[ҚАРА & АҚ ТЕКСЕРУ]]></string>
+    <string name="bw_test">ҚАРА &amp; АҚ ТЕКСЕРУ</string>
     <string name="noise_test">ШУЫЛ ТЕКСЕРУІ</string>
     <string name="snow">ҚАР ҮЛПЕШТЕРІ</string>
     <string name="horizontal_line_test">КӨЛДЕНЕҢ СЫЗЫҚ</string>
@@ -171,7 +172,7 @@
     <string name="xsmall">Xsmall</string>
     <string name="text_1">abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz</string>
     <string name="text_1_cap">ABCDEFGHIJKLMNOPQRSTUVWXYZABCDEFGHIJKLMNOPQRSTUVWXYZABCDEFGHIJKLMNOPQRSTUVWXYZ</string>
-    <string name="text_numb_symbol"><![CDATA[012345678901234567890123456789012345678901234567890123456789012345678901234 @ # $ % ^ & | = . - _ ! ? , ( ) + - * < > / \\]]></string>
+    <string name="text_numb_symbol">012345678901234567890123456789012345678901234567890123456789012345678901234 @ # $ % ^ &amp; | = . - _ ! ? , ( ) + - * &lt; &gt; / \\</string>
     <string name="small">Кішкентай</string>
     <string name="medium">Орташа</string>
     <string name="large">Үлкен</string>
@@ -281,7 +282,7 @@
     <string name="panel_refresh_section">Панель және жиілік</string>
     <string name="color_format_section">Түс және пішім</string>
     <string name="copied_to_clipboard">Сипаттамалар алмасу буферіне көшірілді</string>
-    <string name="play_google"><![CDATA[https://play.google.com/store/apps/developer?id=RP+Technologies&utm_source=emea_Med]]></string>
+    <string name="play_google">https://play.google.com/store/apps/developer?id=RP+Technologies&amp;utm_source=emea_Med</string>
     <string name="touch_test_7">Жиек сезімталдығы</string>
     <string name="close">Жабу</string>
     <string name="perimeter_coverage">Периметрді қамту</string>
@@ -326,4 +327,37 @@
     <string name="shadow_horizontal_full">Көлденең, толық</string>
     <string name="retention_wait_then_gray">Күту, содан кейін сұр түс</string>
     <string name="retention_any_retained_image">Кескін ізі қалды ма?</string>
-</resources>
+    <string name="w">W</string>
+    <string name="test_guidelines">Тест нұсқаулары</string>
+    <string name="camera_details">Камера мәліметтері</string>
+    <string name="no_camera_specs">Камера сипаттамалары жоқ.</string>
+    <string name="camera_spec_type">Түрі - %1$s</string>
+    <string name="camera_spec_focal_length">Фокустық қашықтық - %1$s</string>
+    <string name="camera_spec_resolution">Ажыратымдылық - %1$s</string>
+    <string name="camera_spec_optical_zoom">Оптикалық масштабтау - %1$s</string>
+    <string name="camera_spec_aperture">Диафрагма - %1$s</string>
+    <string name="camera_spec_autofocus">Автоматты фокус - %1$s</string>
+    <string name="camera_spec_iso">ISO - %1$s</string>
+    <string name="camera_spec_ois">OIS - %1$s</string>
+    <string name="camera_spec_bw">Ақ-қара - %1$s</string>
+    <string name="camera_spec_sensor">Сенсор - %1$s</string>
+    <string name="camera_spec_fov">Көру өрісі - %1$s</string>
+    <string name="camera_spec_flash">Жарқыл - %1$s</string>
+    <string name="camera_index_title">Камера %1$d</string>
+    <string name="camera_type_front">Алдыңғы</string>
+    <string name="camera_type_wide">Кең бұрышты</string>
+    <string name="camera_type_ultrawide">Өте кең бұрышты</string>
+    <string name="camera_type_telephoto">Телефото</string>
+    <string name="camera_type_external">Сыртқы</string>
+    <string name="spec_unavailable">Көрсетілмеген</string>
+    <string name="guidelines_color_tests" formatted="false">Бұл топ экранның біркелкілігін, айқындықты және жарық сызықтылығын тексереді. **Тазалық** қанық түстерді, **градиенттер** тегіс ауысуларды, **масштабтар** 16 деігейді, **ренктер** нәзік айырмашылықтарды, **гамма** жарық жауабын және **сызықтар** айқындықты көрсетеді.</string>
+    <string name="guidelines_animation_tests" formatted="false">Бұл топ 2D және 3D өнімділігін, қозғалысты және кадр тұрақтылығын тексереді. 2D, 3D, ауырлық күші, қозғалатын жолақтар және айналу тесттері бар. FPS, тегістік, көлеңке және кадр үзілістерін бақылаңыз.</string>
+    <string name="guidelines_rgb_colors" formatted="false">Бұл тесттер қызыл, жасыл және көк каналдарды тексереді. Деңгейлер әр каналды 0–255 аралығында реттейді. Сұр тесті тепе-теңдікті, барлық түстер жеке басқаруды, араластырғыш канал комбинацияларын көрсетеді.</string>
+    <string name="guidelines_camera_tests" formatted="false">Бұл бөлім алдыңғы және артқы камераларды анықтап, түсіру режимін тексереді. Алдымен алдыңғы камера, содан кейін алтыға дейін артқы камера анықталады. Артқы камераларда жарқыл жарығын басқаруға болады.</string>
+    <string name="guidelines_system_fonts" formatted="false">Бұл тесттер қолжетімді қаріптер мен оқу ыңғайын тексереді: қалыпты және қиғаш қаріптер, қаріп топтары және әр түрлі мөлшердегі мәтін.</string>
+    <string name="guidelines_contrast_tests" formatted="false">Топ жолақтар, спектр, суреттер, өрнектер және оптикалық иллюзиялар арқылы градиенттерді, түс айырмашылықтарын, контрастты және айқындықты тексереді.</string>
+    <string name="guidelines_extra_tests" formatted="false">Кеңейтілген тесттер субпикселдерді, жаңарту жиілігін және қараңғы көріністерді тексереді: RGB орналасуы, көру бұрышы, тегіс қозғалыс, жарық ағуы, қара реңктердің жоғалуы және сурет қалуы.</string>
+    <string name="guidelines_touch_tests" formatted="false">Тесттер сенсорлық экранды тексереді. Тор жауап бермейтін аймақтарды, көпсаусақ нүктелер мен координаттарды, масштабтау және айналдыру қимылдарын, жауап уақыты кідірісті өлшейді.</string>
+    <string name="guidelines_drawing_tests" formatted="false">Тесттер кәдімгі және үлкейтілген сызықтар, сөніп бара жатқан сызықтар, қалам және үздіксіз түсті сызықтармен сызу дәлдігін, жылдамдықты және үлгілеу жиілігін тексереді.</string>
+    <string name="share_pdf">PDF бөлісу</string>
+<string name="_2" translatable="false">2</string><string name="_3" translatable="false">3</string><string name="_4" translatable="false">4</string><string name="_5" translatable="false">5</string><string name="_6" translatable="false">6</string><string name="_7" translatable="false">7</string><string name="_8" translatable="false">8</string><string name="app_marimo_care_link" translatable="false">https://play.google.com/store/apps/details?id=rpt.tool.marimocare</string><string name="app_marimo_care_name" translatable="false">Marimo Care</string><string name="app_pong_clock_link" translatable="false">https://play.google.com/store/apps/details?id=rpt.tool.pongclock</string><string name="app_pong_clock_name" translatable="false">Pong Clock</string><string name="b_format" translatable="false">B: %1$d</string><string name="dead_pixel_test">DEAD PIXEL TEST</string><string name="g_format" translatable="false">G: %1$d</string><string name="l_format" translatable="false">L: %1$d</string><string name="more_than_100ms" translatable="false">&gt;100ms</string><string name="ms_format" translatable="false">%1$d ms</string><string name="r_format" translatable="false">R: %1$d</string><string name="touch_coordinates" translatable="false">%1$d, %2$d</string><string name="zero_ms" translatable="false">0 ms</string></resources>

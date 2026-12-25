@@ -1,3 +1,4 @@
+<?xml version='1.0' encoding='utf-8'?>
 <resources>
     <string name="app_name">Bad Pixel Search</string>
     <string name="info">Rengi değiştirmek için ekranda kaydırın</string>
@@ -159,7 +160,7 @@
     <string name="camera1">KAMERA 1</string>
     <string name="camera2">"KAMERA 2</string>
     <string name="fix_tests">PİKSELLERİ DÜZELT</string>
-    <string name="bw_test"><![CDATA[SİYAH BEYAZ TESTİ]]></string>
+    <string name="bw_test">SİYAH BEYAZ TESTİ</string>
     <string name="noise_test">GÜRÜLTÜ TESTİ</string>
     <string name="snow">KAR TANELERİ</string>
     <string name="horizontal_line_test">YATAY ÇİZGİ</string>
@@ -171,7 +172,7 @@
     <string name="xsmall">Xsmall</string>
     <string name="text_1">abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz</string>
     <string name="text_1_cap">ABCDEFGHIJKLMNOPQRSTUVWXYZABCDEFGHIJKLMNOPQRSTUVWXYZABCDEFGHIJKLMNOPQRSTUVWXYZ</string>
-    <string name="text_numb_symbol"><![CDATA[012345678901234567890123456789012345678901234 @ # $ % ^ & | = . - _ ! ? , ( ) + - * < > / \\]]></string>
+    <string name="text_numb_symbol">012345678901234567890123456789012345678901234 @ # $ % ^ &amp; | = . - _ ! ? , ( ) + - * &lt; &gt; / \\</string>
     <string name="small">Küçük</string>
     <string name="medium">Orta</string>
     <string name="large">Büyük</string>
@@ -281,7 +282,7 @@
     <string name="panel_refresh_section">Panel ve Yenileme Hızı</string>
     <string name="color_format_section">Renk ve Biçim</string>
     <string name="copied_to_clipboard">Özellikler panoya kopyalandı</string>
-    <string name="play_google"><![CDATA[https://play.google.com/store/apps/developer?id=RP+Technologies&utm_source=emea_Med]]></string>
+    <string name="play_google">https://play.google.com/store/apps/developer?id=RP+Technologies&amp;utm_source=emea_Med</string>
     <string name="touch_test_7">Kenar Hassasiyeti</string>
     <string name="close">Kapat</string>
     <string name="perimeter_coverage">Çevre Kapsamı</string>
@@ -326,4 +327,37 @@
     <string name="shadow_horizontal_full">Yatay tam</string>
     <string name="retention_wait_then_gray">Bekle, ardından gri</string>
     <string name="retention_any_retained_image">Görüntü izi kaldı mı?</string>
-</resources>
+    <string name="w">W</string>
+    <string name="test_guidelines">Test Kılavuzları</string>
+    <string name="camera_details">Kamera Ayrıntıları</string>
+    <string name="no_camera_specs">Kamera özellikleri mevcut değil.</string>
+    <string name="camera_spec_type">Tür - %1$s</string>
+    <string name="camera_spec_focal_length">Odak uzaklığı - %1$s</string>
+    <string name="camera_spec_resolution">Çözünürlük - %1$s</string>
+    <string name="camera_spec_optical_zoom">Optik yakınlaştırma - %1$s</string>
+    <string name="camera_spec_aperture">Diyafram - %1$s</string>
+    <string name="camera_spec_autofocus">Otomatik odaklama - %1$s</string>
+    <string name="camera_spec_iso">ISO - %1$s</string>
+    <string name="camera_spec_ois">OIS - %1$s</string>
+    <string name="camera_spec_bw">Siyah/beyaz - %1$s</string>
+    <string name="camera_spec_sensor">Sensör - %1$s</string>
+    <string name="camera_spec_fov">Görüş alanı - %1$s</string>
+    <string name="camera_spec_flash">Flaş - %1$s</string>
+    <string name="camera_index_title">Kamera %1$d</string>
+    <string name="camera_type_front">Ön</string>
+    <string name="camera_type_wide">Geniş açılı</string>
+    <string name="camera_type_ultrawide">Ultra geniş açılı</string>
+    <string name="camera_type_telephoto">Telefoto</string>
+    <string name="camera_type_external">Harici</string>
+    <string name="spec_unavailable">Bildirilmiyor</string>
+    <string name="guidelines_color_tests" formatted="false">Bu grup; ekranın düzgünlüğünü, netliğini ve parlaklık doğrusalığını sınar. **Saflık** doygun renkleri gösterir. **Geçişler** yumuşak renk geçişlerini. **Ölçekler** 16 parlaklık seviyesini. **Tonlar** ince farkları. **Gamma** parlaklık tepkisini. **Çizgi** netliği gösterir.</string>
+    <string name="guidelines_animation_tests" formatted="false">Bu grup 2B ve 3B performansı, hareketi ve kare hızı kararlılığını sınar. 2B, 3B, yerçekimi, hareketli çubuklar ve döndürme testlerini içerir; FPS, akıcılık, gölgelenme ve tearing kontrol edilir.</string>
+    <string name="guidelines_rgb_colors" formatted="false">Bu testler kırmızı, yeşil ve mavi kanallarını sınar. Seviye testleri her kanalı 0-255 arasında ayarlar. Gri testi nötr dengeyi, tüm renkler bağımsız kanal kontrolünü, renk karıştırıcı ise kanalların birleşimini gösterir.</string>
+    <string name="guidelines_camera_tests" formatted="false">Bu bölüm ön ve arka kameraları algılar ve görüntü yakalama modunu sınar. Ön kamera önce, ardından altı adede kadar arka kamera algılanır. Arka kameralarda flaş açılıp kapatılabilir. Eski modellerde bilgiler eksik olabilir.</string>
+    <string name="guidelines_system_fonts" formatted="false">Bu testler kullanılabilir yazı tiplerini ve okunabilirliği sınar: normal yazılar, italik yazılar, yüklü yazı tipi aileleri ve daha uzun okuma metinleri.</string>
+    <string name="guidelines_contrast_tests" formatted="false">Bu grup renk geçişleri, ince renk farkları, kontrast ve netliği çubuklar, renk spektrumu, fotoğraflar, desenler ve optik illüzyonlarla sınar; bantlaşma, kenar bozulması ve ışık dalgalanmasını belirlemeye yardımcı olur.</string>
+    <string name="guidelines_extra_tests" formatted="false">Bu gelişmiş testler alt piksel düzenini, yenileme hızını ve karanlık sahneleri sınar: RGB düzeni, izleme açısı, akıcı hareket, ışık sızıntısı, siyahları kaybetme ve görüntü kalıcılığı.</string>
+    <string name="guidelines_touch_tests" formatted="false">Bu testler dokunmatik ekranı sınar. Izgaralar tepkisiz bölgeleri, çoklu dokunuş aynı anda temas noktalarını, yakınlaştırma ve döndürme hareketleri algılanmasını, yanıt süresi ise gecikmeyi ölçer.</string>
+    <string name="guidelines_drawing_tests" formatted="false">Bu testler çizim doğruluğunu, hızını ve örnekleme sıklığını sınar: normal ve büyük çizgiler, solan çizgiler, kalem testi ve kesintisiz renkli çizgiler sinyal kaybı veya gecikme gösterir.</string>
+    <string name="share_pdf">PDF Paylaş</string>
+<string name="_2" translatable="false">2</string><string name="_3" translatable="false">3</string><string name="_4" translatable="false">4</string><string name="_5" translatable="false">5</string><string name="_6" translatable="false">6</string><string name="_7" translatable="false">7</string><string name="_8" translatable="false">8</string><string name="app_marimo_care_link" translatable="false">https://play.google.com/store/apps/details?id=rpt.tool.marimocare</string><string name="app_marimo_care_name" translatable="false">Marimo Care</string><string name="app_pong_clock_link" translatable="false">https://play.google.com/store/apps/details?id=rpt.tool.pongclock</string><string name="app_pong_clock_name" translatable="false">Pong Clock</string><string name="b_format" translatable="false">B: %1$d</string><string name="dead_pixel_test">DEAD PIXEL TEST</string><string name="g_format" translatable="false">G: %1$d</string><string name="l_format" translatable="false">L: %1$d</string><string name="more_than_100ms" translatable="false">&gt;100ms</string><string name="ms_format" translatable="false">%1$d ms</string><string name="r_format" translatable="false">R: %1$d</string><string name="touch_coordinates" translatable="false">%1$d, %2$d</string><string name="zero_ms" translatable="false">0 ms</string></resources>

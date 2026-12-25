@@ -10,6 +10,7 @@ import rpt.com.base.navigation.safeNavigate
 import rpt.tool.badpixelsearch.R
 import rpt.tool.badpixelsearch.BaseFragment
 import rpt.tool.badpixelsearch.databinding.TestsMenuSixBinding
+import rpt.tool.badpixelsearch.ui.wiki.TestGuidelinesDialogFragment
 import rpt.tool.badpixelsearch.utils.managers.SharedPreferencesManager
 
 class AnimationMenuFragment: BaseFragment<TestsMenuSixBinding>
@@ -104,6 +105,14 @@ class AnimationMenuFragment: BaseFragment<TestsMenuSixBinding>
                     AnimationMenuFragmentDirections
                         .actionAnimationMenuFragmentToRotationFragment())
             }
+        }
+
+        binding.toolbar.wikiTitle.setOnClickListener {
+            TestGuidelinesDialogFragment.show(
+                fragmentManager = childFragmentManager,
+                sectionTitle = getString(R.string.animation_test_full),
+                bodyText = getString(R.string.guidelines_animation_tests)
+            )
         }
 
     }

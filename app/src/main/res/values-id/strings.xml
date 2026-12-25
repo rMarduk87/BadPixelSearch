@@ -1,3 +1,4 @@
+<?xml version='1.0' encoding='utf-8'?>
 <resources>
     <string name="app_name">Bad Pixel Search</string>
     <string name="info">Geser melintasi layar untuk mengubah warna</string>
@@ -159,7 +160,7 @@
     <string name="camera1">KAMERA 1</string>
     <string name="camera2">"KAMERA 2 "</string>
     <string name="fix_tests">PERBAIKI PIXEL</string>
-    <string name="bw_test"><![CDATA[UJI HITAM PUTIH]]></string>
+    <string name="bw_test">UJI HITAM PUTIH</string>
     <string name="noise_test">UJI KEBISINGAN</string>
     <string name="snow">KEPINGAN SALJU</string>
     <string name="horizontal_line_test">GARIS HORIZONTAL</string>
@@ -171,7 +172,7 @@
     <string name="xsmall">Xsmall</string>
     <string name="text_1">abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz</string>
     <string name="text_1_cap">ABCDEFGHIJKLMNOPQRSTUVWXYZABCDEFGHIJKLMNOPQRSTUVWXYZABCDEFGHIJKLMNOPQRSTUVWXYZ</string>
-    <string name="text_numb_symbol"><![CDATA[0123456789012345678901234567890123456789012345678901234 @ # $ % ^ & | = . - _ ! ? , ( ) + - * < > / \\]]></string>
+    <string name="text_numb_symbol">0123456789012345678901234567890123456789012345678901234 @ # $ % ^ &amp; | = . - _ ! ? , ( ) + - * &lt; &gt; / \\</string>
     <string name="small">Kecil</string>
     <string name="medium">Sedang</string>
     <string name="large">Besar</string>
@@ -282,7 +283,7 @@
     <string name="panel_refresh_section">Panel &amp; Frekuensi</string>
     <string name="color_format_section">Warna &amp; Format</string>
     <string name="copied_to_clipboard">Spesifikasi disalin ke clipboard</string>
-    <string name="play_google"><![CDATA[https://play.google.com/store/apps/developer?id=RP+Technologies&utm_source=emea_Med]]></string>
+    <string name="play_google">https://play.google.com/store/apps/developer?id=RP+Technologies&amp;utm_source=emea_Med</string>
     <string name="touch_test_7">Sensitivitas Tepi</string>
     <string name="close">Tutup</string>
     <string name="perimeter_coverage">Cakupan Perimeter</string>
@@ -316,7 +317,7 @@
     <string name="color_blue">Biru</string>
     <string name="color_cyan">Sian</string>
     <string name="color_magenta">Magenta</string>
-    <string name = "color_yellow">Kuning</string>
+    <string name="color_yellow">Kuning</string>
     <string name="fps_format">%1$d FPS</string>
     <string name="level_1">Level 1</string>
     <string name="level_2">Level 2</string>
@@ -327,4 +328,37 @@
     <string name="shadow_horizontal_full">Horizontal penuh</string>
     <string name="retention_wait_then_gray">Tunggu, lalu abu-abu</string>
     <string name="retention_any_retained_image">Apakah ada bayangan gambar yang tertinggal?</string>
-</resources>
+    <string name="w">W</string>
+    <string name="test_guidelines">Panduan Uji</string>
+    <string name="camera_details">Detail Kamera</string>
+    <string name="no_camera_specs">Spesifikasi kamera tidak tersedia.</string>
+    <string name="camera_spec_type">Jenis - %1$s</string>
+    <string name="camera_spec_focal_length">Jarak fokus - %1$s</string>
+    <string name="camera_spec_resolution">Resolusi - %1$s</string>
+    <string name="camera_spec_optical_zoom">Zoom optik - %1$s</string>
+    <string name="camera_spec_aperture">Bukaan - %1$s</string>
+    <string name="camera_spec_autofocus">Fokus otomatis - %1$s</string>
+    <string name="camera_spec_iso">ISO - %1$s</string>
+    <string name="camera_spec_ois">OIS - %1$s</string>
+    <string name="camera_spec_bw">Hitam/putih - %1$s</string>
+    <string name="camera_spec_sensor">Sensor - %1$s</string>
+    <string name="camera_spec_fov">Sudut pandang - %1$s</string>
+    <string name="camera_spec_flash">Lampu kilat - %1$s</string>
+    <string name="camera_index_title">Kamera %1$d</string>
+    <string name="camera_type_front">Depan</string>
+    <string name="camera_type_wide">Lebar</string>
+    <string name="camera_type_ultrawide">Ultra lebar</string>
+    <string name="camera_type_telephoto">Telefoto</string>
+    <string name="camera_type_external">Eksternal</string>
+    <string name="spec_unavailable">Tidak dilaporkan</string>
+    <string name="guidelines_color_tests" formatted="false">Kelompok ini menguji keseragaman, ketajaman, dan linearitas luminansi layar. **Purity** menampilkan warna jenuh, **gradient** transisi halus, **scale** 16 tingkat, **shade** nuansa halus, **gamma** respons kecerahan, dan **line** ketajaman garis.</string>
+    <string name="guidelines_animation_tests" formatted="false">Kelompok ini menguji performa, gerakan, dan stabilitas laju bingkai 2D serta 3D. Termasuk 2D, 3D, gravitasi, batang bergerak, dan rotasi. Perhatikan FPS, kelancaran, ghosting, dan tearing.</string>
+    <string name="guidelines_rgb_colors" formatted="false">Tes ini menguji kanal merah, hijau, dan biru. Tingkat warna mengatur setiap kanal dari 0–255. Tingkat abu-abu menguji keseimbangan netral, semua warna mengontrol kanal terpisah, dan mixer menampilkan kombinasinya.</string>
+    <string name="guidelines_camera_tests" formatted="false">Bagian ini mendeteksi kamera depan dan belakang serta memeriksa mode rekaman. Kamera depan dideteksi dahulu, lalu hingga enam kamera belakang. Lampu kilat dapat dikontrol pada kamera belakang. Model lama mungkin memberikan data terbatas.</string>
+    <string name="guidelines_system_fonts" formatted="false">Tes ini memeriksa font dan keterbacaan: font normal, miring, keluarga font terpasang, serta teks bacaan dengan berbagai ukuran.</string>
+    <string name="guidelines_contrast_tests" formatted="false">Kelompok ini menguji gradien, perbedaan warna, kontras, dan ketajaman melalui batang, spektrum, foto, pola, dan ilusi optik untuk mendeteksi banding, aliasing, bleeding, dan ketidakseragaman cahaya.</string>
+    <string name="guidelines_extra_tests" formatted="false">Tes lanjutan ini menguji subpiksel, refresh rate, dan pemandangan gelap: tata letak RGB, sudut pandang, gerakan cair, kebocoran cahaya, pemadatan hitam, dan retensi gambar.</string>
+    <string name="guidelines_touch_tests" formatted="false">Tes ini memeriksa layar sentuh. Kisi menemukan area mati, multitouch mengukur titik dan koordinat, zoom dan rotasi menguji gestur, serta waktu respons mengukur latensi.</string>
+    <string name="guidelines_drawing_tests" formatted="false">Tes ini mengukur akurasi, kecepatan, dan frekuensi sampel sentuhan dengan garis normal, diperbesar, memudar, stylus, dan garis warna terus-menerus untuk mendeteksi gangguan sinyal.</string>
+    <string name="share_pdf">Bagikan PDF</string>
+<string name="_2" translatable="false">2</string><string name="_3" translatable="false">3</string><string name="_4" translatable="false">4</string><string name="_5" translatable="false">5</string><string name="_6" translatable="false">6</string><string name="_7" translatable="false">7</string><string name="_8" translatable="false">8</string><string name="app_marimo_care_link" translatable="false">https://play.google.com/store/apps/details?id=rpt.tool.marimocare</string><string name="app_marimo_care_name" translatable="false">Marimo Care</string><string name="app_pong_clock_link" translatable="false">https://play.google.com/store/apps/details?id=rpt.tool.pongclock</string><string name="app_pong_clock_name" translatable="false">Pong Clock</string><string name="b_format" translatable="false">B: %1$d</string><string name="dead_pixel_test">DEAD PIXEL TEST</string><string name="g_format" translatable="false">G: %1$d</string><string name="l_format" translatable="false">L: %1$d</string><string name="more_than_100ms" translatable="false">&gt;100ms</string><string name="ms_format" translatable="false">%1$d ms</string><string name="r_format" translatable="false">R: %1$d</string><string name="touch_coordinates" translatable="false">%1$d, %2$d</string><string name="zero_ms" translatable="false">0 ms</string></resources>
