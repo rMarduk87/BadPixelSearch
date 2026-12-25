@@ -11,6 +11,8 @@ import rpt.tool.badpixelsearch.databinding.TestsMenuSixBinding
 import rpt.tool.badpixelsearch.utils.managers.SharedPreferencesManager
 import rpt.com.base.navigation.safeNavController
 import rpt.com.base.navigation.safeNavigate
+import rpt.tool.badpixelsearch.ui.wiki.TestGuidelinesDialogFragment
+import java.util.Locale
 import java.util.Locale.getDefault
 
 class RgbColorsMenuFragment :
@@ -31,7 +33,8 @@ class RgbColorsMenuFragment :
         binding.text3.text = requireContext().getString(R.string.blue_level)
         binding.text4.text = requireContext().getString(R.string.gray_level)
         binding.text5.text = requireContext().getString(R.string.color_all)
-        binding.text6.text = requireContext().getString(R.string.color_mixer)
+        binding.text6.text =
+            requireContext().getString(R.string.color_mixer).uppercase(getDefault())
 
         setupNumbers()
 
@@ -109,6 +112,14 @@ class RgbColorsMenuFragment :
                 safeNavController(R.id.main_activity_nav_host_fragment)?.safeNavigate(RgbColorsMenuFragmentDirections
                     .actionRgbColorsMenuFragmentToRgbColorMixerFragment())
             }
+        }
+
+        binding.toolbar.wikiTitle.setOnClickListener {
+            TestGuidelinesDialogFragment.show(
+                fragmentManager = childFragmentManager,
+                sectionTitle = getString(R.string.rgb_colors),
+                bodyText = getString(R.string.guidelines_rgb_colors)
+            )
         }
     }
 

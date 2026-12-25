@@ -3,7 +3,7 @@
     android:id="@+id/root"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#000000">
+    android:background="@color/splash_background">
 
     <include
         android:id="@+id/toolbar"
@@ -15,7 +15,7 @@
         android:layout_height="wrap_content"
         android:text="@string/display_fps_0"
         android:textSize="14sp"
-        android:textColor="#FFFFFF"
+        android:textColor="@color/button_text_color"
         android:layout_below="@id/toolbar"
         android:layout_marginTop="16dp"
         android:layout_centerHorizontal="true"

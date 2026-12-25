@@ -50,7 +50,7 @@
     </style>
 
     <style name="InfoLabel">
-        <item name="android:textColor">#B0B0B0</item>
+        <item name="android:textColor">@color/color_b0b0b0</item>
         <item name="android:textSize">16sp</item>
         <item name="android:paddingTop">8dp</item>
         <item name="android:paddingBottom">8dp</item>
@@ -59,7 +59,7 @@
     </style>
 
     <style name="InfoValue">
-        <item name="android:textColor">#7DA7D9</item>
+        <item name="android:textColor">@color/color_7da7d9</item>
         <item name="android:textSize">16sp</item>
         <item name="android:paddingTop">8dp</item>
         <item name="android:paddingBottom">8dp</item>
@@ -81,4 +81,19 @@
         <attr name="matProg_barWidth" format="dimension" />
         <attr name="matProg_linearProgress" format="boolean" />
     </declare-styleable>
+
+    <style name="InfoRow">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:orientation">horizontal</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:paddingVertical">12dp</item>
+    </style>
+
+    <style name="InfoDivider">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">1dp</item>
+        <item name="android:background">@color/color_22ffffff</item>
+    </style>
+
 </resources>

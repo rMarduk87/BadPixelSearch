@@ -37,6 +37,8 @@ class MenuFragment :
         SharedPreferencesManager.firstRun = false
         checkAndAdjustToolbar(binding.topBar)
 
+        binding
+
         binding.openColorTest.setOnClickListener{
             executeWithSound {
                 safeNavController(R.id.main_activity_nav_host_fragment)?.safeNavigate(
@@ -77,14 +79,16 @@ class MenuFragment :
 
         binding.openRgbColorTests.setOnClickListener {
             executeWithSound {
-                safeNavController(R.id.main_activity_nav_host_fragment)?.safeNavigate(MenuFragmentDirections
+                safeNavController(R.id.main_activity_nav_host_fragment)?.safeNavigate(
+                    MenuFragmentDirections
                     .actionMenuFragmentToRgbColorMenuFragment())
             }
         }
 
         binding.openDrawingTest.setOnClickListener {
             executeWithSound {
-                safeNavController(R.id.main_activity_nav_host_fragment)?.safeNavigate(MenuFragmentDirections.
+                safeNavController(R.id.main_activity_nav_host_fragment)?.safeNavigate(
+                    MenuFragmentDirections.
                 actionMenuFragmentToDrawingMenuFragment())
             }
         }
@@ -93,6 +97,21 @@ class MenuFragment :
             executeWithSound {
                 safeNavController(R.id.main_activity_nav_host_fragment)?.safeNavigate(
                 MenuFragmentDirections.actionMenuFragmentToTouchMenuFragment())
+            }
+        }
+
+        binding.openContrastTest.setOnClickListener {
+            executeWithSound {
+                safeNavController(R.id.main_activity_nav_host_fragment)?.safeNavigate(
+                    MenuFragmentDirections
+                        .actionMenuFragmentToContrastMenuTestFragment())
+            }
+        }
+
+        binding.openExtraTests.setOnClickListener {
+            executeWithSound {
+                safeNavController(R.id.main_activity_nav_host_fragment)?.safeNavigate(
+                    MenuFragmentDirections.actionMenuFragmentToExtraMenuTestFragment())
             }
         }
 
@@ -133,10 +152,6 @@ class MenuFragment :
 
         setupNavigationDrawer()
 
-        binding.multi.setOnClickListener {
-            safeNavController(R.id.main_activity_nav_host_fragment)?.safeNavigate(MenuFragmentDirections.
-            actionMenuFragmentToMultiTestFragment())
-        }
     }
 
     private fun executeWithSound(action: () -> Unit) {
@@ -191,11 +206,6 @@ class MenuFragment :
         binding.navigationView.setNavigationItemSelectedListener { menuItem ->
 
             when (menuItem.itemId) {
-                R.id.nav_faq -> {
-                    safeNavController(R.id.main_activity_nav_host_fragment)?.safeNavigate(
-                        MenuFragmentDirections.actionMenuFragmentToFaqFragment()
-                    )
-                }
                 R.id.nav_other_app -> {
                     safeNavController(R.id.main_activity_nav_host_fragment)?.safeNavigate(
                         MenuFragmentDirections.actionMenuFragmentToOtherAppsFragment()
@@ -249,8 +259,10 @@ class MenuFragment :
         alertDialog.show()
         
         // Style buttons after show
-        alertDialog.getButton(AlertDialog.BUTTON_POSITIVE)?.setTextColor(resources.getColor(R.color.white_blueish))
-        alertDialog.getButton(AlertDialog.BUTTON_NEGATIVE)?.setTextColor(resources.getColor(R.color.light_gray))
+        alertDialog.getButton(AlertDialog.BUTTON_POSITIVE)?.setTextColor(
+            resources.getColor(R.color.white_blueish))
+        alertDialog.getButton(AlertDialog.BUTTON_NEGATIVE)?.setTextColor(
+            resources.getColor(R.color.light_gray))
     }
 
 }

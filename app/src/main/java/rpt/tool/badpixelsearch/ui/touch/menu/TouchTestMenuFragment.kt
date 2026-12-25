@@ -7,15 +7,14 @@ import android.os.Bundle
 import android.view.View
 import rpt.tool.badpixelsearch.BaseFragment
 import rpt.tool.badpixelsearch.R
-import rpt.tool.badpixelsearch.databinding.TestsMenuSixBinding
-import rpt.tool.badpixelsearch.ui.animation.menu.AnimationMenuFragment
-import rpt.tool.badpixelsearch.ui.animation.menu.AnimationMenuFragmentDirections
 import rpt.tool.badpixelsearch.utils.managers.SharedPreferencesManager
 import rpt.com.base.navigation.safeNavController
 import rpt.com.base.navigation.safeNavigate
+import rpt.tool.badpixelsearch.databinding.TestsMenuSevenBinding
+import rpt.tool.badpixelsearch.ui.wiki.TestGuidelinesDialogFragment
 
 class TouchTestMenuFragment :
-    BaseFragment<TestsMenuSixBinding>(TestsMenuSixBinding::inflate,false) {
+    BaseFragment<TestsMenuSevenBinding>(TestsMenuSevenBinding::inflate,false) {
 
     companion object {
         const val PULSE_DURATION = 2500L
@@ -26,7 +25,7 @@ class TouchTestMenuFragment :
 
 
         setupToolbar(binding.toolbar.btnBack, binding.toolbar.menuTitle,
-            getString(R.string.drawing_test_full))
+            getString(R.string.touch_tests))
 
         binding.iconAnimated.setImageResource(R.drawable.ic_touch_tests)
 
@@ -36,6 +35,7 @@ class TouchTestMenuFragment :
         binding.text4.text = requireContext().getString(R.string.touch_test_4)
         binding.text5.text = requireContext().getString(R.string.touch_test_5)
         binding.text6.text = requireContext().getString(R.string.touch_test_6)
+        binding.text7.text = requireContext().getString(R.string.touch_test_7)
 
         setupNumbers()
 
@@ -109,6 +109,24 @@ class TouchTestMenuFragment :
             }
         }
 
+        binding.option7.setOnClickListener {
+            executeWithSound {
+                binding.touch7.visibility = View.VISIBLE
+                SharedPreferencesManager.edgeSensitivity = true
+                safeNavController(R.id.main_activity_nav_host_fragment)?.safeNavigate(
+                    TouchTestMenuFragmentDirections
+                        .actionTouchMenuFragmentToEdgeSensitivityFragment())
+            }
+        }
+
+        binding.toolbar.wikiTitle.setOnClickListener {
+            TestGuidelinesDialogFragment.show(
+                fragmentManager = childFragmentManager,
+                sectionTitle = getString(R.string.touch_tests),
+                bodyText = getString(R.string.guidelines_touch_tests)
+            )
+        }
+
     }
 
     private fun setupNumbers() {
@@ -129,6 +147,9 @@ class TouchTestMenuFragment :
         }
         if (SharedPreferencesManager.responseTime) {
             binding.touch6.visibility = View.VISIBLE
+        }
+        if (SharedPreferencesManager.edgeSensitivity) {
+            binding.touch7.visibility = View.VISIBLE
         }
     }
 

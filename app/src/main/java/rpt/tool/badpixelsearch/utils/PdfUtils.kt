@@ -6,6 +6,7 @@ import android.graphics.Canvas
 import android.graphics.Paint
 import android.graphics.pdf.PdfDocument
 import androidx.core.content.FileProvider
+import rpt.tool.badpixelsearch.R
 import java.io.File
 import java.io.FileOutputStream
 
@@ -60,6 +61,6 @@ object PdfUtils {
         intent.type = "application/pdf"
         intent.putExtra(Intent.EXTRA_STREAM, uri)
         intent.addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
-        context.startActivity(Intent.createChooser(intent, "Share PDF"))
+        context.startActivity(Intent.createChooser(intent, context.getString(R.string.share_pdf)))
     }
 }

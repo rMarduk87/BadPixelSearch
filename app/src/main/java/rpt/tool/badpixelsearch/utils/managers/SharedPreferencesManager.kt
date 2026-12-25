@@ -217,6 +217,9 @@ object SharedPreferencesManager {
         get() = sharedPreferences.getBoolean(AppUtils.TOUCH_TEST_RESPONSE, false)
         set(value) = sharedPreferences.edit() { putBoolean(AppUtils.TOUCH_TEST_RESPONSE, value) }
 
+    var edgeSensitivity : Boolean
+        get() = sharedPreferences.getBoolean(AppUtils.TOUCH_TEST_EDGE, false)
+        set(value) = sharedPreferences.edit() { putBoolean(AppUtils.TOUCH_TEST_EDGE, value) }
     var normalLines: Boolean
         get() = sharedPreferences.getBoolean(AppUtils.DRAWING_NORMAL_TEST, false)
         set(value) = sharedPreferences.edit() { putBoolean(AppUtils.DRAWING_NORMAL_TEST, value) }
@@ -253,4 +256,51 @@ object SharedPreferencesManager {
         get() = sharedPreferences.getLong(AppUtils.KEY_LAST_PROMPT_MS, 0L)
         set(value) = sharedPreferences.edit() { putLong(AppUtils.KEY_LAST_PROMPT_MS, value) }
 
+    var bigColoredBars: Boolean
+        get() = sharedPreferences.getBoolean(AppUtils.BIG_COLORED_BARS, false)
+        set(value) = sharedPreferences.edit() { putBoolean(AppUtils.BIG_COLORED_BARS, value) }
+
+    var colorSpectrum: Boolean
+        get() = sharedPreferences.getBoolean(AppUtils.COLOR_SPECTRUM, false)
+        set(value) = sharedPreferences.edit() { putBoolean(AppUtils.COLOR_SPECTRUM, value) }
+
+    var animalPictures: Boolean
+        get() = sharedPreferences.getBoolean(AppUtils.ANIMAL_PICTURES, false)
+        set(value) = sharedPreferences.edit() { putBoolean(AppUtils.ANIMAL_PICTURES, value) }
+
+    var flowerPictures: Boolean
+        get() = sharedPreferences.getBoolean(AppUtils.FLOWER_PICTURES, false)
+        set(value) = sharedPreferences.edit() { putBoolean(AppUtils.FLOWER_PICTURES, value) }
+
+    var visualPatterns: Boolean
+        get() = sharedPreferences.getBoolean(AppUtils.VISUAL_PATTERNS, false)
+        set(value) = sharedPreferences.edit() { putBoolean(AppUtils.VISUAL_PATTERNS, value) }
+
+    var opticalIllusion: Boolean
+        get() = sharedPreferences.getBoolean(AppUtils.OPTICAL_ILLUSION, false)
+        set(value) = sharedPreferences.edit() { putBoolean(AppUtils.OPTICAL_ILLUSION, value) }
+
+    var rgbLayout: Boolean
+        get() = sharedPreferences.getBoolean(AppUtils.RGB_LAYOUT, false)
+        set(value) = sharedPreferences.edit() { putBoolean(AppUtils.RGB_LAYOUT, value) }
+
+    var viewAngle: Boolean
+        get() = sharedPreferences.getBoolean(AppUtils.VIEW_ANGLE, false)
+        set(value) = sharedPreferences.edit() { putBoolean(AppUtils.VIEW_ANGLE, value) }
+
+    var fluidMotion: Boolean
+        get() = sharedPreferences.getBoolean(AppUtils.FLUID_MOTION, false)
+        set(value) = sharedPreferences.edit() { putBoolean(AppUtils.FLUID_MOTION, value) }
+
+    var lightBleed: Boolean
+        get() = sharedPreferences.getBoolean(AppUtils.LIGHT_BLEED, false)
+        set(value) = sharedPreferences.edit() { putBoolean(AppUtils.LIGHT_BLEED, value) }
+
+    var blackCrush: Boolean
+        get() = sharedPreferences.getBoolean(AppUtils.BLACK_CRUSH, false)
+        set(value) = sharedPreferences.edit() { putBoolean(AppUtils.BLACK_CRUSH, value) }
+
+    var ghosting: Boolean
+        get() = sharedPreferences.getBoolean(AppUtils.GHOSTING, false)
+        set(value) = sharedPreferences.edit() { putBoolean(AppUtils.GHOSTING, value) }
 }

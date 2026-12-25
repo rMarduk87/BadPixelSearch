@@ -1,3 +1,4 @@
+<?xml version='1.0' encoding='utf-8'?>
 <resources>
     <string name="app_name">Bad Pixel Search</string>
     <string name="info">Desliza el dedo por la pantalla para cambiar de color</string>
@@ -160,7 +161,7 @@
     <string name="camera1">CÁMARA 1</string>
     <string name="camera2">"CÁMARA 2"</string>
     <string name="fix_tests">CORREGIR PÍXELES</string>
-    <string name="bw_test"><![CDATA[PRUEBA EN BLANCO Y NEGRO]]></string>
+    <string name="bw_test">PRUEBA EN BLANCO Y NEGRO</string>
     <string name="noise_test">PRUEBA DE RUIDO</string>
     <string name="snow">COPOS DE NIEVE</string>
     <string name="horizontal_line_test">LÍNEA HORIZONTAL</string>
@@ -172,7 +173,7 @@
     <string name="xsmall">Xsmall</string>
     <string name="text_1">abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz</string>
     <string name="text_1_cap">ABCDEFGHIJKLMNOPQRSTUVWXYZABCDEFGHIJKLMNOPQRSTUVWXYZABCDEFGHIJKLMNOPQRSTUVWXYZ</string>
-    <string name="text_numb_symbol"><![CDATA[0123456789012345678901234567890123456789012345678901234 @ # $ % ^ & | = . - _ ! ? , ( ) + - * < > / \\]]></string>
+    <string name="text_numb_symbol">0123456789012345678901234567890123456789012345678901234 @ # $ % ^ &amp; | = . - _ ! ? , ( ) + - * &lt; &gt; / \\</string>
     <string name="small">Pequeño</string>
     <string name="medium">Mediano</string>
     <string name="large">Grande</string>
@@ -274,6 +275,82 @@
     <string name="gray_lines">Líneas grises</string>
     <string name="app_log_viewer_pro">Log Viewer Pro</string>
     <string name="app_log_viewer_pro_link">https://play.google.com/store/apps/details?id=rpt.tool.logviewer_aprifilelogetxt</string>
+    <string name="device_identity">Identidad del dispositivo</string>
+    <string name="hardware_architecture">Hardware y arquitectura</string>
+    <string name="operating_system">Sistema operativo</string>
+    <string name="copy_all_specs">Copiar todas las especificaciones</string>
+    <string name="display_resolution_section">Resolución y geometría</string>
+    <string name="panel_refresh_section">Panel y frecuencia</string>
+    <string name="color_format_section">Color y formato</string>
+    <string name="copied_to_clipboard">Especificaciones copiadas al portapapeles</string>
+    <string name="play_google">https://play.google.com/store/apps/developer?id=RP+Technologies&amp;utm_source=emea_Med</string>
+    <string name="touch_test_7">Sensibilidad en los bordes</string>
+    <string name="close">Cerrar</string>
+    <string name="perimeter_coverage">Cobertura perimetral</string>
+    <string name="reset">Restablecer</string>
+    <string name="finish">Finalizar</string>
+    <string name="edge_sensitivity_title">Sensibilidad en los bordes</string>
+    <string name="edge_sensitivity_hint">Desliza el dedo a lo largo de los 4 bordes exteriores para verificar la respuesta del digitalizador en los bordes</string>
+    <string name="top_edge">Borde superior</string>
+    <string name="bottom_edge">Borde inferior</string>
+    <string name="left_edge">Borde izquierdo</string>
+    <string name="right_edge">Borde derecho</string>
+    <string name="contrast_tests">PRUEBAS DE CONTRASTE</string>
+    <string name="extra_tests">PRUEBAS ADICIONALES</string>
+    <string name="big_colored_bars">FRANJAS DE COLORES GRANDES</string>
+    <string name="color_spectrum">ESPECTRO DE COLOR</string>
+    <string name="animal_pictures">IMÁGENES DE ANIMALES</string>
+    <string name="flower_pictures">IMÁGENES DE FLORES</string>
+    <string name="visual_patterns">PATRONES VISUALES</string>
+    <string name="optical_illusions">ILUSIONES ÓPTICAS</string>
+    <string name="rgb_layout">DISPOSICIÓN RGB</string>
+    <string name="viewing_angle">ÁNGULO DE VISIÓN</string>
+    <string name="fluid_motion">MOVIMIENTO FLUIDO</string>
+    <string name="light_bleed">FUGA DE LUZ</string>
+    <string name="black_crush">PÉRDIDA DE DETALLE EN NEGROS</string>
+    <string name="ghosting">EFECTO FANTASMA (GHOSTING)</string>
+    <string name="rgb_stripes_title">Franjas RGB x%1$d</string>
+    <string name="color_white">Blanco</string>
+    <string name="color_black">Negro</string>
+    <string name="color_red">Rojo</string>
+    <string name="color_green">Verde</string>
+    <string name="color_blue">Azul</string>
+    <string name="color_cyan">Cian</string>
+    <string name="color_magenta">Magenta</string>
+    <string name="color_yellow">Amarillo</string>
+    <string name="fps_format">%1$d FPS</string>
+    <string name="level_1">Nivel 1</string>
+    <string name="level_2">Nivel 2</string>
+    <string name="level_3">Nivel 3</string>
+    <string name="shadow_vertical_low">Vertical baja</string>
+    <string name="shadow_vertical_full">Vertical completa</string>
+    <string name="shadow_horizontal_low">Horizontal baja</string>
+    <string name="shadow_horizontal_full">Horizontal completa</string>
+    <string name="retention_wait_then_gray">Esperar, luego gris</string>
+    <string name="retention_any_retained_image">¿Alguna imagen retenida?</string>
+    <string name="w">W</string>
+    <string name="test_guidelines">Pautas de prueba</string>
+    <string name="camera_details">Detalles de la cámara</string>
+    <string name="no_camera_specs">No hay especificaciones de cámara disponibles.</string>
+    <string name="camera_spec_type">Tipo - %1$s</string>
+    <string name="camera_spec_focal_length">Distancia focal - %1$s</string>
+    <string name="camera_spec_resolution">Resolución - %1$s</string>
+    <string name="camera_spec_optical_zoom">Zoom óptico - %1$s</string>
+    <string name="camera_spec_aperture">Apertura - %1$s</string>
+    <string name="camera_spec_autofocus">Autofoco - %1$s</string>
+    <string name="camera_spec_iso">ISO - %1$s</string>
+    <string name="camera_spec_ois">Estabilización óptica - %1$s</string>
+    <string name="camera_spec_bw">Blanco y negro - %1$s</string>
+    <string name="camera_spec_sensor">Sensor - %1$s</string>
+    <string name="camera_spec_fov">Campo de visión - %1$s</string>
+    <string name="camera_spec_flash">Flash - %1$s</string>
+    <string name="camera_index_title">Cámara %1$d</string>
+    <string name="camera_type_front">Frontal</string>
+    <string name="camera_type_wide">Gran angular</string>
+    <string name="camera_type_ultrawide">Ultra gran angular</string>
+    <string name="camera_type_telephoto">Teleobjetivo</string>
+    <string name="camera_type_external">Externa</string>
+    <string name="spec_unavailable">No disponible</string>
     <string-array name="color_lines">
         <item>Líneas grises</item>
         <item>Líneas amarillas</item>
@@ -284,4 +361,14 @@
         <item>Líneas verdes</item>
         <item>Líneas blancas</item>
     </string-array>
-</resources>
+    <string name="guidelines_color_tests" formatted="false">Este grupo de pruebas permite evaluar la uniformidad, la nitidez y la linealidad de la luminancia de la pantalla. **Pureza:** muestra colores saturados y permite comprobar su intensidad y uniformidad. **Degradados:** muestra transiciones suaves sin bandas visibles. **Escalas:** ofrece 16 niveles discretos de intensidad. **Tonos:** permite distinguir tonos sutiles. **Gamma:** ayuda a medir la respuesta de brillo; el objetivo habitual es 2.2. **Prueba de líneas:** permite comprobar la nitidez y la separación de líneas y puntos.</string>
+    <string name="guidelines_animation_tests" formatted="false">Este grupo evalúa el rendimiento, el movimiento y la estabilidad de frecuencia de actualización en 2D y 3D. Incluye pruebas de **2D**, **3D**, gravedad 2D y 3D, barras móviles y rotación. Observe los FPS, el movimiento suave, el retraso, el tearing y la estabilidad de las imágenes.</string>
+    <string name="guidelines_rgb_colors" formatted="false">Estas pruebas evalúan los canales de color primarios. **Nivel rojo**, **nivel verde** y **nivel azul** permiten ajustar cada canal de 0 a 255. **Nivel gris** prueba el balance neutro. **Todos los colores** controla los componentes RGB de forma independiente y **Mezclador de color** muestra los canales y sus combinaciones.</string>
+    <string name="guidelines_camera_tests" formatted="false">Esta sección detecta las cámaras frontal y trasera y permite comprobar el modo de captura. Se detecta primero la cámara frontal y después, hasta seis cámaras traseras. En las cámaras traseras puede activar el flash. Algunos modelos antiguos pueden ofrecer datos incompletos.</string>
+    <string name="guidelines_system_fonts" formatted="false">Estas pruebas permiten comprobar las fuentes disponibles y su legibilidad. **Fuentes normales** muestra diferentes tamaños y colores. **Fuentes cursivas** muestra los estilos disponibles. **Familias de fuentes** permite recorrer las familias instaladas. **Prueba de lectura** presenta textos largos para evaluar la legibilidad.</string>
+    <string name="guidelines_contrast_tests" formatted="false">Este grupo evalúa gradientes, variaciones de color, contraste y nitidez. Incluye barras de color, espectro cromático, fotografías de animales y flores, patrones geométricos e ilusiones ópticas para detectar bandas, aliasing, sangrado y problemas de uniformidad.</string>
+    <string name="guidelines_extra_tests" formatted="false">Estas pruebas avanzadas analizan la arquitectura de subpíxeles, la frecuencia de actualización y las escenas oscuras. Incluye distribución RGB, ángulo de visión, movimiento fluido, sangrado de luz, aplastamiento de negros y persistencia de imagen.</string>
+    <string name="guidelines_touch_tests" formatted="false">Estas pruebas evalúan el funcionamiento del panel táctil. **Un toque** y **rejillas de alta densidad** detectan zonas muertas. **Multitáctil** mide puntos simultáneos y coordenadas. **Zoom y rotación** prueba gestos. **Tiempo de respuesta** mide la latencia.</string>
+    <string name="guidelines_drawing_tests" formatted="false">Estas pruebas evalúan la precisión, velocidad y frecuencia de muestreo del táctil. Incluye líneas normales y ampliadas, líneas que se desvanecen, prueba de lápiz y líneas continuas de color para detectar pérdidas de señal o retrasos.</string>
+    <string name="share_pdf">Compartir PDF</string>
+<string name="_2" translatable="false">2</string><string name="_3" translatable="false">3</string><string name="_4" translatable="false">4</string><string name="_5" translatable="false">5</string><string name="_6" translatable="false">6</string><string name="_7" translatable="false">7</string><string name="_8" translatable="false">8</string><string name="app_marimo_care_link" translatable="false">https://play.google.com/store/apps/details?id=rpt.tool.marimocare</string><string name="app_marimo_care_name" translatable="false">Marimo Care</string><string name="app_pong_clock_link" translatable="false">https://play.google.com/store/apps/details?id=rpt.tool.pongclock</string><string name="app_pong_clock_name" translatable="false">Pong Clock</string><string name="b_format" translatable="false">B: %1$d</string><string name="g_format" translatable="false">G: %1$d</string><string name="l_format" translatable="false">L: %1$d</string><string name="more_than_100ms" translatable="false">&gt;100ms</string><string name="ms_format" translatable="false">%1$d ms</string><string name="r_format" translatable="false">R: %1$d</string><string name="touch_coordinates" translatable="false">%1$d, %2$d</string><string name="zero_ms" translatable="false">0 ms</string></resources>

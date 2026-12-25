@@ -11,6 +11,7 @@ import rpt.tool.badpixelsearch.databinding.TestsMenuSixBinding
 import rpt.tool.badpixelsearch.utils.managers.SharedPreferencesManager
 import rpt.com.base.navigation.safeNavController
 import rpt.com.base.navigation.safeNavigate
+import rpt.tool.badpixelsearch.ui.wiki.TestGuidelinesDialogFragment
 
 class SystemFontMenuFragment: BaseFragment<TestsMenuSixBinding>
     (TestsMenuSixBinding::inflate,false) {
@@ -83,6 +84,14 @@ class SystemFontMenuFragment: BaseFragment<TestsMenuSixBinding>
                     actionSystemFontMenuFragmentToReadingTestFragment()
                 )
             }
+        }
+
+        binding.toolbar.wikiTitle.setOnClickListener {
+            TestGuidelinesDialogFragment.show(
+                fragmentManager = childFragmentManager,
+                sectionTitle = getString(R.string.system_fonts),
+                bodyText = getString(R.string.guidelines_system_fonts)
+            )
         }
     }
 

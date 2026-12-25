@@ -1,5 +1,6 @@
 package rpt.tool.badpixelsearch.utils.view.cell
 
+import rpt.tool.badpixelsearch.R
 import android.content.Context
 import android.graphics.Canvas
 import android.graphics.Paint
@@ -14,21 +15,21 @@ class GridLinesView @JvmOverloads constructor(
     private val linePaint = Paint(Paint.ANTI_ALIAS_FLAG).apply {
         style = Paint.Style.STROKE
         strokeWidth = 2f
-        color = 0xFFFFFFFF.toInt()
+        color = androidx.core.content.ContextCompat.getColor(context, R.color.white)
     }
 
     private val innerRectPaint = Paint(Paint.ANTI_ALIAS_FLAG).apply {
         style = Paint.Style.STROKE
         strokeWidth = 2f
-        color = 0xFFFFFFFF.toInt()
+        color = androidx.core.content.ContextCompat.getColor(context, R.color.white)
     }
 
     private val dotPaint = Paint(Paint.ANTI_ALIAS_FLAG).apply {
         style = Paint.Style.FILL
-        color = 0xFFFFFFFF.toInt()
+        color = androidx.core.content.ContextCompat.getColor(context, R.color.white)
     }
 
-    var gridColor: Int = 0xFFFFFFFF.toInt()
+    var gridColor: Int = androidx.core.content.ContextCompat.getColor(context, R.color.white)
         set(value) {
             field = value
             linePaint.color = value
@@ -43,7 +44,7 @@ class GridLinesView @JvmOverloads constructor(
     override fun onDraw(canvas: Canvas) {
         super.onDraw(canvas)
 
-        canvas.drawColor(0xFF000000.toInt())
+        canvas.drawColor(androidx.core.content.ContextCompat.getColor(context, R.color.black))
 
         val cellW = width / cols.toFloat()
         val cellH = height / rows.toFloat()

@@ -20,12 +20,6 @@ class ColorScalesFragment:
         50, 43, 37, 31, 25, 18, 12, 6
     )
 
-    private val colorModes = listOf(
-        "White", "Red", "Green", "Blue", "Magenta", "Cyan", "Yellow"
-    )
-
-
-
     private var currentColorIndex = 0
 
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
@@ -45,7 +39,7 @@ class ColorScalesFragment:
         setupToolbar(binding.toolbar.btnBack, binding.toolbar.menuTitle,trackTestCompletion = true)
 
         binding.mainLayout.setOnClickListener {
-            currentColorIndex = (currentColorIndex + 1) % colorModes.size
+            currentColorIndex = (currentColorIndex + 1) % names.size
             updateColors()
         }
 
@@ -76,16 +70,14 @@ class ColorScalesFragment:
     }
 
     private fun updateColors() {
-        val mode = colorModes[currentColorIndex]
-
-        val (r, g, b) = when (mode) {
-            "White" -> Triple(255, 255, 255)
-            "Red" -> Triple(255, 0, 0)
-            "Green" -> Triple(0, 255, 0)
-            "Blue" -> Triple(0, 0, 255)
-            "Magenta" -> Triple(255, 0, 255)
-            "Cyan" -> Triple(0, 255, 255)
-            "Yellow" -> Triple(255, 255, 0)
+        val (r, g, b) = when (currentColorIndex) {
+            0 -> Triple(255, 255, 255)
+            1 -> Triple(255, 0, 0)
+            2 -> Triple(0, 255, 0)
+            3 -> Triple(0, 0, 255)
+            4 -> Triple(255, 0, 255)
+            5 -> Triple(0, 255, 255)
+            6 -> Triple(255, 255, 0)
             else -> Triple(255, 255, 255)
         }
 

@@ -7,6 +7,7 @@ import android.os.Bundle
 import android.view.SurfaceHolder
 import android.view.SurfaceView
 import android.view.View
+import androidx.core.content.ContextCompat
 import androidx.core.view.WindowCompat
 import androidx.core.view.WindowInsetsCompat
 import androidx.core.view.WindowInsetsControllerCompat
@@ -42,8 +43,16 @@ class PixelTestFragment : BaseFragment<FragmentPixelTestBinding>(FragmentPixelTe
         SurfaceView(context), SurfaceHolder.Callback {
         private val paint = Paint()
         private val colors = intArrayOf(
-            -0x10000, -0xff0100, -0xffff01, -0xff0001, -0xff01,
-            -0x100, -0x7f7f80, -0x1, -0x1000000, -0x74baed
+            ContextCompat.getColor(context, R.color.red_2),
+            ContextCompat.getColor(context, R.color.green_2),
+            ContextCompat.getColor(context, R.color.blue_2),
+            ContextCompat.getColor(context, R.color.cyan_2),
+            ContextCompat.getColor(context, R.color.magenta_2),
+            ContextCompat.getColor(context, R.color.yellow_2),
+            ContextCompat.getColor(context, R.color.gray_80_2),
+            ContextCompat.getColor(context, R.color.white),
+            ContextCompat.getColor(context, R.color.black),
+            ContextCompat.getColor(context, R.color.saddle_brown)
         )
         private val random = Random()
         private val barWidth = if (SharedPreferencesManager.typeMode == 3 ||
