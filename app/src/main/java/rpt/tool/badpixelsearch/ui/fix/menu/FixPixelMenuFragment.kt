@@ -2,10 +2,8 @@ package rpt.tool.badpixelsearch.ui.fix.menu
 
 import android.animation.ObjectAnimator
 import android.animation.ValueAnimator
-import android.app.AlertDialog
 import android.media.MediaPlayer
 import android.os.Bundle
-import android.view.LayoutInflater
 import android.view.View
 import rpt.tool.badpixelsearch.BaseFragment
 import rpt.tool.badpixelsearch.R
@@ -13,6 +11,7 @@ import rpt.tool.badpixelsearch.databinding.TestsMenuEightBinding
 import rpt.tool.badpixelsearch.utils.managers.SharedPreferencesManager
 import rpt.com.base.navigation.safeNavController
 import rpt.com.base.navigation.safeNavigate
+import rpt.tool.badpixelsearch.ui.wiki.TestGuidelinesDialogFragment
 
 class FixPixelMenuFragment: BaseFragment<TestsMenuEightBinding>
     (TestsMenuEightBinding::inflate,false) {
@@ -24,9 +23,6 @@ class FixPixelMenuFragment: BaseFragment<TestsMenuEightBinding>
 
         setupToolbar(binding.toolbar.btnBack, binding.toolbar.menuTitle, getString(R.string.fix_tests))
         binding.iconAnimated.setImageResource(R.drawable.splash)
-
-        binding.toolbar.btnInfo.visibility = View.VISIBLE
-        binding.toolbar.wikiTitle.visibility = View.GONE
 
         binding.text1.text = requireContext().getString(R.string.bw_test)
         binding.text2.text = requireContext().getString(R.string.noise_test)
@@ -148,25 +144,13 @@ class FixPixelMenuFragment: BaseFragment<TestsMenuEightBinding>
             }
         }
 
-        binding.toolbar.btnInfo.setOnClickListener {
-            showInfoDialog()
+        binding.toolbar.wikiTitle.setOnClickListener {
+            TestGuidelinesDialogFragment.show(
+                fragmentManager = childFragmentManager,
+                sectionTitle = getString(R.string.fix_tests),
+                bodyText = getString(R.string.guidelines_fix_tests)
+            )
         }
-    }
-
-    private fun showInfoDialog() {
-        val li = LayoutInflater.from(requireContext())
-        val promptsView = li.inflate(R.layout.dialog_fix_pixel_info, null)
-
-        val alertDialog = AlertDialog.Builder(requireContext(),
-            R.style.alert_dialog)
-            .setView(promptsView)
-            .create()
-
-        promptsView.findViewById<View>(R.id.btnClose).setOnClickListener {
-            alertDialog.dismiss()
-        }
-
-        alertDialog.show()
     }
 
     private fun setupNumbers() {
